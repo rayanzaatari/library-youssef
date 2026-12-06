@@ -9,6 +9,8 @@ public class CategoryConfiguration : IEntityTypeConfiguration<Category>
 {
     public void Configure(EntityTypeBuilder<Category> builder)
     {
-        builder.Property(c => c.Name).IsRequired();
+        builder.Property(c => c.Name)
+            .IsRequired()
+            .HasMaxLength(100);
     }
 }

@@ -9,7 +9,9 @@ public class LoanConfiguration : IEntityTypeConfiguration<Loan>
 {
     public void Configure(EntityTypeBuilder<Loan> builder)
     {
-        builder.Property(l => l.BorrowerId).IsRequired();
+        builder.Property(l => l.BorrowerId)
+            .IsRequired()
+            .HasMaxLength(450);
 
         builder.HasOne(l => l.Book)
             .WithMany()

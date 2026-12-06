@@ -9,6 +9,8 @@ public class AuthorConfiguration : IEntityTypeConfiguration<Author>
 {
     public void Configure(EntityTypeBuilder<Author> builder)
     {
-        builder.Property(a => a.FullName).IsRequired();
+        builder.Property(a => a.FullName)
+            .IsRequired()
+            .HasMaxLength(150);
     }
 }
