@@ -76,19 +76,41 @@ dotnet run --project practice/OopPractice
 
    `src/LibrarySystem.Web/appsettings.Development.json`
 
-4. Restore dependencies:
+4. Configure the initial Admin account using .NET User Secrets.
+
+   Initialize User Secrets:
+
+   ```powershell
+   dotnet user-secrets init --project src/LibrarySystem.Web
+   ```
+
+   Set the Admin email:
+
+   ```powershell
+   dotnet user-secrets set "Seed:AdminEmail" "admin@example.com" --project src/LibrarySystem.Web
+   ```
+
+   Set the Admin password:
+
+   ```powershell
+   dotnet user-secrets set "Seed:AdminPassword" "YourStrongPassword123!" --project src/LibrarySystem.Web
+   ```
+
+   Replace the example email and password with your own credentials. If User Secrets has already been initialized, you can skip the initialization command. Do not commit real credentials to GitHub.
+
+5. Restore dependencies:
 
    ```bash
    dotnet restore LibrarySystem.slnx
    ```
 
-5. Apply database migrations:
+6. Apply database migrations:
 
    ```bash
    dotnet ef database update -p src/LibrarySystem.Infrastructure -s src/LibrarySystem.Web
    ```
 
-6. Run the application:
+7. Run the application:
 
    ```bash
    dotnet run --project src/LibrarySystem.Web
