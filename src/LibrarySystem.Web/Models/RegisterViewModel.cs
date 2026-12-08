@@ -10,7 +10,7 @@ public class RegisterViewModel
 
     [Display(Name = "Account_Email")]
     [Required(ErrorMessage = "Validation_Required")]
-    [EmailAddress]
+    [EmailAddress(ErrorMessage = "Validation_Email")]
     public string Email { get; set; } = string.Empty;
 
     [Display(Name = "Account_Password")]
@@ -19,6 +19,7 @@ public class RegisterViewModel
     public string Password { get; set; } = string.Empty;
 
     [Display(Name = "Account_ConfirmPassword")]
+    [Required(ErrorMessage = "Validation_Required")]
     [DataType(DataType.Password)]
     [Compare(nameof(Password), ErrorMessage = "Validation_PasswordsDoNotMatch")]
     public string ConfirmPassword { get; set; } = string.Empty;
