@@ -60,4 +60,10 @@
 	<data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
   <value>Le mot de passe et sa confirmation ne correspondent pas.</value>
 </data>
+    <data name="Account_InvalidCredentials" xml:space="preserve"><value>Adresse e-mail ou mot de passe incorrect.</value></data>
+    <data name="Role_Admin" xml:space="preserve"><value>Administrateur</value></data>
+    <data name="Role_Librarian" xml:space="preserve"><value>Bibliothécaire</value></data>
+    <data name="Role_Borrower" xml:space="preserve"><value>Emprunteur</value></data>
+    <data name="Brand_Name" xml:space="preserve"><value>Système de bibliothèque</value></data>
+    <data name="Footer_Copyright" xml:space="preserve"><value>© 2026</value></data>
 </root>

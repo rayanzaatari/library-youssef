@@ -61,4 +61,10 @@
 	<data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
   <value>The password and confirmation password do not match.</value>
 </data>
+    <data name="Account_InvalidCredentials" xml:space="preserve"><value>Invalid email or password.</value></data>
+    <data name="Role_Admin" xml:space="preserve"><value>Admin</value></data>
+    <data name="Role_Librarian" xml:space="preserve"><value>Librarian</value></data>
+    <data name="Role_Borrower" xml:space="preserve"><value>Borrower</value></data>
+    <data name="Brand_Name" xml:space="preserve"><value>Library System</value></data>
+    <data name="Footer_Copyright" xml:space="preserve"><value>© 2026</value></data>
 </root>

@@ -61,4 +61,10 @@
 	<data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
   <value>كلمة المرور وتأكيد كلمة المرور غير متطابقتين.</value>
 </data>
+    <data name="Account_InvalidCredentials" xml:space="preserve"><value>البريد الإلكتروني أو كلمة المرور غير صحيحة.</value></data>
+    <data name="Role_Admin" xml:space="preserve"><value>مدير النظام</value></data>
+    <data name="Role_Librarian" xml:space="preserve"><value>أمين المكتبة</value></data>
+    <data name="Role_Borrower" xml:space="preserve"><value>مستعير</value></data>
+    <data name="Brand_Name" xml:space="preserve"><value>نظام المكتبة</value></data>
+    <data name="Footer_Copyright" xml:space="preserve"><value>© 2026</value></data>
 </root>

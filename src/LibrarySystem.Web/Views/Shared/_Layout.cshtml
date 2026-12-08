@@ -1,4 +1,4 @@
-﻿
+
 @using System.Globalization
 
 @{
@@ -13,7 +13,7 @@ var direction = isRtl ? "rtl" : "ltr";
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-		<title>@ViewData["Title"] - LibrarySystem.Web</title>
+		<title>@ViewData["Title"] - @L["Brand_Name"]</title>
 
 		<script type="importmap"></script>
 
@@ -41,8 +41,8 @@ var direction = isRtl ? "rtl" : "ltr";
 					   asp-area=""
 					   asp-controller="Home"
 					   asp-action="Index">
-						LibrarySystem.Web
-					</a>
+                                                @L["Brand_Name"]
+                                        </a>
 
 					<button class="navbar-toggler"
 							type="button"
@@ -137,7 +137,7 @@ var direction = isRtl ? "rtl" : "ltr";
 
 		<footer class="border-top footer text-muted">
 			<div class="container">
-				&copy; 2026 - LibrarySystem.Web -
+				@L["Footer_Copyright"] - @L["Brand_Name"] -
 
 				<a asp-area=""
 				   asp-controller="Home"

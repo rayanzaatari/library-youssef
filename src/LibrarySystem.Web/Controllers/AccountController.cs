@@ -1,8 +1,9 @@
-using LibrarySystem.Application.Constants;
+﻿using LibrarySystem.Application.Constants;
 using LibrarySystem.Infrastructure.Identity;
 using LibrarySystem.Web.ViewModels;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Localization;
 
 namespace LibrarySystem.Web.Controllers;
 
@@ -10,13 +11,16 @@ public class AccountController : Controller
 {
     private readonly UserManager<ApplicationUser> _userManager;
     private readonly SignInManager<ApplicationUser> _signInManager;
+    private readonly IStringLocalizer<SharedResource> _localizer;
 
     public AccountController(
         UserManager<ApplicationUser> userManager,
-        SignInManager<ApplicationUser> signInManager)
+        SignInManager<ApplicationUser> signInManager,
+        IStringLocalizer<SharedResource> localizer)
     {
         _userManager = userManager;
         _signInManager = signInManager;
+        _localizer = localizer;
     }
 
     [HttpGet]
@@ -100,7 +104,7 @@ public class AccountController : Controller
         if (!result.Succeeded)
         {
             // Temporary text. We will move it to the resource files later.
-            ModelState.AddModelError(string.Empty, "Invalid email or password.");
+            ModelState.AddModelError(string.Empty, _localizer["Account_InvalidCredentials"]);
             return View(model);
         }
 
