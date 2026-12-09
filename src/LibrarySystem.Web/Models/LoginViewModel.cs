@@ -6,7 +6,7 @@ public class LoginViewModel
 {
     [Display(Name = "Account_Email")]
     [Required(ErrorMessage = "Validation_Required")]
-    [EmailAddress]
+    [EmailAddress(ErrorMessage = "Validation_Email")]
     public string Email { get; set; } = string.Empty;
 
     [Display(Name = "Account_Password")]
