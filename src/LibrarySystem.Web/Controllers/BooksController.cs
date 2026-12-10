@@ -1,3 +1,4 @@
+using LibrarySystem.Application.Constants;
 using LibrarySystem.Application.Interfaces.Services;
 using LibrarySystem.Domain.Common;
 using LibrarySystem.Web.ViewModels;
@@ -7,7 +8,7 @@ using Microsoft.AspNetCore.Mvc.Rendering;
 
 namespace LibrarySystem.Web.Controllers;
 
-[Authorize(Roles = "Admin,Head Librarian,Cataloguer,Circulation")]
+[Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian + "," + AppRoles.Borrower)]
 public class BooksController : Controller
 {
     private readonly IBookService _bookService;
@@ -24,9 +25,13 @@ public class BooksController : Controller
         _categoryService = categoryService;
     }
 
-    public async Task<IActionResult> Index(CancellationToken cancellationToken)
+    public async Task<IActionResult> Index(
+        string? searchTerm,
+        int? categoryId,
+        CancellationToken cancellationToken)
     {
-        var books = await _bookService.GetAllAsync(cancellationToken);
+        var books = await _bookService.SearchAsync(
+            searchTerm, categoryId, cancellationToken);
 
         var model = books.Select(book => new BookListViewModel
         {
@@ -39,9 +44,18 @@ public class BooksController : Controller
             AvailableCopies = book.AvailableCopies
         }).ToList();
 
+        ViewBag.SearchTerm = searchTerm;
+        ViewBag.CategoryId = categoryId;
+        ViewBag.Categories = new SelectList(
+            await _categoryService.GetAllAsync(cancellationToken),
+            "Id",
+            "Name",
+            categoryId);
+
         return View(model);
     }
 
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     public async Task<IActionResult> Create(CancellationToken cancellationToken)
     {
         var model = new BookViewModel();
@@ -51,6 +65,7 @@ public class BooksController : Controller
 
     [HttpPost]
     [ValidateAntiForgeryToken]
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     public async Task<IActionResult> Create(
         BookViewModel model,
         CancellationToken cancellationToken)
@@ -68,6 +83,7 @@ public class BooksController : Controller
                 model.Title,
                 model.AuthorId,
                 model.CategoryId,
+                model.OpeningStock,
                 cancellationToken);
 
             TempData["Success"] = "Book created successfully.";
@@ -81,6 +97,7 @@ public class BooksController : Controller
         }
     }
 
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     public async Task<IActionResult> Edit(
         int id,
         CancellationToken cancellationToken)
@@ -105,6 +122,7 @@ public class BooksController : Controller
 
     [HttpPost]
     [ValidateAntiForgeryToken]
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     public async Task<IActionResult> Edit(
         int id,
         BookViewModel model,
@@ -112,6 +130,8 @@ public class BooksController : Controller
     {
         if (id != model.Id)
             return BadRequest();
+
+        ModelState.Remove(nameof(model.OpeningStock));
 
         if (!ModelState.IsValid)
         {
@@ -140,7 +160,30 @@ public class BooksController : Controller
         }
     }
 
+    [AllowAnonymous]
+    public async Task<IActionResult> Details(
+        int id,
+        CancellationToken cancellationToken)
+    {
+        var book = await _bookService.GetByIdAsync(id, cancellationToken);
+
+        if (book is null)
+            return NotFound();
+
+        return View(new BookListViewModel
+        {
+            Id = book.Id,
+            Isbn = book.Isbn,
+            Title = book.Title,
+            AuthorName = book.Author?.FullName ?? string.Empty,
+            CategoryName = book.Category?.Name ?? string.Empty,
+            TotalCopies = book.TotalCopies,
+            AvailableCopies = book.AvailableCopies
+        });
+    }
+
     [HttpGet]
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     [ActionName("Delete")]
     public async Task<IActionResult> ConfirmDelete(
         int id,
@@ -162,8 +205,10 @@ public class BooksController : Controller
             AvailableCopies = book.AvailableCopies
         });
     }
+
     [HttpPost]
     [ValidateAntiForgeryToken]
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     public async Task<IActionResult> Delete(
         int id,
         CancellationToken cancellationToken)

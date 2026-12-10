@@ -1,4 +1,4 @@
-﻿@model LibrarySystem.Web.ViewModels.BookViewModel
+@model LibrarySystem.Web.ViewModels.BookViewModel
 
 @{
     ViewData["Title"] = "Create Book";
@@ -38,6 +38,12 @@
                         <option value="">Select a category</option>
                     </select>
                     <span asp-validation-for="CategoryId" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="OpeningStock" class="form-label"></label>
+                    <input asp-for="OpeningStock" type="number" min="1" class="form-control" />
+                    <span asp-validation-for="OpeningStock" class="text-danger"></span>
                 </div>
 
                 <button type="submit" class="btn btn-primary">Save</button>
