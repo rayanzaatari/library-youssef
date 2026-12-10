@@ -1,10 +1,16 @@
-﻿using LibrarySystem.Domain.Entities;
+﻿
+using LibrarySystem.Domain.Entities;
 
 namespace LibrarySystem.Application.Interfaces.Repositories;
 
 public interface IBookRepository
 {
     Task<IReadOnlyList<Book>> GetAllAsync(
+        CancellationToken cancellationToken = default);
+
+    Task<IReadOnlyList<Book>> SearchAsync(
+        string? searchTerm,
+        int? categoryId,
         CancellationToken cancellationToken = default);
 
     Task<Book?> GetByIdAsync(
