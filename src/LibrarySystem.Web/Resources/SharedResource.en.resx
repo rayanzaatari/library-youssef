@@ -1,70 +1,138 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>2.0</value>
-	</resheader>
-	<data name="Nav_Home" xml:space="preserve">
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="Nav_Home" xml:space="preserve">
     <value>Home</value>
   </data>
-	<data name="Nav_Privacy" xml:space="preserve">
+  <data name="Nav_Privacy" xml:space="preserve">
     <value>Privacy</value>
   </data>
-	<data name="Nav_Language" xml:space="preserve">
+  <data name="Nav_Language" xml:space="preserve">
     <value>Language</value>
   </data>
-	<data name="Account_Login" xml:space="preserve">
+  <data name="Account_Login" xml:space="preserve">
     <value>Login</value>
   </data>
-	<data name="Account_Register" xml:space="preserve">
+  <data name="Account_Register" xml:space="preserve">
     <value>Register</value>
   </data>
-	<data name="Account_Logout" xml:space="preserve">
+  <data name="Account_Logout" xml:space="preserve">
     <value>Logout</value>
   </data>
-	<data name="Home_Title" xml:space="preserve"><value>Home Page</value></data>
-	<data name="Home_Welcome" xml:space="preserve"><value>Welcome</value></data>
-	<data name="Home_LearnAbout" xml:space="preserve"><value>Learn about</value></data>
-	<data name="Home_AspNetCoreLink" xml:space="preserve"><value>building Web apps with ASP.NET Core</value></data>
-	<data name="Privacy_Title" xml:space="preserve"><value>Privacy Policy</value></data>
-	<data name="Privacy_Heading" xml:space="preserve"><value>Privacy Policy</value></data>
-	<data name="Privacy_Description" xml:space="preserve"><value>Use this page to detail your site's privacy policy.</value></data>
-	<data name="Account_Email" xml:space="preserve">
+  <data name="Home_Title" xml:space="preserve">
+    <value>Home Page</value>
+  </data>
+  <data name="Home_Welcome" xml:space="preserve">
+    <value>Welcome</value>
+  </data>
+  <data name="Home_LearnAbout" xml:space="preserve">
+    <value>Learn about</value>
+  </data>
+  <data name="Home_AspNetCoreLink" xml:space="preserve">
+    <value>building Web apps with ASP.NET Core</value>
+  </data>
+  <data name="Privacy_Title" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+  <data name="Privacy_Heading" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+  <data name="Privacy_Description" xml:space="preserve">
+    <value>Use this page to detail your site's privacy policy.</value>
+  </data>
+  <data name="Account_Email" xml:space="preserve">
   <value>Email Address</value>
 </data>
-	<data name="Account_Password" xml:space="preserve">
+  <data name="Account_Password" xml:space="preserve">
   <value>Password</value>
 </data>
-	<data name="Account_RememberMe" xml:space="preserve">
+  <data name="Account_RememberMe" xml:space="preserve">
   <value>Remember me</value>
 </data>
-	<data name="Validation_Required" xml:space="preserve">
+  <data name="Validation_Required" xml:space="preserve">
   <value>{0} is required.</value>
 </data>
-	<data name="Validation_Email" xml:space="preserve">
+  <data name="Validation_Email" xml:space="preserve">
   <value>Please enter a valid email address.</value>
 </data>
-	<data name="Account_FullName" xml:space="preserve">
+  <data name="Account_FullName" xml:space="preserve">
   <value>Full Name</value>
 </data>
-	<data name="Account_ConfirmPassword" xml:space="preserve">
+  <data name="Account_ConfirmPassword" xml:space="preserve">
   <value>Confirm Password</value>
 </data>
-	<data name="Account_AccessDenied" xml:space="preserve">
+  <data name="Account_AccessDenied" xml:space="preserve">
   <value>Access Denied</value>
 </data>
-	<data name="Account_AccessDeniedMessage" xml:space="preserve">
+  <data name="Account_AccessDeniedMessage" xml:space="preserve">
   <value>You do not have permission to access this page.</value>
 </data>
-	<data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
+  <data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
   <value>The password and confirmation password do not match.</value>
 </data>
-    <data name="Account_InvalidCredentials" xml:space="preserve"><value>Invalid email or password.</value></data>
-    <data name="Role_Admin" xml:space="preserve"><value>Admin</value></data>
-    <data name="Role_Librarian" xml:space="preserve"><value>Librarian</value></data>
-    <data name="Role_Borrower" xml:space="preserve"><value>Borrower</value></data>
-    <data name="Brand_Name" xml:space="preserve"><value>Library System</value></data>
-    <data name="Footer_Copyright" xml:space="preserve"><value>© 2026</value></data>
+  <data name="Account_InvalidCredentials" xml:space="preserve">
+    <value>Invalid email or password.</value>
+  </data>
+  <data name="Role_Admin" xml:space="preserve">
+    <value>Admin</value>
+  </data>
+  <data name="Role_Librarian" xml:space="preserve">
+    <value>Librarian</value>
+  </data>
+  <data name="Role_Borrower" xml:space="preserve">
+    <value>Borrower</value>
+  </data>
+  <data name="Brand_Name" xml:space="preserve">
+    <value>Library System</value>
+  </data>
+  <data name="Footer_Copyright" xml:space="preserve">
+    <value>Â© 2026</value>
+  </data>
+  <data name="AdminUsers_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="AdminUsers_ConfirmDeactivate" xml:space="preserve">
+    <value>Are you sure you want to deactivate this user?</value>
+  </data>
+  <data name="AdminUsers_You" xml:space="preserve">
+    <value>You</value>
+  </data>
+  <data name="AdminUsers_Deactivate" xml:space="preserve">
+    <value>Deactivate</value>
+  </data>
+  <data name="AdminUsers_Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="AdminUsers_Deactivated" xml:space="preserve">
+    <value>Deactivated</value>
+  </data>
+  <data name="AdminUsers_CreateDescription" xml:space="preserve">
+    <value>Create a new account with the Librarian role.</value>
+  </data>
+  <data name="AdminUsers_Role" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="AdminUsers_ChangeRole" xml:space="preserve">
+    <value>Change Role</value>
+  </data>
+  <data name="AdminUsers_CreateLibrarian" xml:space="preserve">
+    <value>Create Librarian</value>
+  </data>
+  <data name="AdminUsers_Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="AdminUsers_ProtectedAccount" xml:space="preserve">
+    <value>Protected account</value>
+  </data>
+  <data name="AdminUsers_Title" xml:space="preserve">
+    <value>User Management</value>
+  </data>
+  <data name="AdminUsers_Actions" xml:space="preserve">
+    <value>Actions</value>
+  </data>
 </root>

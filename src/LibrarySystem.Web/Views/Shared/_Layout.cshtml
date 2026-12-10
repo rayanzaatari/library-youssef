@@ -76,6 +76,17 @@ var direction = isRtl ? "rtl" : "ltr";
 								</a>
 							</li>
 
+                                                        @if (User.IsInRole("Admin"))
+                                                        {
+                                                            <li class="nav-item">
+                                                                <a class="nav-link text-dark"
+                                                                   asp-controller="AdminUsers"
+                                                                   asp-action="Index">
+                                                                    @L["AdminUsers_Title"]
+                                                                </a>
+                                                            </li>
+                                                        }
+
 						</ul>
 
 						<ul class="navbar-nav">

@@ -1,4 +1,4 @@
-﻿using LibrarySystem.Application.Constants;
+using LibrarySystem.Application.Constants;
 using LibrarySystem.Infrastructure.Identity;
 using LibrarySystem.Web.ViewModels;
 using Microsoft.AspNetCore.Identity;
@@ -95,8 +95,19 @@ public class AccountController : Controller
             return View(model);
         }
 
+        var user = await _userManager.FindByEmailAsync(model.Email);
+
+        if (user == null || !user.IsActive)
+        {
+            ModelState.AddModelError(
+                string.Empty,
+                _localizer["Account_InvalidCredentials"]);
+
+            return View(model);
+        }
+
         var result = await _signInManager.PasswordSignInAsync(
-            model.Email,
+            user.UserName!,
             model.Password,
             model.RememberMe,
             lockoutOnFailure: false);

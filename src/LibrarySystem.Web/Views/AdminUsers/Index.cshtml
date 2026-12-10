@@ -1,0 +1,108 @@
+@model IEnumerable<AdminUserListItemViewModel>
+
+@{
+    ViewData["Title"] = L["AdminUsers_Title"];
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>@L["AdminUsers_Title"]</h1>
+    <a asp-action="Create" class="btn btn-primary">
+        @L["AdminUsers_CreateLibrarian"]
+    </a>
+</div>
+
+@if (TempData["AdminUsersMessage"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["AdminUsersMessage"]
+    </div>
+}
+
+@if (TempData["AdminUsersError"] != null)
+{
+    <div class="alert alert-danger">
+        @TempData["AdminUsersError"]
+    </div>
+}
+
+<div class="table-responsive">
+    <table class="table table-bordered table-hover align-middle">
+        <thead class="table-light">
+            <tr>
+                <th>@L["Account_FullName"]</th>
+                <th>@L["Account_Email"]</th>
+                <th>@L["AdminUsers_Role"]</th>
+                <th>@L["AdminUsers_Status"]</th>
+                <th>@L["AdminUsers_Actions"]</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var user in Model)
+            {
+                <tr>
+                    <td>
+                        @user.FullName
+                        @if (user.IsCurrentUser)
+                        {
+                            <span class="badge bg-info text-dark">
+                                @L["AdminUsers_You"]
+                            </span>
+                        }
+                    </td>
+                    <td>@user.Email</td>
+                    <td>@user.Role</td>
+                    <td>
+                        @if (user.IsActive)
+                        {
+                            <span class="badge bg-success">
+                                @L["AdminUsers_Active"]
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">
+                                @L["AdminUsers_Deactivated"]
+                            </span>
+                        }
+                    </td>
+                    <td>
+                        @if (!user.IsCurrentUser && user.IsActive)
+                        {
+                            <form asp-action="ChangeRole" method="post" class="d-inline-flex gap-2 mb-2">
+                                <input type="hidden" name="UserId" value="@user.Id" />
+
+                                <select name="Role" class="form-select form-select-sm">
+                                    <option value="Admin">Admin</option>
+                                    <option value="Librarian">Librarian</option>
+                                    <option value="Borrower">Borrower</option>
+                                </select>
+
+                                <button type="submit" class="btn btn-sm btn-outline-primary">
+                                    @L["AdminUsers_ChangeRole"]
+                                </button>
+                            </form>
+
+                            <form asp-action="Deactivate" asp-route-id="@user.Id"
+                                  method="post" class="d-inline"
+                                  onsubmit="return confirm('@L["AdminUsers_ConfirmDeactivate"]');">
+                                <button type="submit" class="btn btn-sm btn-outline-danger">
+                                    @L["AdminUsers_Deactivate"]
+                                </button>
+                            </form>
+                        }
+                        else if (user.IsCurrentUser)
+                        {
+                            <span class="text-muted">
+                                @L["AdminUsers_ProtectedAccount"]
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="text-muted">—</span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

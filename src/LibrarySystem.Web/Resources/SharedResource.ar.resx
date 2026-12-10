@@ -1,70 +1,138 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>2.0</value>
-	</resheader>
-	<data name="Nav_Home" xml:space="preserve">
-    <value>الرئيسية</value>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="Nav_Home" xml:space="preserve">
+    <value>Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</value>
   </data>
-	<data name="Nav_Privacy" xml:space="preserve">
-    <value>الخصوصية</value>
+  <data name="Nav_Privacy" xml:space="preserve">
+    <value>Ø§Ù„Ø®ØµÙˆØµÙŠØ©</value>
   </data>
-	<data name="Nav_Language" xml:space="preserve">
-    <value>اللغة</value>
+  <data name="Nav_Language" xml:space="preserve">
+    <value>Ø§Ù„Ù„ØºØ©</value>
   </data>
-	<data name="Account_Login" xml:space="preserve">
-    <value>تسجيل الدخول</value>
+  <data name="Account_Login" xml:space="preserve">
+    <value>ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø¯Ø®ÙˆÙ„</value>
   </data>
-	<data name="Account_Register" xml:space="preserve">
-    <value>إنشاء حساب</value>
+  <data name="Account_Register" xml:space="preserve">
+    <value>Ø¥Ù†Ø´Ø§Ø¡ Ø­Ø³Ø§Ø¨</value>
   </data>
-	<data name="Account_Logout" xml:space="preserve">
-    <value>تسجيل الخروج</value>
+  <data name="Account_Logout" xml:space="preserve">
+    <value>ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø®Ø±ÙˆØ¬</value>
   </data>
-	<data name="Home_Title" xml:space="preserve"><value>الصفحة الرئيسية</value></data>
-	<data name="Home_Welcome" xml:space="preserve"><value>أهلاً وسهلاً</value></data>
-	<data name="Home_LearnAbout" xml:space="preserve"><value>تعرّف على</value></data>
-	<data name="Home_AspNetCoreLink" xml:space="preserve"><value>إنشاء تطبيقات الويب باستخدام ASP.NET Core</value></data>
-	<data name="Privacy_Title" xml:space="preserve"><value>سياسة الخصوصية</value></data>
-	<data name="Privacy_Heading" xml:space="preserve"><value>سياسة الخصوصية</value></data>
-	<data name="Privacy_Description" xml:space="preserve"><value>استخدم هذه الصفحة لتوضيح سياسة الخصوصية الخاصة بموقعك.</value></data>
-	<data name="Account_Email" xml:space="preserve">
-  <value>البريد الإلكتروني</value>
+  <data name="Home_Title" xml:space="preserve">
+    <value>Ø§Ù„ØµÙØ­Ø© Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</value>
+  </data>
+  <data name="Home_Welcome" xml:space="preserve">
+    <value>Ø£Ù‡Ù„Ø§Ù‹ ÙˆØ³Ù‡Ù„Ø§Ù‹</value>
+  </data>
+  <data name="Home_LearnAbout" xml:space="preserve">
+    <value>ØªØ¹Ø±Ù‘Ù Ø¹Ù„Ù‰</value>
+  </data>
+  <data name="Home_AspNetCoreLink" xml:space="preserve">
+    <value>Ø¥Ù†Ø´Ø§Ø¡ ØªØ·Ø¨ÙŠÙ‚Ø§Øª Ø§Ù„ÙˆÙŠØ¨ Ø¨Ø§Ø³ØªØ®Ø¯Ø§Ù… ASP.NET Core</value>
+  </data>
+  <data name="Privacy_Title" xml:space="preserve">
+    <value>Ø³ÙŠØ§Ø³Ø© Ø§Ù„Ø®ØµÙˆØµÙŠØ©</value>
+  </data>
+  <data name="Privacy_Heading" xml:space="preserve">
+    <value>Ø³ÙŠØ§Ø³Ø© Ø§Ù„Ø®ØµÙˆØµÙŠØ©</value>
+  </data>
+  <data name="Privacy_Description" xml:space="preserve">
+    <value>Ø§Ø³ØªØ®Ø¯Ù… Ù‡Ø°Ù‡ Ø§Ù„ØµÙØ­Ø© Ù„ØªÙˆØ¶ÙŠØ­ Ø³ÙŠØ§Ø³Ø© Ø§Ù„Ø®ØµÙˆØµÙŠØ© Ø§Ù„Ø®Ø§ØµØ© Ø¨Ù…ÙˆÙ‚Ø¹Ùƒ.</value>
+  </data>
+  <data name="Account_Email" xml:space="preserve">
+  <value>Ø§Ù„Ø¨Ø±ÙŠØ¯ Ø§Ù„Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ</value>
 </data>
-	<data name="Account_Password" xml:space="preserve">
-  <value>كلمة المرور</value>
+  <data name="Account_Password" xml:space="preserve">
+  <value>ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ±</value>
 </data>
-	<data name="Account_RememberMe" xml:space="preserve">
-  <value>تذكرني</value>
+  <data name="Account_RememberMe" xml:space="preserve">
+  <value>ØªØ°ÙƒØ±Ù†ÙŠ</value>
 </data>
-	<data name="Validation_Required" xml:space="preserve">
-  <value>حقل {0} مطلوب.</value>
+  <data name="Validation_Required" xml:space="preserve">
+  <value>Ø­Ù‚Ù„ {0} Ù…Ø·Ù„ÙˆØ¨.</value>
 </data>
-	<data name="Validation_Email" xml:space="preserve">
-  <value>يرجى إدخال عنوان بريد إلكتروني صالح.</value>
+  <data name="Validation_Email" xml:space="preserve">
+  <value>ÙŠØ±Ø¬Ù‰ Ø¥Ø¯Ø®Ø§Ù„ Ø¹Ù†ÙˆØ§Ù† Ø¨Ø±ÙŠØ¯ Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ ØµØ§Ù„Ø­.</value>
 </data>
-	<data name="Account_FullName" xml:space="preserve">
-  <value>الاسم الكامل</value>
+  <data name="Account_FullName" xml:space="preserve">
+  <value>Ø§Ù„Ø§Ø³Ù… Ø§Ù„ÙƒØ§Ù…Ù„</value>
 </data>
-	<data name="Account_ConfirmPassword" xml:space="preserve">
-  <value>تأكيد كلمة المرور</value>
+  <data name="Account_ConfirmPassword" xml:space="preserve">
+  <value>ØªØ£ÙƒÙŠØ¯ ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ±</value>
 </data>
-	<data name="Account_AccessDenied" xml:space="preserve">
-  <value>تم رفض الوصول</value>
+  <data name="Account_AccessDenied" xml:space="preserve">
+  <value>ØªÙ… Ø±ÙØ¶ Ø§Ù„ÙˆØµÙˆÙ„</value>
 </data>
-	<data name="Account_AccessDeniedMessage" xml:space="preserve">
-  <value>ليس لديك صلاحية للوصول إلى هذه الصفحة.</value>
+  <data name="Account_AccessDeniedMessage" xml:space="preserve">
+  <value>Ù„ÙŠØ³ Ù„Ø¯ÙŠÙƒ ØµÙ„Ø§Ø­ÙŠØ© Ù„Ù„ÙˆØµÙˆÙ„ Ø¥Ù„Ù‰ Ù‡Ø°Ù‡ Ø§Ù„ØµÙØ­Ø©.</value>
 </data>
-	<data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
-  <value>كلمة المرور وتأكيد كلمة المرور غير متطابقتين.</value>
+  <data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
+  <value>ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ± ÙˆØªØ£ÙƒÙŠØ¯ ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ± ØºÙŠØ± Ù…ØªØ·Ø§Ø¨Ù‚ØªÙŠÙ†.</value>
 </data>
-    <data name="Account_InvalidCredentials" xml:space="preserve"><value>البريد الإلكتروني أو كلمة المرور غير صحيحة.</value></data>
-    <data name="Role_Admin" xml:space="preserve"><value>مدير النظام</value></data>
-    <data name="Role_Librarian" xml:space="preserve"><value>أمين المكتبة</value></data>
-    <data name="Role_Borrower" xml:space="preserve"><value>مستعير</value></data>
-    <data name="Brand_Name" xml:space="preserve"><value>نظام المكتبة</value></data>
-    <data name="Footer_Copyright" xml:space="preserve"><value>© 2026</value></data>
+  <data name="Account_InvalidCredentials" xml:space="preserve">
+    <value>Ø§Ù„Ø¨Ø±ÙŠØ¯ Ø§Ù„Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ Ø£Ùˆ ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ± ØºÙŠØ± ØµØ­ÙŠØ­Ø©.</value>
+  </data>
+  <data name="Role_Admin" xml:space="preserve">
+    <value>Ù…Ø¯ÙŠØ± Ø§Ù„Ù†Ø¸Ø§Ù…</value>
+  </data>
+  <data name="Role_Librarian" xml:space="preserve">
+    <value>Ø£Ù…ÙŠÙ† Ø§Ù„Ù…ÙƒØªØ¨Ø©</value>
+  </data>
+  <data name="Role_Borrower" xml:space="preserve">
+    <value>Ù…Ø³ØªØ¹ÙŠØ±</value>
+  </data>
+  <data name="Brand_Name" xml:space="preserve">
+    <value>Ù†Ø¸Ø§Ù… Ø§Ù„Ù…ÙƒØªØ¨Ø©</value>
+  </data>
+  <data name="Footer_Copyright" xml:space="preserve">
+    <value>Â© 2026</value>
+  </data>
+  <data name="AdminUsers_Cancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="AdminUsers_ConfirmDeactivate" xml:space="preserve">
+    <value>هل أنت متأكد من رغبتك في تعطيل هذا المستخدم؟</value>
+  </data>
+  <data name="AdminUsers_You" xml:space="preserve">
+    <value>أنت</value>
+  </data>
+  <data name="AdminUsers_Deactivate" xml:space="preserve">
+    <value>تعطيل الحساب</value>
+  </data>
+  <data name="AdminUsers_Active" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="AdminUsers_Deactivated" xml:space="preserve">
+    <value>غير نشط</value>
+  </data>
+  <data name="AdminUsers_CreateDescription" xml:space="preserve">
+    <value>إنشاء حساب جديد بصلاحية أمين مكتبة.</value>
+  </data>
+  <data name="AdminUsers_Role" xml:space="preserve">
+    <value>الدور</value>
+  </data>
+  <data name="AdminUsers_ChangeRole" xml:space="preserve">
+    <value>تغيير الدور</value>
+  </data>
+  <data name="AdminUsers_CreateLibrarian" xml:space="preserve">
+    <value>إنشاء حساب أمين مكتبة</value>
+  </data>
+  <data name="AdminUsers_Status" xml:space="preserve">
+    <value>الحالة</value>
+  </data>
+  <data name="AdminUsers_ProtectedAccount" xml:space="preserve">
+    <value>حساب محمي</value>
+  </data>
+  <data name="AdminUsers_Title" xml:space="preserve">
+    <value>إدارة المستخدمين</value>
+  </data>
+  <data name="AdminUsers_Actions" xml:space="preserve">
+    <value>الإجراءات</value>
+  </data>
 </root>
