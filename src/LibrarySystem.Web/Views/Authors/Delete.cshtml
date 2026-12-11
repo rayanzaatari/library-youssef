@@ -1,0 +1,28 @@
+﻿@model LibrarySystem.Web.ViewModels.AuthorViewModel
+
+@{
+    ViewData["Title"] = "Delete Author";
+}
+
+<h1>Delete Author</h1>
+
+<h4>Are you sure you want to delete this author?</h4>
+
+<div class="card p-3 mt-3">
+    <dl class="row">
+        <dt class="col-sm-3">Full Name</dt>
+        <dd class="col-sm-9">@Model.FullName</dd>
+    </dl>
+
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+
+        <button type="submit" class="btn btn-danger">
+            Confirm Delete
+        </button>
+
+        <a asp-action="Index" class="btn btn-secondary">
+            Cancel
+        </a>
+    </form>
+</div>

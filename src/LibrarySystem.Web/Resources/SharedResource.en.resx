@@ -1,70 +1,171 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>2.0</value>
-	</resheader>
-	<data name="Nav_Home" xml:space="preserve">
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="Nav_Home" xml:space="preserve">
     <value>Home</value>
   </data>
-	<data name="Nav_Privacy" xml:space="preserve">
+  <data name="Nav_Privacy" xml:space="preserve">
     <value>Privacy</value>
   </data>
-	<data name="Nav_Language" xml:space="preserve">
+  <data name="Nav_Language" xml:space="preserve">
     <value>Language</value>
   </data>
-	<data name="Account_Login" xml:space="preserve">
+  <data name="Account_Login" xml:space="preserve">
     <value>Login</value>
   </data>
-	<data name="Account_Register" xml:space="preserve">
+  <data name="Account_Register" xml:space="preserve">
     <value>Register</value>
   </data>
-	<data name="Account_Logout" xml:space="preserve">
+  <data name="Account_Logout" xml:space="preserve">
     <value>Logout</value>
   </data>
-	<data name="Home_Title" xml:space="preserve"><value>Home Page</value></data>
-	<data name="Home_Welcome" xml:space="preserve"><value>Welcome</value></data>
-	<data name="Home_LearnAbout" xml:space="preserve"><value>Learn about</value></data>
-	<data name="Home_AspNetCoreLink" xml:space="preserve"><value>building Web apps with ASP.NET Core</value></data>
-	<data name="Privacy_Title" xml:space="preserve"><value>Privacy Policy</value></data>
-	<data name="Privacy_Heading" xml:space="preserve"><value>Privacy Policy</value></data>
-	<data name="Privacy_Description" xml:space="preserve"><value>Use this page to detail your site's privacy policy.</value></data>
-	<data name="Account_Email" xml:space="preserve">
+  <data name="Home_Title" xml:space="preserve">
+    <value>Home Page</value>
+  </data>
+  <data name="Home_Welcome" xml:space="preserve">
+    <value>Welcome</value>
+  </data>
+  <data name="Home_LearnAbout" xml:space="preserve">
+    <value>Learn about</value>
+  </data>
+  <data name="Home_AspNetCoreLink" xml:space="preserve">
+    <value>building Web apps with ASP.NET Core</value>
+  </data>
+  <data name="Privacy_Title" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+  <data name="Privacy_Heading" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+  <data name="Privacy_Description" xml:space="preserve">
+    <value>Use this page to detail your site's privacy policy.</value>
+  </data>
+  <data name="Account_Email" xml:space="preserve">
   <value>Email Address</value>
 </data>
-	<data name="Account_Password" xml:space="preserve">
+  <data name="Account_Password" xml:space="preserve">
   <value>Password</value>
 </data>
-	<data name="Account_RememberMe" xml:space="preserve">
+  <data name="Account_RememberMe" xml:space="preserve">
   <value>Remember me</value>
 </data>
-	<data name="Validation_Required" xml:space="preserve">
+  <data name="Validation_Required" xml:space="preserve">
   <value>{0} is required.</value>
 </data>
-	<data name="Validation_Email" xml:space="preserve">
+  <data name="Validation_Email" xml:space="preserve">
   <value>Please enter a valid email address.</value>
 </data>
-	<data name="Account_FullName" xml:space="preserve">
+  <data name="Account_FullName" xml:space="preserve">
   <value>Full Name</value>
 </data>
-	<data name="Account_ConfirmPassword" xml:space="preserve">
+  <data name="Account_ConfirmPassword" xml:space="preserve">
   <value>Confirm Password</value>
 </data>
-	<data name="Account_AccessDenied" xml:space="preserve">
+  <data name="Account_AccessDenied" xml:space="preserve">
   <value>Access Denied</value>
 </data>
-	<data name="Account_AccessDeniedMessage" xml:space="preserve">
+  <data name="Account_AccessDeniedMessage" xml:space="preserve">
   <value>You do not have permission to access this page.</value>
 </data>
-	<data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
+  <data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
   <value>The password and confirmation password do not match.</value>
 </data>
-    <data name="Account_InvalidCredentials" xml:space="preserve"><value>Invalid email or password.</value></data>
-    <data name="Role_Admin" xml:space="preserve"><value>Admin</value></data>
-    <data name="Role_Librarian" xml:space="preserve"><value>Librarian</value></data>
-    <data name="Role_Borrower" xml:space="preserve"><value>Borrower</value></data>
-    <data name="Brand_Name" xml:space="preserve"><value>Library System</value></data>
-    <data name="Footer_Copyright" xml:space="preserve"><value>© 2026</value></data>
+  <data name="Account_InvalidCredentials" xml:space="preserve">
+    <value>Invalid email or password.</value>
+  </data>
+  <data name="Role_Admin" xml:space="preserve">
+    <value>Admin</value>
+  </data>
+  <data name="Role_Librarian" xml:space="preserve">
+    <value>Librarian</value>
+  </data>
+  <data name="Role_Borrower" xml:space="preserve">
+    <value>Borrower</value>
+  </data>
+  <data name="Brand_Name" xml:space="preserve">
+    <value>Library System</value>
+  </data>
+  <data name="Footer_Copyright" xml:space="preserve">
+    <value>Â© 2026</value>
+  </data>
+  <data name="Loan_Actions">
+    <value>Actions</value>
+  </data>
+  <data name="Loan_Return">
+    <value>Return</value>
+  </data>
+  <data name="Loan_ReturnedSuccessfully">
+    <value>Book returned successfully.</value>
+  </data>
+  <data name="Loan_ConfirmReturn">
+    <value>Are you sure you want to mark this book as returned?</value>
+  </data>
+  <data name="Loan_AlreadyReturned">
+    <value>This loan has already been returned.</value>
+  </data>
+  <data name="Loan_NothingToReturn">
+    <value>There are no outstanding copies to return.</value>
+  </data>
+  <data name="Common_Cancel">
+    <value>Cancel</value>
+  </data>
+  <data name="Loan_Active">
+    <value>Active</value>
+  </data>
+  <data name="Loan_Book">
+    <value>Book</value>
+  </data>
+  <data name="Loan_BookRequired">
+    <value>Please select a book.</value>
+  </data>
+  <data name="Loan_BorrowedAt">
+    <value>Borrowed At</value>
+  </data>
+  <data name="Loan_Borrower">
+    <value>Borrower</value>
+  </data>
+  <data name="Loan_BorrowerRequired">
+    <value>Please select a borrower.</value>
+  </data>
+  <data name="Loan_BorrowerUnavailable">
+    <value>The selected borrower is unavailable.</value>
+  </data>
+  <data name="Loan_DueAt">
+    <value>Due Date</value>
+  </data>
+  <data name="Loan_DurationInformation">
+    <value>The loan period is 14 days.</value>
+  </data>
+  <data name="Loan_Issue">
+    <value>Issue Loan</value>
+  </data>
+  <data name="Loan_NoAvailableBooks">
+    <value>No books are currently available.</value>
+  </data>
+  <data name="Loan_NoBorrowers">
+    <value>No active borrowers are available.</value>
+  </data>
+  <data name="Loan_NoLoans">
+    <value>No loans have been recorded yet.</value>
+  </data>
+  <data name="Loan_Returned">
+    <value>Returned</value>
+  </data>
+  <data name="Loan_SelectBook">
+    <value>Select a book</value>
+  </data>
+  <data name="Loan_SelectBorrower">
+    <value>Select a borrower</value>
+  </data>
+  <data name="Loan_Status">
+    <value>Status</value>
+  </data>
+  <data name="Loan_Title">
+    <value>Loans</value>
+  </data>
 </root>

@@ -26,6 +26,22 @@ public class StockMovement
         CreatedAtUtc = nowUtc;
     }
 
+    public StockMovement(
+        Book book,
+        int quantity,
+        string reason,
+        string createdByUserId,
+        DateTime nowUtc)
+        : this(
+            book?.Id ?? throw new ArgumentNullException(nameof(book)),
+            quantity,
+            reason,
+            createdByUserId,
+            nowUtc)
+    {
+        Book = book;
+    }
+
     public int Id { get; private set; }
     public int BookId { get; private set; }
     public Book? Book { get; private set; }

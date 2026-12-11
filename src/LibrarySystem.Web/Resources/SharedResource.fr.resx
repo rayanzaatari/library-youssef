@@ -1,69 +1,168 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>2.0</value>
-	</resheader>
-	<data name="Nav_Home" xml:space="preserve">
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="Nav_Home" xml:space="preserve">
     <value>Accueil</value>
   </data>
-	<data name="Nav_Privacy" xml:space="preserve">
-    <value>Confidentialité</value>
+  <data name="Nav_Privacy" xml:space="preserve">
+    <value>ConfidentialitÃ©</value>
   </data>
-	<data name="Nav_Language" xml:space="preserve">
+  <data name="Nav_Language" xml:space="preserve">
     <value>Langue</value>
   </data>
-	<data name="Account_Login" xml:space="preserve">
+  <data name="Account_Login" xml:space="preserve">
     <value>Connexion</value>
   </data>
-	<data name="Account_Register" xml:space="preserve">
+  <data name="Account_Register" xml:space="preserve">
     <value>Inscription</value>
   </data>
-	<data name="Account_Logout" xml:space="preserve">
-    <value>Déconnexion</value>
+  <data name="Account_Logout" xml:space="preserve">
+    <value>DÃ©connexion</value>
   </data>
-	<data name="Home_Title" xml:space="preserve"><value>Page d'accueil</value></data>
-	<data name="Home_Welcome" xml:space="preserve"><value>Bienvenue</value></data>
-	<data name="Home_LearnAbout" xml:space="preserve"><value>Découvrez</value></data>
-	<data name="Home_AspNetCoreLink" xml:space="preserve"><value>la création d'applications Web avec ASP.NET Core</value></data>
-	<data name="Privacy_Title" xml:space="preserve"><value>Politique de confidentialité</value></data>
-	<data name="Privacy_Heading" xml:space="preserve"><value>Politique de confidentialité</value></data>
-	<data name="Account_Email" xml:space="preserve">
+  <data name="Home_Title" xml:space="preserve">
+    <value>Page d'accueil</value>
+  </data>
+  <data name="Home_Welcome" xml:space="preserve">
+    <value>Bienvenue</value>
+  </data>
+  <data name="Home_LearnAbout" xml:space="preserve">
+    <value>DÃ©couvrez</value>
+  </data>
+  <data name="Home_AspNetCoreLink" xml:space="preserve">
+    <value>la crÃ©ation d'applications Web avec ASP.NET Core</value>
+  </data>
+  <data name="Privacy_Title" xml:space="preserve">
+    <value>Politique de confidentialitÃ©</value>
+  </data>
+  <data name="Privacy_Heading" xml:space="preserve">
+    <value>Politique de confidentialitÃ©</value>
+  </data>
+  <data name="Account_Email" xml:space="preserve">
   <value>Adresse e-mail</value>
 </data>
-	<data name="Account_Password" xml:space="preserve">
+  <data name="Account_Password" xml:space="preserve">
   <value>Mot de passe</value>
 </data>
-	<data name="Account_RememberMe" xml:space="preserve">
+  <data name="Account_RememberMe" xml:space="preserve">
   <value>Se souvenir de moi</value>
 </data>
-	<data name="Validation_Required" xml:space="preserve">
+  <data name="Validation_Required" xml:space="preserve">
   <value>Le champ {0} est obligatoire.</value>
 </data>
-	<data name="Validation_Email" xml:space="preserve">
+  <data name="Validation_Email" xml:space="preserve">
   <value>Veuillez saisir une adresse e-mail valide.</value>
 </data>
-	<data name="Account_FullName" xml:space="preserve">
+  <data name="Account_FullName" xml:space="preserve">
   <value>Nom complet</value>
 </data>
-	<data name="Account_ConfirmPassword" xml:space="preserve">
+  <data name="Account_ConfirmPassword" xml:space="preserve">
   <value>Confirmer le mot de passe</value>
 </data>
-	<data name="Account_AccessDenied" xml:space="preserve">
-  <value>Accès refusé</value>
+  <data name="Account_AccessDenied" xml:space="preserve">
+  <value>AccÃ¨s refusÃ©</value>
 </data>
-	<data name="Account_AccessDeniedMessage" xml:space="preserve">
-  <value>Vous n'avez pas l'autorisation d'accéder à cette page.</value>
+  <data name="Account_AccessDeniedMessage" xml:space="preserve">
+  <value>Vous n'avez pas l'autorisation d'accÃ©der Ã  cette page.</value>
 </data>
-	<data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
+  <data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
   <value>Le mot de passe et sa confirmation ne correspondent pas.</value>
 </data>
-    <data name="Account_InvalidCredentials" xml:space="preserve"><value>Adresse e-mail ou mot de passe incorrect.</value></data>
-    <data name="Role_Admin" xml:space="preserve"><value>Administrateur</value></data>
-    <data name="Role_Librarian" xml:space="preserve"><value>Bibliothécaire</value></data>
-    <data name="Role_Borrower" xml:space="preserve"><value>Emprunteur</value></data>
-    <data name="Brand_Name" xml:space="preserve"><value>Système de bibliothèque</value></data>
-    <data name="Footer_Copyright" xml:space="preserve"><value>© 2026</value></data>
+  <data name="Account_InvalidCredentials" xml:space="preserve">
+    <value>Adresse e-mail ou mot de passe incorrect.</value>
+  </data>
+  <data name="Role_Admin" xml:space="preserve">
+    <value>Administrateur</value>
+  </data>
+  <data name="Role_Librarian" xml:space="preserve">
+    <value>BibliothÃ©caire</value>
+  </data>
+  <data name="Role_Borrower" xml:space="preserve">
+    <value>Emprunteur</value>
+  </data>
+  <data name="Brand_Name" xml:space="preserve">
+    <value>SystÃ¨me de bibliothÃ¨que</value>
+  </data>
+  <data name="Footer_Copyright" xml:space="preserve">
+    <value>Â© 2026</value>
+  </data>
+  <data name="Loan_Actions">
+    <value>Actions</value>
+  </data>
+  <data name="Loan_Return">
+    <value>Retourner</value>
+  </data>
+  <data name="Loan_ReturnedSuccessfully">
+    <value>Le livre a été retourné avec succès.</value>
+  </data>
+  <data name="Loan_ConfirmReturn">
+    <value>Voulez-vous vraiment enregistrer le retour de ce livre ?</value>
+  </data>
+  <data name="Loan_AlreadyReturned">
+    <value>Cet emprunt a déjà été retourné.</value>
+  </data>
+  <data name="Loan_NothingToReturn">
+    <value>Aucun exemplaire n'est en attente de retour.</value>
+  </data>
+  <data name="Common_Cancel">
+    <value>Annuler</value>
+  </data>
+  <data name="Loan_Active">
+    <value>En cours</value>
+  </data>
+  <data name="Loan_Book">
+    <value>Livre</value>
+  </data>
+  <data name="Loan_BookRequired">
+    <value>Veuillez sélectionner un livre.</value>
+  </data>
+  <data name="Loan_BorrowedAt">
+    <value>Date d'emprunt</value>
+  </data>
+  <data name="Loan_Borrower">
+    <value>Emprunteur</value>
+  </data>
+  <data name="Loan_BorrowerRequired">
+    <value>Veuillez sélectionner un emprunteur.</value>
+  </data>
+  <data name="Loan_BorrowerUnavailable">
+    <value>L'emprunteur sélectionné n'est pas disponible.</value>
+  </data>
+  <data name="Loan_DueAt">
+    <value>Date de retour prévue</value>
+  </data>
+  <data name="Loan_DurationInformation">
+    <value>La durée du prêt est de 14 jours.</value>
+  </data>
+  <data name="Loan_Issue">
+    <value>Enregistrer un emprunt</value>
+  </data>
+  <data name="Loan_NoAvailableBooks">
+    <value>Aucun livre n'est actuellement disponible.</value>
+  </data>
+  <data name="Loan_NoBorrowers">
+    <value>Aucun emprunteur actif n'est disponible.</value>
+  </data>
+  <data name="Loan_NoLoans">
+    <value>Aucun emprunt n'a encore été enregistré.</value>
+  </data>
+  <data name="Loan_Returned">
+    <value>Retourné</value>
+  </data>
+  <data name="Loan_SelectBook">
+    <value>Sélectionner un livre</value>
+  </data>
+  <data name="Loan_SelectBorrower">
+    <value>Sélectionner un emprunteur</value>
+  </data>
+  <data name="Loan_Status">
+    <value>Statut</value>
+  </data>
+  <data name="Loan_Title">
+    <value>Emprunts</value>
+  </data>
 </root>
