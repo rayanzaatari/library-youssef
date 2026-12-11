@@ -11,7 +11,8 @@ public interface IStockMovementRepository
         int bookId,
         CancellationToken cancellationToken = default);
 
-    Task AddAsync(
+    Task RecordStockChangeAsync(
+        Book book,
         StockMovement stockMovement,
         CancellationToken cancellationToken = default);
 }

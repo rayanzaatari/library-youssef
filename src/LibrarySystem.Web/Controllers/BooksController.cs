@@ -1,3 +1,4 @@
+using System.Security.Claims;
 using LibrarySystem.Application.Constants;
 using LibrarySystem.Application.Interfaces.Services;
 using LibrarySystem.Domain.Common;
@@ -14,15 +15,18 @@ public class BooksController : Controller
     private readonly IBookService _bookService;
     private readonly IAuthorService _authorService;
     private readonly ICategoryService _categoryService;
+    private readonly IStockMovementService _stockMovementService;
 
     public BooksController(
         IBookService bookService,
         IAuthorService authorService,
-        ICategoryService categoryService)
+        ICategoryService categoryService,
+        IStockMovementService stockMovementService)
     {
         _bookService = bookService;
         _authorService = authorService;
         _categoryService = categoryService;
+        _stockMovementService = stockMovementService;
     }
 
     public async Task<IActionResult> Index(
@@ -78,12 +82,18 @@ public class BooksController : Controller
 
         try
         {
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+
+            if (string.IsNullOrWhiteSpace(userId))
+                return Forbid();
+
             await _bookService.CreateAsync(
                 model.Isbn,
                 model.Title,
                 model.AuthorId,
                 model.CategoryId,
                 model.OpeningStock,
+                userId,
                 cancellationToken);
 
             TempData["Success"] = "Book created successfully.";
@@ -170,6 +180,9 @@ public class BooksController : Controller
         if (book is null)
             return NotFound();
 
+        var movements = await _stockMovementService.GetByBookIdAsync(
+            id, cancellationToken);
+
         return View(new BookListViewModel
         {
             Id = book.Id,
@@ -178,7 +191,15 @@ public class BooksController : Controller
             AuthorName = book.Author?.FullName ?? string.Empty,
             CategoryName = book.Category?.Name ?? string.Empty,
             TotalCopies = book.TotalCopies,
-            AvailableCopies = book.AvailableCopies
+            AvailableCopies = book.AvailableCopies,
+            StockMovements = movements.Select(movement => new StockMovementViewModel
+            {
+                Id = movement.Id,
+                Quantity = movement.Quantity,
+                Reason = movement.Reason,
+                CreatedByUserId = movement.CreatedByUserId,
+                CreatedAtUtc = movement.CreatedAtUtc
+            }).ToList()
         });
     }
 
@@ -226,6 +247,72 @@ public class BooksController : Controller
         return RedirectToAction(nameof(Index));
     }
 
+    [HttpGet]
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
+    public async Task<IActionResult> AdjustStock(
+        int id,
+        CancellationToken cancellationToken)
+    {
+        var book = await _bookService.GetByIdAsync(id, cancellationToken);
+
+        if (book is null)
+            return NotFound();
+
+        return View(new StockAdjustmentViewModel
+        {
+            BookId = book.Id,
+            BookTitle = book.Title,
+            IsAddition = true
+        });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
+    public async Task<IActionResult> AdjustStock(
+        StockAdjustmentViewModel model,
+        CancellationToken cancellationToken)
+    {
+        var book = await _bookService.GetByIdAsync(
+            model.BookId, cancellationToken);
+
+        if (book is null)
+            return NotFound();
+
+        model.BookTitle = book.Title;
+
+        if (!ModelState.IsValid)
+            return View(model);
+
+        try
+        {
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+
+            if (string.IsNullOrWhiteSpace(userId))
+                return Forbid();
+
+            var signedQuantity = model.IsAddition
+                ? model.Quantity
+                : -model.Quantity;
+
+            await _stockMovementService.RecordAsync(
+                model.BookId,
+                signedQuantity,
+                model.Reason,
+                userId,
+                cancellationToken);
+
+            TempData["Success"] = "Stock adjusted successfully.";
+
+            return RedirectToAction(
+                nameof(Details), new { id = model.BookId });
+        }
+        catch (DomainException ex)
+        {
+            ModelState.AddModelError(string.Empty, ex.Code);
+            return View(model);
+        }
+    }
     private async Task LoadDropdownsAsync(
         BookViewModel model,
         CancellationToken cancellationToken)
