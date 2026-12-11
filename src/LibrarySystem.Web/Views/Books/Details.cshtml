@@ -1,0 +1,47 @@
+@model LibrarySystem.Web.ViewModels.BookListViewModel
+
+@{
+    ViewData["Title"] = "Book Details";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Book Details</h2>
+        <a asp-action="Index" class="btn btn-outline-secondary">Back to Catalogue</a>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-header">
+            <h5 class="mb-0">@Model.Title</h5>
+        </div>
+
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-3">Book ID</dt>
+                <dd class="col-sm-9">@Model.Id</dd>
+
+                <dt class="col-sm-3">ISBN</dt>
+                <dd class="col-sm-9">@Model.Isbn</dd>
+
+                <dt class="col-sm-3">Title</dt>
+                <dd class="col-sm-9">@Model.Title</dd>
+
+                <dt class="col-sm-3">Author</dt>
+                <dd class="col-sm-9">@Model.AuthorName</dd>
+
+                <dt class="col-sm-3">Category</dt>
+                <dd class="col-sm-9">@Model.CategoryName</dd>
+
+                <dt class="col-sm-3">Total Copies</dt>
+                <dd class="col-sm-9">@Model.TotalCopies</dd>
+
+                <dt class="col-sm-3">Available Copies</dt>
+                <dd class="col-sm-9">
+                    <span class="badge @(Model.AvailableCopies > 0 ? "bg-success" : "bg-danger")">
+                        @Model.AvailableCopies
+                    </span>
+                </dd>
+            </dl>
+        </div>
+    </div>
+</div>

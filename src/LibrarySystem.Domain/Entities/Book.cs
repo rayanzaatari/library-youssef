@@ -4,7 +4,7 @@ namespace LibrarySystem.Domain.Entities;
 
 public class Book
 {
-    private Book() { }   // used by EF Core
+    private Book() { }
 
     public Book(string isbn, string title, int authorId, int categoryId)
     {
@@ -26,6 +26,17 @@ public class Book
     public int TotalCopies { get; private set; }
     public int AvailableCopies { get; private set; }
     public byte[] RowVersion { get; private set; } = [];
+
+    public void UpdateDetails(string isbn, string title, int authorId, int categoryId)
+    {
+        ArgumentException.ThrowIfNullOrWhiteSpace(isbn);
+        ArgumentException.ThrowIfNullOrWhiteSpace(title);
+
+        Isbn = isbn.Trim();
+        Title = title.Trim();
+        AuthorId = authorId;
+        CategoryId = categoryId;
+    }
 
     public void AddCopies(int quantity)
     {
