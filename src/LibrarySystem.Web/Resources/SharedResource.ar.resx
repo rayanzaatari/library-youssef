@@ -168,4 +168,16 @@
   <data name="Loan_Title">
     <value>الاستعارات</value>
   </data>
+  <data name="Loan_OverdueCount">
+    <value>عدد القروض المتأخرة</value>
+  </data>
+  <data name="Loan_Overdue">
+    <value>متأخر</value>
+  </data>
+  <data name="Loan_OverdueTitle">
+    <value>القروض المتأخرة</value>
+  </data>
+  <data name="Loan_NoOverdueLoans">
+    <value>لا توجد قروض متأخرة.</value>
+  </data>
 </root>

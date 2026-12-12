@@ -1,4 +1,4 @@
-﻿using LibrarySystem.Application.Interfaces.Repositories;
+using LibrarySystem.Application.Interfaces.Repositories;
 using LibrarySystem.Application.Interfaces.Services;
 using LibrarySystem.Application.Services;
 using LibrarySystem.Infrastructure.Identity;
@@ -20,6 +20,8 @@ public static class DependencyInjection
         var connection = configuration.GetConnectionString("LibraryDb")
             ?? throw new InvalidOperationException(
                 "Missing connection string 'LibraryDb'.");
+
+        services.AddSingleton<TimeProvider>(TimeProvider.System);
 
         services.AddDbContext<LibraryDbContext>(
             options => options.UseSqlServer(connection));
@@ -47,3 +49,4 @@ public static class DependencyInjection
         return services;
     }
 }
+

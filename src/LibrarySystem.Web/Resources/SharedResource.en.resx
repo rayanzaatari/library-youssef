@@ -168,4 +168,16 @@
   <data name="Loan_Title">
     <value>Loans</value>
   </data>
+  <data name="Loan_OverdueCount">
+    <value>Overdue loans</value>
+  </data>
+  <data name="Loan_Overdue">
+    <value>Overdue</value>
+  </data>
+  <data name="Loan_OverdueTitle">
+    <value>Overdue Loans</value>
+  </data>
+  <data name="Loan_NoOverdueLoans">
+    <value>There are no overdue loans.</value>
+  </data>
 </root>

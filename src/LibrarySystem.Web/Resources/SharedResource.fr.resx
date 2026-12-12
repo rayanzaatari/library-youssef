@@ -165,4 +165,16 @@
   <data name="Loan_Title">
     <value>Emprunts</value>
   </data>
+  <data name="Loan_OverdueCount">
+    <value>Nombre de prêts en retard</value>
+  </data>
+  <data name="Loan_Overdue">
+    <value>En retard</value>
+  </data>
+  <data name="Loan_OverdueTitle">
+    <value>Prêts en retard</value>
+  </data>
+  <data name="Loan_NoOverdueLoans">
+    <value>Il n'y a aucun prêt en retard.</value>
+  </data>
 </root>
