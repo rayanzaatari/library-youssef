@@ -1,3 +1,4 @@
+using LibrarySystem.Application.Constants;
 using LibrarySystem.Application.Interfaces.Services;
 using LibrarySystem.Domain.Common;
 using LibrarySystem.Web.ViewModels;
@@ -6,7 +7,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace LibrarySystem.Web.Controllers;
 
-[Authorize(Roles = "Admin,Head Librarian,Cataloguer")]
+[Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
 public class CategoriesController : Controller
 {
     private readonly ICategoryService _categoryService;
