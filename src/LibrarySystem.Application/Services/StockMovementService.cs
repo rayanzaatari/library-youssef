@@ -9,13 +9,16 @@ public class StockMovementService : IStockMovementService
 {
     private readonly IStockMovementRepository _stockMovementRepository;
     private readonly IBookRepository _bookRepository;
+    private readonly TimeProvider _timeProvider;
 
     public StockMovementService(
         IStockMovementRepository stockMovementRepository,
-        IBookRepository bookRepository)
+        IBookRepository bookRepository,
+        TimeProvider timeProvider)
     {
         _stockMovementRepository = stockMovementRepository;
         _bookRepository = bookRepository;
+        _timeProvider = timeProvider;
     }
 
     public Task<IReadOnlyList<StockMovement>> GetAllAsync(
@@ -60,7 +63,7 @@ public class StockMovementService : IStockMovementService
             quantity,
             reason,
             createdByUserId,
-            DateTime.UtcNow);
+            _timeProvider.GetUtcNow().UtcDateTime);
 
         await _stockMovementRepository.RecordStockChangeAsync(
             book, movement, cancellationToken);
