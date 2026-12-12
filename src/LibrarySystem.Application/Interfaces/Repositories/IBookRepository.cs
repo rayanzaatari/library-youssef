@@ -7,12 +7,22 @@ public interface IBookRepository
     Task<IReadOnlyList<Book>> GetAllAsync(
         CancellationToken cancellationToken = default);
 
+    Task<IReadOnlyList<Book>> SearchAsync(
+        string? searchTerm,
+        int? categoryId,
+        CancellationToken cancellationToken = default);
+
     Task<Book?> GetByIdAsync(
         int id,
         CancellationToken cancellationToken = default);
 
     Task AddAsync(
         Book book,
+        CancellationToken cancellationToken = default);
+
+    Task AddWithOpeningMovementAsync(
+        Book book,
+        StockMovement movement,
         CancellationToken cancellationToken = default);
 
     Task UpdateAsync(

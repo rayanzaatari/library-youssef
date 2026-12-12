@@ -1,4 +1,4 @@
-﻿using LibrarySystem.Application.Interfaces.Repositories;
+using LibrarySystem.Application.Interfaces.Repositories;
 using LibrarySystem.Application.Interfaces.Services;
 using LibrarySystem.Application.Services;
 using LibrarySystem.Infrastructure.Identity;
@@ -21,6 +21,8 @@ public static class DependencyInjection
             ?? throw new InvalidOperationException(
                 "Missing connection string 'LibraryDb'.");
 
+        services.AddSingleton<TimeProvider>(TimeProvider.System);
+
         services.AddDbContext<LibraryDbContext>(
             options => options.UseSqlServer(connection));
 
@@ -35,10 +37,12 @@ public static class DependencyInjection
         services.AddScoped<IAuthorRepository, AuthorRepository>();
         services.AddScoped<ICategoryRepository, CategoryRepository>();
         services.AddScoped<IBookRepository, BookRepository>();
+        services.AddScoped<IStockMovementRepository, StockMovementRepository>();
 
         services.AddScoped<IAuthorService, AuthorService>();
         services.AddScoped<ICategoryService, CategoryService>();
         services.AddScoped<IBookService, BookService>();
+        services.AddScoped<IStockMovementService, StockMovementService>();
 
         return services;
     }

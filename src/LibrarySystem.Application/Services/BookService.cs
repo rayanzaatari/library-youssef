@@ -27,6 +27,15 @@ public class BookService : IBookService
         return _bookRepository.GetAllAsync(cancellationToken);
     }
 
+    public Task<IReadOnlyList<Book>> SearchAsync(
+        string? searchTerm,
+        int? categoryId,
+        CancellationToken cancellationToken = default)
+    {
+        return _bookRepository.SearchAsync(
+            searchTerm, categoryId, cancellationToken);
+    }
+
     public async Task<Book?> GetByIdAsync(
         int id,
         CancellationToken cancellationToken = default)
@@ -39,27 +48,37 @@ public class BookService : IBookService
         string title,
         int authorId,
         int categoryId,
+        int openingStock,
+        string createdByUserId,
         CancellationToken cancellationToken = default)
     {
+        if (openingStock <= 0)
+            throw new DomainException("Stock_QuantityMustBePositive");
+
+        ArgumentException.ThrowIfNullOrWhiteSpace(createdByUserId);
+
         if (await _bookRepository.ExistsByIsbnAsync(
             isbn, cancellationToken: cancellationToken))
-        {
             throw new DomainException("Book_IsbnAlreadyExists");
-        }
 
         if (await _authorRepository.GetByIdAsync(authorId, cancellationToken) is null)
-        {
             throw new DomainException("Author_NotFound");
-        }
 
         if (await _categoryRepository.GetByIdAsync(categoryId, cancellationToken) is null)
-        {
             throw new DomainException("Category_NotFound");
-        }
 
         var book = new Book(isbn, title, authorId, categoryId);
+        book.AddCopies(openingStock);
 
-        await _bookRepository.AddAsync(book, cancellationToken);
+        var openingMovement = new StockMovement(
+            book,
+            openingStock,
+            "Opening stock",
+            createdByUserId,
+            DateTime.UtcNow);
+
+        await _bookRepository.AddWithOpeningMovementAsync(
+            book, openingMovement, cancellationToken);
     }
 
     public async Task UpdateAsync(
@@ -75,19 +94,13 @@ public class BookService : IBookService
 
         if (await _bookRepository.ExistsByIsbnAsync(
             isbn, id, cancellationToken))
-        {
             throw new DomainException("Book_IsbnAlreadyExists");
-        }
 
         if (await _authorRepository.GetByIdAsync(authorId, cancellationToken) is null)
-        {
             throw new DomainException("Author_NotFound");
-        }
 
         if (await _categoryRepository.GetByIdAsync(categoryId, cancellationToken) is null)
-        {
             throw new DomainException("Category_NotFound");
-        }
 
         book.UpdateDetails(isbn, title, authorId, categoryId);
 
