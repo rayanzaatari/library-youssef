@@ -1,4 +1,4 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 using Microsoft.AspNetCore.Mvc.Rendering;
 
 namespace LibrarySystem.Web.ViewModels;
@@ -24,6 +24,11 @@ public class BookViewModel
     [Range(1, int.MaxValue)]
     [Display(Name = "Category")]
     public int CategoryId { get; set; }
+
+    [Required]
+    [Range(1, int.MaxValue)]
+    [Display(Name = "Opening Stock")]
+    public int OpeningStock { get; set; }
 
     public IEnumerable<SelectListItem> Authors { get; set; }
         = Enumerable.Empty<SelectListItem>();

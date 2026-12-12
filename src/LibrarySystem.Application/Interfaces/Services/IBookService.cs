@@ -1,10 +1,16 @@
-﻿using LibrarySystem.Domain.Entities;
+﻿
+using LibrarySystem.Domain.Entities;
 
 namespace LibrarySystem.Application.Interfaces.Services;
 
 public interface IBookService
 {
     Task<IReadOnlyList<Book>> GetAllAsync(
+        CancellationToken cancellationToken = default);
+
+    Task<IReadOnlyList<Book>> SearchAsync(
+        string? searchTerm,
+        int? categoryId,
         CancellationToken cancellationToken = default);
 
     Task<Book?> GetByIdAsync(
@@ -16,6 +22,7 @@ public interface IBookService
         string title,
         int authorId,
         int categoryId,
+        int openingStock,
         CancellationToken cancellationToken = default);
 
     Task UpdateAsync(

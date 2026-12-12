@@ -1,4 +1,5 @@
-﻿using LibrarySystem.Application.Interfaces.Repositories;
+﻿
+using LibrarySystem.Application.Interfaces.Repositories;
 using LibrarySystem.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 
@@ -20,6 +21,38 @@ public class BookRepository : IBookRepository
             .AsNoTracking()
             .Include(book => book.Author)
             .Include(book => book.Category)
+            .OrderBy(book => book.Title)
+            .ToListAsync(cancellationToken);
+    }
+
+    public async Task<IReadOnlyList<Book>> SearchAsync(
+        string? searchTerm,
+        int? categoryId,
+        CancellationToken cancellationToken = default)
+    {
+        var query = _context.Books
+            .AsNoTracking()
+            .Include(book => book.Author)
+            .Include(book => book.Category)
+            .AsQueryable();
+
+        if (!string.IsNullOrWhiteSpace(searchTerm))
+        {
+            searchTerm = searchTerm.Trim();
+
+            query = query.Where(book =>
+                book.Title.Contains(searchTerm) ||
+                book.Isbn.Contains(searchTerm) ||
+                (book.Author != null &&
+                 book.Author.FullName.Contains(searchTerm)));
+        }
+
+        if (categoryId.HasValue)
+        {
+            query = query.Where(book => book.CategoryId == categoryId.Value);
+        }
+
+        return await query
             .OrderBy(book => book.Title)
             .ToListAsync(cancellationToken);
     }
@@ -65,7 +98,8 @@ public class BookRepository : IBookRepository
     {
         return _context.Books.AnyAsync(
             book => book.Isbn == isbn &&
-                    (!excludingBookId.HasValue || book.Id != excludingBookId.Value),
+                    (!excludingBookId.HasValue ||
+                     book.Id != excludingBookId.Value),
             cancellationToken);
     }
 }
