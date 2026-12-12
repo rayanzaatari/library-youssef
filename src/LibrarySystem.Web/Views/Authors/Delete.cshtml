@@ -1,16 +1,16 @@
 ﻿@model LibrarySystem.Web.ViewModels.AuthorViewModel
 
 @{
-    ViewData["Title"] = "Delete Author";
+    ViewData["Title"] = L["Author_Delete"];
 }
 
-<h1>Delete Author</h1>
+<h1>@L["Author_Delete"]</h1>
 
-<h4>Are you sure you want to delete this author?</h4>
+<h4>@L["Author_ConfirmDelete"]</h4>
 
 <div class="card p-3 mt-3">
     <dl class="row">
-        <dt class="col-sm-3">Full Name</dt>
+        <dt class="col-sm-3">@L["Author_FullName"]</dt>
         <dd class="col-sm-9">@Model.FullName</dd>
     </dl>
 
@@ -18,11 +18,11 @@
         <input type="hidden" asp-for="Id" />
 
         <button type="submit" class="btn btn-danger">
-            Confirm Delete
+            @L["Common_ConfirmDelete"]
         </button>
 
         <a asp-action="Index" class="btn btn-secondary">
-            Cancel
+            @L["Common_Cancel"]
         </a>
     </form>
 </div>

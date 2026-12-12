@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -10,7 +10,7 @@
     <value>Accueil</value>
   </data>
   <data name="Nav_Privacy" xml:space="preserve">
-    <value>ConfidentialitÃ©</value>
+    <value>ConfidentialitÃƒÆ’Ã‚Â©</value>
   </data>
   <data name="Nav_Language" xml:space="preserve">
     <value>Langue</value>
@@ -22,7 +22,7 @@
     <value>Inscription</value>
   </data>
   <data name="Account_Logout" xml:space="preserve">
-    <value>DÃ©connexion</value>
+    <value>DÃƒÆ’Ã‚Â©connexion</value>
   </data>
   <data name="Home_Title" xml:space="preserve">
     <value>Page d'accueil</value>
@@ -31,16 +31,16 @@
     <value>Bienvenue</value>
   </data>
   <data name="Home_LearnAbout" xml:space="preserve">
-    <value>DÃ©couvrez</value>
+    <value>DÃƒÆ’Ã‚Â©couvrez</value>
   </data>
   <data name="Home_AspNetCoreLink" xml:space="preserve">
-    <value>la crÃ©ation d'applications Web avec ASP.NET Core</value>
+    <value>la crÃƒÆ’Ã‚Â©ation d'applications Web avec ASP.NET Core</value>
   </data>
   <data name="Privacy_Title" xml:space="preserve">
-    <value>Politique de confidentialitÃ©</value>
+    <value>Politique de confidentialitÃƒÆ’Ã‚Â©</value>
   </data>
   <data name="Privacy_Heading" xml:space="preserve">
-    <value>Politique de confidentialitÃ©</value>
+    <value>Politique de confidentialitÃƒÆ’Ã‚Â©</value>
   </data>
   <data name="Account_Email" xml:space="preserve">
   <value>Adresse e-mail</value>
@@ -64,10 +64,10 @@
   <value>Confirmer le mot de passe</value>
 </data>
   <data name="Account_AccessDenied" xml:space="preserve">
-  <value>AccÃ¨s refusÃ©</value>
+  <value>AccÃƒÆ’Ã‚Â¨s refusÃƒÆ’Ã‚Â©</value>
 </data>
   <data name="Account_AccessDeniedMessage" xml:space="preserve">
-  <value>Vous n'avez pas l'autorisation d'accÃ©der Ã  cette page.</value>
+  <value>Vous n'avez pas l'autorisation d'accÃƒÆ’Ã‚Â©der ÃƒÆ’Ã‚Â  cette page.</value>
 </data>
   <data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
   <value>Le mot de passe et sa confirmation ne correspondent pas.</value>
@@ -79,16 +79,16 @@
     <value>Administrateur</value>
   </data>
   <data name="Role_Librarian" xml:space="preserve">
-    <value>BibliothÃ©caire</value>
+    <value>BibliothÃƒÆ’Ã‚Â©caire</value>
   </data>
   <data name="Role_Borrower" xml:space="preserve">
     <value>Emprunteur</value>
   </data>
   <data name="Brand_Name" xml:space="preserve">
-    <value>SystÃ¨me de bibliothÃ¨que</value>
+    <value>SystÃƒÆ’Ã‚Â¨me de bibliothÃƒÆ’Ã‚Â¨que</value>
   </data>
   <data name="Footer_Copyright" xml:space="preserve">
-    <value>Â© 2026</value>
+    <value>Ãƒâ€šÃ‚Â© 2026</value>
   </data>
   <data name="Loan_Actions">
     <value>Actions</value>
@@ -97,13 +97,13 @@
     <value>Retourner</value>
   </data>
   <data name="Loan_ReturnedSuccessfully">
-    <value>Le livre a été retourné avec succès.</value>
+    <value>Le livre a ÃƒÆ’Ã‚Â©tÃƒÆ’Ã‚Â© retournÃƒÆ’Ã‚Â© avec succÃƒÆ’Ã‚Â¨s.</value>
   </data>
   <data name="Loan_ConfirmReturn">
     <value>Voulez-vous vraiment enregistrer le retour de ce livre ?</value>
   </data>
   <data name="Loan_AlreadyReturned">
-    <value>Cet emprunt a déjà été retourné.</value>
+    <value>Cet emprunt a dÃƒÆ’Ã‚Â©jÃƒÆ’Ã‚Â  ÃƒÆ’Ã‚Â©tÃƒÆ’Ã‚Â© retournÃƒÆ’Ã‚Â©.</value>
   </data>
   <data name="Loan_NothingToReturn">
     <value>Aucun exemplaire n'est en attente de retour.</value>
@@ -118,7 +118,7 @@
     <value>Livre</value>
   </data>
   <data name="Loan_BookRequired">
-    <value>Veuillez sélectionner un livre.</value>
+    <value>Veuillez sÃƒÆ’Ã‚Â©lectionner un livre.</value>
   </data>
   <data name="Loan_BorrowedAt">
     <value>Date d'emprunt</value>
@@ -127,16 +127,16 @@
     <value>Emprunteur</value>
   </data>
   <data name="Loan_BorrowerRequired">
-    <value>Veuillez sélectionner un emprunteur.</value>
+    <value>Veuillez sÃƒÆ’Ã‚Â©lectionner un emprunteur.</value>
   </data>
   <data name="Loan_BorrowerUnavailable">
-    <value>L'emprunteur sélectionné n'est pas disponible.</value>
+    <value>L'emprunteur sÃƒÆ’Ã‚Â©lectionnÃƒÆ’Ã‚Â© n'est pas disponible.</value>
   </data>
   <data name="Loan_DueAt">
-    <value>Date de retour prévue</value>
+    <value>Date de retour prÃƒÆ’Ã‚Â©vue</value>
   </data>
   <data name="Loan_DurationInformation">
-    <value>La durée du prêt est de 14 jours.</value>
+    <value>La durÃƒÆ’Ã‚Â©e du prÃƒÆ’Ã‚Âªt est de 14 jours.</value>
   </data>
   <data name="Loan_Issue">
     <value>Enregistrer un emprunt</value>
@@ -148,16 +148,16 @@
     <value>Aucun emprunteur actif n'est disponible.</value>
   </data>
   <data name="Loan_NoLoans">
-    <value>Aucun emprunt n'a encore été enregistré.</value>
+    <value>Aucun emprunt n'a encore ÃƒÆ’Ã‚Â©tÃƒÆ’Ã‚Â© enregistrÃƒÆ’Ã‚Â©.</value>
   </data>
   <data name="Loan_Returned">
-    <value>Retourné</value>
+    <value>RetournÃƒÆ’Ã‚Â©</value>
   </data>
   <data name="Loan_SelectBook">
-    <value>Sélectionner un livre</value>
+    <value>SÃƒÆ’Ã‚Â©lectionner un livre</value>
   </data>
   <data name="Loan_SelectBorrower">
-    <value>Sélectionner un emprunteur</value>
+    <value>SÃƒÆ’Ã‚Â©lectionner un emprunteur</value>
   </data>
   <data name="Loan_Status">
     <value>Statut</value>
@@ -166,15 +166,252 @@
     <value>Emprunts</value>
   </data>
   <data name="Loan_OverdueCount">
-    <value>Nombre de prêts en retard</value>
+    <value>Nombre de prÃƒÆ’Ã‚Âªts en retard</value>
   </data>
   <data name="Loan_Overdue">
     <value>En retard</value>
   </data>
   <data name="Loan_OverdueTitle">
-    <value>Prêts en retard</value>
+    <value>PrÃƒÆ’Ã‚Âªts en retard</value>
   </data>
   <data name="Loan_NoOverdueLoans">
-    <value>Il n'y a aucun prêt en retard.</value>
+    <value>Il n'y a aucun prÃƒÆ’Ã‚Âªt en retard.</value>
+  </data>
+  <data name="Common_Actions" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="Author_FullName" xml:space="preserve">
+    <value>Nom complet</value>
+  </data>
+  <data name="Common_SaveChanges" xml:space="preserve">
+    <value>Enregistrer les modifications</value>
+  </data>
+  <data name="Author_Create" xml:space="preserve">
+    <value>CrÃƒÆ’Ã‚Â©er un auteur</value>
+  </data>
+  <data name="Author_Delete" xml:space="preserve">
+    <value>Supprimer lÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢auteur</value>
+  </data>
+  <data name="Author_Edit" xml:space="preserve">
+    <value>Modifier lÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢auteur</value>
+  </data>
+  <data name="Author_SaveChanges" xml:space="preserve">
+    <value>Enregistrer les modifications</value>
+  </data>
+  <data name="Author_NoAuthors" xml:space="preserve">
+    <value>Aucun auteur trouvÃƒÆ’Ã‚Â©.</value>
+  </data>
+  <data name="Category_Create" xml:space="preserve">
+    <value>CrÃƒÆ’Ã‚Â©er une catÃƒÆ’Ã‚Â©gorie</value>
+  </data>
+  <data name="Category_ConfirmDelete" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer cette catÃƒÆ’Ã‚Â©gorie ?</value>
+  </data>
+  <data name="Category_Add" xml:space="preserve">
+    <value>Ajouter une catÃƒÆ’Ã‚Â©gorie</value>
+  </data>
+  <data name="Author_ConfirmDeleteButton" xml:space="preserve">
+    <value>Confirmer la suppression</value>
+  </data>
+  <data name="Category_NoCategories" xml:space="preserve">
+    <value>Aucune catÃƒÆ’Ã‚Â©gorie trouvÃƒÆ’Ã‚Â©e.</value>
+  </data>
+  <data name="Common_Delete" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="Author_Saved" xml:space="preserve">
+    <value>Enregistrer</value>
+  </data>
+  <data name="Common_Edit" xml:space="preserve">
+    <value>Modifier</value>
+  </data>
+  <data name="Common_ConfirmDelete" xml:space="preserve">
+    <value>Confirmer la suppression</value>
+  </data>
+  <data name="Category_Delete" xml:space="preserve">
+    <value>Supprimer la catÃƒÆ’Ã‚Â©gorie</value>
+  </data>
+  <data name="Category_Edit" xml:space="preserve">
+    <value>Modifier la catÃƒÆ’Ã‚Â©gorie</value>
+  </data>
+  <data name="Author_ConfirmDelete" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer cet auteur ?</value>
+  </data>
+  <data name="Category_Title" xml:space="preserve">
+    <value>CatÃƒÆ’Ã‚Â©gories</value>
+  </data>
+  <data name="Common_ID" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="Category_Name" xml:space="preserve">
+    <value>Nom de la catÃƒÆ’Ã‚Â©gorie</value>
+  </data>
+  <data name="Author_Add" xml:space="preserve">
+    <value>Ajouter un auteur</value>
+  </data>
+  <data name="Author_Title" xml:space="preserve">
+    <value>Auteurs</value>
+  </data>
+  <data name="Common_Save" xml:space="preserve">
+    <value>Enregistrer</value>
+  </data>
+  <data name="Book_ReasonPlaceholder" xml:space="preserve">
+    <value>Expliquez pourquoi le stock est modifiÃƒÆ’Ã‚Â©</value>
+  </data>
+  <data name="Book_Create" xml:space="preserve">
+    <value>CrÃƒÆ’Ã‚Â©er un livre</value>
+  </data>
+  <data name="Book_NoStockMovements" xml:space="preserve">
+    <value>Aucun mouvement de stock nÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢a encore ÃƒÆ’Ã‚Â©tÃƒÆ’Ã‚Â© enregistrÃƒÆ’Ã‚Â© pour ce livre.</value>
+  </data>
+  <data name="Book_Edit" xml:space="preserve">
+    <value>Modifier le livre</value>
+  </data>
+  <data name="Book_SelectCategory" xml:space="preserve">
+    <value>SÃƒÆ’Ã‚Â©lectionner une catÃƒÆ’Ã‚Â©gorie</value>
+  </data>
+  <data name="Book_OpeningStock" xml:space="preserve">
+    <value>Stock initial</value>
+  </data>
+  <data name="Book_Category" xml:space="preserve">
+    <value>CatÃƒÆ’Ã‚Â©gorie</value>
+  </data>
+  <data name="Book_Title" xml:space="preserve">
+    <value>Livres</value>
+  </data>
+  <data name="Book_DateTimeUtc" xml:space="preserve">
+    <value>Date et heure (UTC)</value>
+  </data>
+  <data name="Book_Add" xml:space="preserve">
+    <value>Ajouter un livre</value>
+  </data>
+  <data name="Book_Author" xml:space="preserve">
+    <value>Auteur</value>
+  </data>
+  <data name="Book_Reason" xml:space="preserve">
+    <value>Motif</value>
+  </data>
+  <data name="Common_Search" xml:space="preserve">
+    <value>Rechercher</value>
+  </data>
+  <data name="Book_AdjustStock" xml:space="preserve">
+    <value>Ajuster le stock</value>
+  </data>
+  <data name="Book_AllCategories" xml:space="preserve">
+    <value>Toutes les catÃƒÆ’Ã‚Â©gories</value>
+  </data>
+  <data name="Book_ID" xml:space="preserve">
+    <value>ID du livre</value>
+  </data>
+  <data name="Book_ISBN" xml:space="preserve">
+    <value>ISBN</value>
+  </data>
+  <data name="Book_StockHistory" xml:space="preserve">
+    <value>Historique des mouvements de stock</value>
+  </data>
+  <data name="Book_AddCopies" xml:space="preserve">
+    <value>Ajouter des exemplaires</value>
+  </data>
+  <data name="Book_Name" xml:space="preserve">
+    <value>Titre</value>
+  </data>
+  <data name="Book_AdjustStockTitle" xml:space="preserve">
+    <value>Ajuster le stock du livre</value>
+  </data>
+  <data name="Book_Delete" xml:space="preserve">
+    <value>Supprimer le livre</value>
+  </data>
+  <data name="Book_SaveAdjustment" xml:space="preserve">
+    <value>Enregistrer lÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ajustement</value>
+  </data>
+  <data name="Book_TotalCopies" xml:space="preserve">
+    <value>Nombre total dÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢exemplaires</value>
+  </data>
+  <data name="Book_AvailableCopies" xml:space="preserve">
+    <value>Exemplaires disponibles</value>
+  </data>
+  <data name="Book_Operation" xml:space="preserve">
+    <value>OpÃƒÆ’Ã‚Â©ration</value>
+  </data>
+  <data name="Book_SelectAuthor" xml:space="preserve">
+    <value>SÃƒÆ’Ã‚Â©lectionner un auteur</value>
+  </data>
+  <data name="Book_Catalogue" xml:space="preserve">
+    <value>Catalogue des livres</value>
+  </data>
+  <data name="Book_NoBooks" xml:space="preserve">
+    <value>Aucun livre trouvÃƒÆ’Ã‚Â©.</value>
+  </data>
+  <data name="Book_ConfirmDelete" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer ce livre ?</value>
+  </data>
+  <data name="Book_BackToCatalogue" xml:space="preserve">
+    <value>Retour au catalogue</value>
+  </data>
+  <data name="Book_RemoveCopies" xml:space="preserve">
+    <value>Retirer des exemplaires</value>
+  </data>
+  <data name="Common_Details" xml:space="preserve">
+    <value>DÃƒÆ’Ã‚Â©tails</value>
+  </data>
+  <data name="Book_PerformedBy" xml:space="preserve">
+    <value>EffectuÃƒÆ’Ã‚Â© par</value>
+  </data>
+  <data name="Common_ClearFilters" xml:space="preserve">
+    <value>Effacer les filtres</value>
+  </data>
+  <data name="Book_Quantity" xml:space="preserve">
+    <value>QuantitÃƒÆ’Ã‚Â©</value>
+  </data>
+  <data name="Book_Details" xml:space="preserve">
+    <value>DÃƒÆ’Ã‚Â©tails du livre</value>
+  </data>
+  <data name="Book_SearchPlaceholder" xml:space="preserve">
+    <value>Titre, auteur ou ISBN</value>
+  </data>
+  <data name="Author_NameRequired">
+    <value>Le nom de lÃ¢â‚¬â„¢auteur est obligatoire.</value>
+  </data>
+  <data name="Validation_Range">
+    <value>{0} doit ÃƒÂªtre compris entre {1} et {2}.</value>
+  </data>
+  <data name="Nav_ToggleNavigation">
+    <value>Afficher ou masquer la navigation</value>
+  </data>
+  <data name="Category_NameRequired">
+    <value>Le nom de la catÃƒÂ©gorie est obligatoire.</value>
+  </data>
+  <data name="Validation_MinLength">
+    <value>{0} doit contenir au moins {2} caractÃƒÂ¨res.</value>
+  </data>
+  <data name="Validation_MaxLength">
+    <value>{0} ne peut pas dÃƒÂ©passer {1} caractÃƒÂ¨res.</value>
+  </data>
+  <data name="Validation_StringLength">
+    <value>{0} doit contenir entre {2} et {1} caractÃ¨res.</value>
+  </data>
+  <data name="Error_LocalDebugging" xml:space="preserve">
+    <value>Pour le dÃ©bogage local, activez lâ€™environnement de dÃ©veloppement en dÃ©finissant la variable ASPNETCORE_ENVIRONMENT sur Development.</value>
+  </data>
+  <data name="Error_DevelopmentExplanation" xml:space="preserve">
+    <value>Le passage Ã  lâ€™environnement de dÃ©veloppement affichera des informations plus dÃ©taillÃ©es sur lâ€™erreur survenue.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Erreur</value>
+  </data>
+  <data name="Error_DevelopmentWarning" xml:space="preserve">
+    <value>Lâ€™environnement de dÃ©veloppement ne doit pas Ãªtre activÃ© pour les applications dÃ©ployÃ©es.</value>
+  </data>
+  <data name="Error_DevelopmentMode" xml:space="preserve">
+    <value>Mode dÃ©veloppement</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Une erreur sâ€™est produite lors du traitement de votre demande.</value>
+  </data>
+  <data name="Error_RequestId" xml:space="preserve">
+    <value>Identifiant de la requÃªte :</value>
+  </data>
+  <data name="Privacy_Description" xml:space="preserve">
+    <value>Utilisez cette page pour présenter la politique de confidentialité de votre site.</value>
   </data>
 </root>
