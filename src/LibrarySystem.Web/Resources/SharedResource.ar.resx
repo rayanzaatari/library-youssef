@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -143,5 +143,95 @@
   </data>
   <data name="AdminUsers_Actions" xml:space="preserve">
     <value>الإجراءات</value>
+  </data>
+  <data name="Loan_Actions">
+    <value>الإجراءات</value>
+  </data>
+  <data name="Loan_Return">
+    <value>إرجاع الكتاب</value>
+  </data>
+  <data name="Loan_ReturnedSuccessfully">
+    <value>تم إرجاع الكتاب بنجاح.</value>
+  </data>
+  <data name="Loan_ConfirmReturn">
+    <value>هل أنت متأكد من تسجيل إرجاع هذا الكتاب؟</value>
+  </data>
+  <data name="Loan_AlreadyReturned">
+    <value>تم إرجاع هذا الكتاب مسبقاً.</value>
+  </data>
+  <data name="Loan_NothingToReturn">
+    <value>لا توجد نسخ معلقة للإرجاع.</value>
+  </data>
+  <data name="Common_Cancel">
+    <value>إلغاء</value>
+  </data>
+  <data name="Loan_Active">
+    <value>نشط</value>
+  </data>
+  <data name="Loan_Book">
+    <value>الكتاب</value>
+  </data>
+  <data name="Loan_BookRequired">
+    <value>يرجى اختيار كتاب.</value>
+  </data>
+  <data name="Loan_BorrowedAt">
+    <value>تاريخ الاستعارة</value>
+  </data>
+  <data name="Loan_Borrower">
+    <value>المستعير</value>
+  </data>
+  <data name="Loan_BorrowerRequired">
+    <value>يرجى اختيار مستعير.</value>
+  </data>
+  <data name="Loan_BorrowerUnavailable">
+    <value>المستعير المحدد غير متاح.</value>
+  </data>
+  <data name="Loan_DueAt">
+    <value>تاريخ الاستحقاق</value>
+  </data>
+  <data name="Loan_DurationInformation">
+    <value>مدة الاستعارة 14 يوماً.</value>
+  </data>
+  <data name="Loan_Issue">
+    <value>تسجيل استعارة</value>
+  </data>
+  <data name="Loan_NoAvailableBooks">
+    <value>لا توجد كتب متاحة حالياً.</value>
+  </data>
+  <data name="Loan_NoBorrowers">
+    <value>لا يوجد مستعيرون نشطون.</value>
+  </data>
+  <data name="Loan_NoLoans">
+    <value>لم يتم تسجيل أي استعارات بعد.</value>
+  </data>
+  <data name="Loan_Returned">
+    <value>تم الإرجاع</value>
+  </data>
+  <data name="Loan_SelectBook">
+    <value>اختر كتاباً</value>
+  </data>
+  <data name="Loan_SelectBorrower">
+    <value>اختر مستعيراً</value>
+  </data>
+  <data name="Loan_Status">
+    <value>الحالة</value>
+  </data>
+  <data name="Loan_Title">
+    <value>الاستعارات</value>
+  </data>
+  <data name="Loan_NoCopies">
+    <value>لا توجد نسخ متاحة من هذا الكتاب.</value>
+  </data>
+  <data name="Loan_MaxActiveLoans">
+    <value>لدى المستعير بالفعل الحد الأقصى وهو 3 استعارات نشطة.</value>
+  </data>
+  <data name="Loan_DuplicateActive">
+    <value>لدى المستعير بالفعل استعارة نشطة لهذا الكتاب.</value>
+  </data>
+  <data name="Loan_BookNotFound">
+    <value>تعذر العثور على الكتاب المطلوب.</value>
+  </data>
+  <data name="Loan_NotFound">
+    <value>تعذر العثور على عملية الاستعارة المطلوبة.</value>
   </data>
 </root>

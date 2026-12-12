@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -143,5 +143,95 @@
   </data>
   <data name="AdminUsers_Actions" xml:space="preserve">
     <value>Actions</value>
+  </data>
+  <data name="Loan_Actions">
+    <value>Actions</value>
+  </data>
+  <data name="Loan_Return">
+    <value>Return</value>
+  </data>
+  <data name="Loan_ReturnedSuccessfully">
+    <value>Book returned successfully.</value>
+  </data>
+  <data name="Loan_ConfirmReturn">
+    <value>Are you sure you want to mark this book as returned?</value>
+  </data>
+  <data name="Loan_AlreadyReturned">
+    <value>This loan has already been returned.</value>
+  </data>
+  <data name="Loan_NothingToReturn">
+    <value>There are no outstanding copies to return.</value>
+  </data>
+  <data name="Common_Cancel">
+    <value>Cancel</value>
+  </data>
+  <data name="Loan_Active">
+    <value>Active</value>
+  </data>
+  <data name="Loan_Book">
+    <value>Book</value>
+  </data>
+  <data name="Loan_BookRequired">
+    <value>Please select a book.</value>
+  </data>
+  <data name="Loan_BorrowedAt">
+    <value>Borrowed At</value>
+  </data>
+  <data name="Loan_Borrower">
+    <value>Borrower</value>
+  </data>
+  <data name="Loan_BorrowerRequired">
+    <value>Please select a borrower.</value>
+  </data>
+  <data name="Loan_BorrowerUnavailable">
+    <value>The selected borrower is unavailable.</value>
+  </data>
+  <data name="Loan_DueAt">
+    <value>Due Date</value>
+  </data>
+  <data name="Loan_DurationInformation">
+    <value>The loan period is 14 days.</value>
+  </data>
+  <data name="Loan_Issue">
+    <value>Issue Loan</value>
+  </data>
+  <data name="Loan_NoAvailableBooks">
+    <value>No books are currently available.</value>
+  </data>
+  <data name="Loan_NoBorrowers">
+    <value>No active borrowers are available.</value>
+  </data>
+  <data name="Loan_NoLoans">
+    <value>No loans have been recorded yet.</value>
+  </data>
+  <data name="Loan_Returned">
+    <value>Returned</value>
+  </data>
+  <data name="Loan_SelectBook">
+    <value>Select a book</value>
+  </data>
+  <data name="Loan_SelectBorrower">
+    <value>Select a borrower</value>
+  </data>
+  <data name="Loan_Status">
+    <value>Status</value>
+  </data>
+  <data name="Loan_Title">
+    <value>Loans</value>
+  </data>
+  <data name="Loan_NoCopies">
+    <value>No available copies of this book remain.</value>
+  </data>
+  <data name="Loan_MaxActiveLoans">
+    <value>The borrower already has the maximum of 3 active loans.</value>
+  </data>
+  <data name="Loan_DuplicateActive">
+    <value>The borrower already has an active loan for this book.</value>
+  </data>
+  <data name="Loan_BookNotFound">
+    <value>The requested book could not be found.</value>
+  </data>
+  <data name="Loan_NotFound">
+    <value>The requested loan could not be found.</value>
   </data>
 </root>
