@@ -49,7 +49,7 @@
                         data-bs-target=".navbar-collapse"
                         aria-controls="navbarSupportedContent"
                         aria-expanded="false"
-                        aria-label="Toggle navigation">
+                        aria-label="@L["Nav_ToggleNavigation"]">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -81,7 +81,7 @@
                                 <a class="nav-link text-dark"
                                    asp-controller="Books"
                                    asp-action="Index">
-                                    Books
+                                    @L["Book_Title"]
                                 </a>
                             </li>
 
@@ -104,7 +104,7 @@
                                 <a class="nav-link text-dark"
                                    asp-controller="Authors"
                                    asp-action="Index">
-                                    Authors
+                                    @L["Author_Title"]
                                 </a>
                             </li>
 
@@ -112,7 +112,7 @@
                                 <a class="nav-link text-dark"
                                    asp-controller="Categories"
                                    asp-action="Index">
-                                    Categories
+                                    @L["Category_Title"]
                                 </a>
                             </li>
                         }
@@ -195,5 +195,3 @@
 
 </body>
 </html>
-
-

@@ -1,13 +1,15 @@
 ﻿@model IEnumerable<LibrarySystem.Web.ViewModels.AuthorViewModel>
 
 @{
-    ViewData["Title"] = "Authors";
+    ViewData["Title"] = L["Author_Title"];
 }
 
 <div class="container py-4">
     <div class="d-flex justify-content-between align-items-center mb-4">
-        <h2>Authors</h2>
-        <a asp-action="Create" class="btn btn-primary">Add Author</a>
+        <h2>@L["Author_Title"]</h2>
+        <a asp-action="Create" class="btn btn-primary">
+            @L["Author_Add"]
+        </a>
     </div>
 
     @if (TempData["Success"] is not null)
@@ -25,9 +27,9 @@
             <table class="table table-hover align-middle">
                 <thead>
                     <tr>
-                        <th>ID</th>
-                        <th>Full Name</th>
-                        <th class="text-end">Actions</th>
+                        <th>@L["Common_ID"]</th>
+                        <th>@L["Author_FullName"]</th>
+                        <th class="text-end">@L["Common_Actions"]</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -40,14 +42,14 @@
                                 <a asp-action="Edit"
                                    asp-route-id="@author.Id"
                                    class="btn btn-sm btn-outline-primary">
-                                    Edit
+                                    @L["Common_Edit"]
                                 </a>
 
                                 <a asp-action="Delete"
-   asp-route-id="@author.Id"
-   class="btn btn-danger btn-sm">
-    Delete
-</a>
+                                   asp-route-id="@author.Id"
+                                   class="btn btn-danger btn-sm">
+                                    @L["Common_Delete"]
+                                </a>
                             </td>
                         </tr>
                     }
@@ -56,9 +58,10 @@
 
             @if (!Model.Any())
             {
-                <p class="text-muted text-center mb-0">No authors found.</p>
+                <p class="text-muted text-center mb-0">
+                    @L["Author_NoAuthors"]
+                </p>
             }
         </div>
     </div>
 </div>
-
