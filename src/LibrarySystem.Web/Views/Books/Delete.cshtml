@@ -1,0 +1,33 @@
+﻿@model LibrarySystem.Web.ViewModels.BookViewModel
+
+@{
+    ViewData["Title"] = L["Book_Delete"];
+}
+
+<div class="container py-4">
+    <h2>@L["Book_Delete"]</h2>
+
+    <h4>@L["Book_ConfirmDelete"]</h4>
+
+    <div class="card p-3 mt-3">
+        <dl class="row">
+            <dt class="col-sm-3">@L["Book_ISBN"]</dt>
+            <dd class="col-sm-9">@Model.Isbn</dd>
+
+            <dt class="col-sm-3">@L["Book_Name"]</dt>
+            <dd class="col-sm-9">@Model.Title</dd>
+        </dl>
+
+        <form asp-action="Delete" method="post">
+            <input type="hidden" asp-for="Id" />
+
+            <button type="submit" class="btn btn-danger">
+                @L["Common_ConfirmDelete"]
+            </button>
+
+            <a asp-action="Index" class="btn btn-secondary">
+                @L["Common_Cancel"]
+            </a>
+        </form>
+    </div>
+</div>

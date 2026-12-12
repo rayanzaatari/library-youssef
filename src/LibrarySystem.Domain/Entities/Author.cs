@@ -1,9 +1,8 @@
-﻿
-namespace LibrarySystem.Domain.Entities;
+﻿namespace LibrarySystem.Domain.Entities;
 
 public class Author
 {
-    private Author() { }   // used by EF Core
+    private Author() { }
 
     public Author(string fullName)
     {
@@ -13,4 +12,10 @@ public class Author
 
     public int Id { get; private set; }
     public string FullName { get; private set; } = string.Empty;
+
+    public void UpdateName(string fullName)
+    {
+        ArgumentException.ThrowIfNullOrWhiteSpace(fullName);
+        FullName = fullName.Trim();
+    }
 }

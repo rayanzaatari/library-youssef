@@ -1,70 +1,396 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>2.0</value>
-	</resheader>
-	<data name="Nav_Home" xml:space="preserve">
-    <value>الرئيسية</value>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="Nav_Home" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜Â±Ã˜Â¦Ã™Å Ã˜Â³Ã™Å Ã˜Â©</value>
   </data>
-	<data name="Nav_Privacy" xml:space="preserve">
-    <value>الخصوصية</value>
+  <data name="Nav_Privacy" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜Â®Ã˜ÂµÃ™Ë†Ã˜ÂµÃ™Å Ã˜Â©</value>
   </data>
-	<data name="Nav_Language" xml:space="preserve">
-    <value>اللغة</value>
+  <data name="Nav_Language" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ™â€žÃ˜ÂºÃ˜Â©</value>
   </data>
-	<data name="Account_Login" xml:space="preserve">
-    <value>تسجيل الدخول</value>
+  <data name="Account_Login" xml:space="preserve">
+    <value>Ã˜ÂªÃ˜Â³Ã˜Â¬Ã™Å Ã™â€ž Ã˜Â§Ã™â€žÃ˜Â¯Ã˜Â®Ã™Ë†Ã™â€ž</value>
   </data>
-	<data name="Account_Register" xml:space="preserve">
-    <value>إنشاء حساب</value>
+  <data name="Account_Register" xml:space="preserve">
+    <value>Ã˜Â¥Ã™â€ Ã˜Â´Ã˜Â§Ã˜Â¡ Ã˜Â­Ã˜Â³Ã˜Â§Ã˜Â¨</value>
   </data>
-	<data name="Account_Logout" xml:space="preserve">
-    <value>تسجيل الخروج</value>
+  <data name="Account_Logout" xml:space="preserve">
+    <value>Ã˜ÂªÃ˜Â³Ã˜Â¬Ã™Å Ã™â€ž Ã˜Â§Ã™â€žÃ˜Â®Ã˜Â±Ã™Ë†Ã˜Â¬</value>
   </data>
-	<data name="Home_Title" xml:space="preserve"><value>الصفحة الرئيسية</value></data>
-	<data name="Home_Welcome" xml:space="preserve"><value>أهلاً وسهلاً</value></data>
-	<data name="Home_LearnAbout" xml:space="preserve"><value>تعرّف على</value></data>
-	<data name="Home_AspNetCoreLink" xml:space="preserve"><value>إنشاء تطبيقات الويب باستخدام ASP.NET Core</value></data>
-	<data name="Privacy_Title" xml:space="preserve"><value>سياسة الخصوصية</value></data>
-	<data name="Privacy_Heading" xml:space="preserve"><value>سياسة الخصوصية</value></data>
-	<data name="Privacy_Description" xml:space="preserve"><value>استخدم هذه الصفحة لتوضيح سياسة الخصوصية الخاصة بموقعك.</value></data>
-	<data name="Account_Email" xml:space="preserve">
-  <value>البريد الإلكتروني</value>
+  <data name="Home_Title" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜ÂµÃ™ÂÃ˜Â­Ã˜Â© Ã˜Â§Ã™â€žÃ˜Â±Ã˜Â¦Ã™Å Ã˜Â³Ã™Å Ã˜Â©</value>
+  </data>
+  <data name="Home_Welcome" xml:space="preserve">
+    <value>Ã˜Â£Ã™â€¡Ã™â€žÃ˜Â§Ã™â€¹ Ã™Ë†Ã˜Â³Ã™â€¡Ã™â€žÃ˜Â§Ã™â€¹</value>
+  </data>
+  <data name="Home_LearnAbout" xml:space="preserve">
+    <value>Ã˜ÂªÃ˜Â¹Ã˜Â±Ã™â€˜Ã™Â Ã˜Â¹Ã™â€žÃ™â€°</value>
+  </data>
+  <data name="Home_AspNetCoreLink" xml:space="preserve">
+    <value>Ã˜Â¥Ã™â€ Ã˜Â´Ã˜Â§Ã˜Â¡ Ã˜ÂªÃ˜Â·Ã˜Â¨Ã™Å Ã™â€šÃ˜Â§Ã˜Âª Ã˜Â§Ã™â€žÃ™Ë†Ã™Å Ã˜Â¨ Ã˜Â¨Ã˜Â§Ã˜Â³Ã˜ÂªÃ˜Â®Ã˜Â¯Ã˜Â§Ã™â€¦ ASP.NET Core</value>
+  </data>
+  <data name="Privacy_Title" xml:space="preserve">
+    <value>Ã˜Â³Ã™Å Ã˜Â§Ã˜Â³Ã˜Â© Ã˜Â§Ã™â€žÃ˜Â®Ã˜ÂµÃ™Ë†Ã˜ÂµÃ™Å Ã˜Â©</value>
+  </data>
+  <data name="Privacy_Heading" xml:space="preserve">
+    <value>Ã˜Â³Ã™Å Ã˜Â§Ã˜Â³Ã˜Â© Ã˜Â§Ã™â€žÃ˜Â®Ã˜ÂµÃ™Ë†Ã˜ÂµÃ™Å Ã˜Â©</value>
+  </data>
+  <data name="Privacy_Description" xml:space="preserve">
+    <value>Ã˜Â§Ã˜Â³Ã˜ÂªÃ˜Â®Ã˜Â¯Ã™â€¦ Ã™â€¡Ã˜Â°Ã™â€¡ Ã˜Â§Ã™â€žÃ˜ÂµÃ™ÂÃ˜Â­Ã˜Â© Ã™â€žÃ˜ÂªÃ™Ë†Ã˜Â¶Ã™Å Ã˜Â­ Ã˜Â³Ã™Å Ã˜Â§Ã˜Â³Ã˜Â© Ã˜Â§Ã™â€žÃ˜Â®Ã˜ÂµÃ™Ë†Ã˜ÂµÃ™Å Ã˜Â© Ã˜Â§Ã™â€žÃ˜Â®Ã˜Â§Ã˜ÂµÃ˜Â© Ã˜Â¨Ã™â€¦Ã™Ë†Ã™â€šÃ˜Â¹Ã™Æ’.</value>
+  </data>
+  <data name="Account_Email" xml:space="preserve">
+  <value>Ã˜Â§Ã™â€žÃ˜Â¨Ã˜Â±Ã™Å Ã˜Â¯ Ã˜Â§Ã™â€žÃ˜Â¥Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â±Ã™Ë†Ã™â€ Ã™Å </value>
 </data>
-	<data name="Account_Password" xml:space="preserve">
-  <value>كلمة المرور</value>
+  <data name="Account_Password" xml:space="preserve">
+  <value>Ã™Æ’Ã™â€žÃ™â€¦Ã˜Â© Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â±Ã™Ë†Ã˜Â±</value>
 </data>
-	<data name="Account_RememberMe" xml:space="preserve">
-  <value>تذكرني</value>
+  <data name="Account_RememberMe" xml:space="preserve">
+  <value>Ã˜ÂªÃ˜Â°Ã™Æ’Ã˜Â±Ã™â€ Ã™Å </value>
 </data>
-	<data name="Validation_Required" xml:space="preserve">
-  <value>حقل {0} مطلوب.</value>
+  <data name="Validation_Required" xml:space="preserve">
+  <value>Ã˜Â­Ã™â€šÃ™â€ž {0} Ã™â€¦Ã˜Â·Ã™â€žÃ™Ë†Ã˜Â¨.</value>
 </data>
-	<data name="Validation_Email" xml:space="preserve">
-  <value>يرجى إدخال عنوان بريد إلكتروني صالح.</value>
+  <data name="Validation_Email" xml:space="preserve">
+  <value>Ã™Å Ã˜Â±Ã˜Â¬Ã™â€° Ã˜Â¥Ã˜Â¯Ã˜Â®Ã˜Â§Ã™â€ž Ã˜Â¹Ã™â€ Ã™Ë†Ã˜Â§Ã™â€  Ã˜Â¨Ã˜Â±Ã™Å Ã˜Â¯ Ã˜Â¥Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â±Ã™Ë†Ã™â€ Ã™Å  Ã˜ÂµÃ˜Â§Ã™â€žÃ˜Â­.</value>
 </data>
-	<data name="Account_FullName" xml:space="preserve">
-  <value>الاسم الكامل</value>
+  <data name="Account_FullName" xml:space="preserve">
+  <value>Ã˜Â§Ã™â€žÃ˜Â§Ã˜Â³Ã™â€¦ Ã˜Â§Ã™â€žÃ™Æ’Ã˜Â§Ã™â€¦Ã™â€ž</value>
 </data>
-	<data name="Account_ConfirmPassword" xml:space="preserve">
-  <value>تأكيد كلمة المرور</value>
+  <data name="Account_ConfirmPassword" xml:space="preserve">
+  <value>Ã˜ÂªÃ˜Â£Ã™Æ’Ã™Å Ã˜Â¯ Ã™Æ’Ã™â€žÃ™â€¦Ã˜Â© Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â±Ã™Ë†Ã˜Â±</value>
 </data>
-	<data name="Account_AccessDenied" xml:space="preserve">
-  <value>تم رفض الوصول</value>
+  <data name="Account_AccessDenied" xml:space="preserve">
+  <value>Ã˜ÂªÃ™â€¦ Ã˜Â±Ã™ÂÃ˜Â¶ Ã˜Â§Ã™â€žÃ™Ë†Ã˜ÂµÃ™Ë†Ã™â€ž</value>
 </data>
-	<data name="Account_AccessDeniedMessage" xml:space="preserve">
-  <value>ليس لديك صلاحية للوصول إلى هذه الصفحة.</value>
+  <data name="Account_AccessDeniedMessage" xml:space="preserve">
+  <value>Ã™â€žÃ™Å Ã˜Â³ Ã™â€žÃ˜Â¯Ã™Å Ã™Æ’ Ã˜ÂµÃ™â€žÃ˜Â§Ã˜Â­Ã™Å Ã˜Â© Ã™â€žÃ™â€žÃ™Ë†Ã˜ÂµÃ™Ë†Ã™â€ž Ã˜Â¥Ã™â€žÃ™â€° Ã™â€¡Ã˜Â°Ã™â€¡ Ã˜Â§Ã™â€žÃ˜ÂµÃ™ÂÃ˜Â­Ã˜Â©.</value>
 </data>
-	<data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
-  <value>كلمة المرور وتأكيد كلمة المرور غير متطابقتين.</value>
+  <data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
+  <value>Ã™Æ’Ã™â€žÃ™â€¦Ã˜Â© Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â±Ã™Ë†Ã˜Â± Ã™Ë†Ã˜ÂªÃ˜Â£Ã™Æ’Ã™Å Ã˜Â¯ Ã™Æ’Ã™â€žÃ™â€¦Ã˜Â© Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â±Ã™Ë†Ã˜Â± Ã˜ÂºÃ™Å Ã˜Â± Ã™â€¦Ã˜ÂªÃ˜Â·Ã˜Â§Ã˜Â¨Ã™â€šÃ˜ÂªÃ™Å Ã™â€ .</value>
 </data>
-    <data name="Account_InvalidCredentials" xml:space="preserve"><value>البريد الإلكتروني أو كلمة المرور غير صحيحة.</value></data>
-    <data name="Role_Admin" xml:space="preserve"><value>مدير النظام</value></data>
-    <data name="Role_Librarian" xml:space="preserve"><value>أمين المكتبة</value></data>
-    <data name="Role_Borrower" xml:space="preserve"><value>مستعير</value></data>
-    <data name="Brand_Name" xml:space="preserve"><value>نظام المكتبة</value></data>
-    <data name="Footer_Copyright" xml:space="preserve"><value>© 2026</value></data>
-</root>
+  <data name="Account_InvalidCredentials" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜Â¨Ã˜Â±Ã™Å Ã˜Â¯ Ã˜Â§Ã™â€žÃ˜Â¥Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â±Ã™Ë†Ã™â€ Ã™Å  Ã˜Â£Ã™Ë† Ã™Æ’Ã™â€žÃ™â€¦Ã˜Â© Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â±Ã™Ë†Ã˜Â± Ã˜ÂºÃ™Å Ã˜Â± Ã˜ÂµÃ˜Â­Ã™Å Ã˜Â­Ã˜Â©.</value>
+  </data>
+  <data name="Role_Admin" xml:space="preserve">
+    <value>Ã™â€¦Ã˜Â¯Ã™Å Ã˜Â± Ã˜Â§Ã™â€žÃ™â€ Ã˜Â¸Ã˜Â§Ã™â€¦</value>
+  </data>
+  <data name="Role_Librarian" xml:space="preserve">
+    <value>Ã˜Â£Ã™â€¦Ã™Å Ã™â€  Ã˜Â§Ã™â€žÃ™â€¦Ã™Æ’Ã˜ÂªÃ˜Â¨Ã˜Â©</value>
+  </data>
+  <data name="Role_Borrower" xml:space="preserve">
+    <value>Ã™â€¦Ã˜Â³Ã˜ÂªÃ˜Â¹Ã™Å Ã˜Â±</value>
+  </data>
+  <data name="Brand_Name" xml:space="preserve">
+    <value>Ã™â€ Ã˜Â¸Ã˜Â§Ã™â€¦ Ã˜Â§Ã™â€žÃ™â€¦Ã™Æ’Ã˜ÂªÃ˜Â¨Ã˜Â©</value>
+  </data>
+  <data name="Footer_Copyright" xml:space="preserve">
+    <value>Ã‚Â© 2026</value>
+  </data>
+  <data name="Loan_Actions">
+    <value>Ã˜Â§Ã™â€žÃ˜Â¥Ã˜Â¬Ã˜Â±Ã˜Â§Ã˜Â¡Ã˜Â§Ã˜Âª</value>
+  </data>
+  <data name="Loan_Return">
+    <value>Ã˜Â¥Ã˜Â±Ã˜Â¬Ã˜Â§Ã˜Â¹ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+  </data>
+  <data name="Loan_ReturnedSuccessfully">
+    <value>Ã˜ÂªÃ™â€¦ Ã˜Â¥Ã˜Â±Ã˜Â¬Ã˜Â§Ã˜Â¹ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨ Ã˜Â¨Ã™â€ Ã˜Â¬Ã˜Â§Ã˜Â­.</value>
+  </data>
+  <data name="Loan_ConfirmReturn">
+    <value>Ã™â€¡Ã™â€ž Ã˜Â£Ã™â€ Ã˜Âª Ã™â€¦Ã˜ÂªÃ˜Â£Ã™Æ’Ã˜Â¯ Ã™â€¦Ã™â€  Ã˜ÂªÃ˜Â³Ã˜Â¬Ã™Å Ã™â€ž Ã˜Â¥Ã˜Â±Ã˜Â¬Ã˜Â§Ã˜Â¹ Ã™â€¡Ã˜Â°Ã˜Â§ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨Ã˜Å¸</value>
+  </data>
+  <data name="Loan_AlreadyReturned">
+    <value>Ã˜ÂªÃ™â€¦ Ã˜Â¥Ã˜Â±Ã˜Â¬Ã˜Â§Ã˜Â¹ Ã™â€¡Ã˜Â°Ã˜Â§ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨ Ã™â€¦Ã˜Â³Ã˜Â¨Ã™â€šÃ˜Â§Ã™â€¹.</value>
+  </data>
+  <data name="Loan_NothingToReturn">
+    <value>Ã™â€žÃ˜Â§ Ã˜ÂªÃ™Ë†Ã˜Â¬Ã˜Â¯ Ã™â€ Ã˜Â³Ã˜Â® Ã™â€¦Ã˜Â¹Ã™â€žÃ™â€šÃ˜Â© Ã™â€žÃ™â€žÃ˜Â¥Ã˜Â±Ã˜Â¬Ã˜Â§Ã˜Â¹.</value>
+  </data>
+  <data name="Common_Cancel">
+    <value>Ã˜Â¥Ã™â€žÃ˜ÂºÃ˜Â§Ã˜Â¡</value>
+  </data>
+  <data name="Loan_Active">
+    <value>Ã™â€ Ã˜Â´Ã˜Â·</value>
+  </data>
+  <data name="Loan_Book">
+    <value>Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+  </data>
+  <data name="Loan_BookRequired">
+    <value>Ã™Å Ã˜Â±Ã˜Â¬Ã™â€° Ã˜Â§Ã˜Â®Ã˜ÂªÃ™Å Ã˜Â§Ã˜Â± Ã™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨.</value>
+  </data>
+  <data name="Loan_BorrowedAt">
+    <value>Ã˜ÂªÃ˜Â§Ã˜Â±Ã™Å Ã˜Â® Ã˜Â§Ã™â€žÃ˜Â§Ã˜Â³Ã˜ÂªÃ˜Â¹Ã˜Â§Ã˜Â±Ã˜Â©</value>
+  </data>
+  <data name="Loan_Borrower">
+    <value>Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â³Ã˜ÂªÃ˜Â¹Ã™Å Ã˜Â±</value>
+  </data>
+  <data name="Loan_BorrowerRequired">
+    <value>Ã™Å Ã˜Â±Ã˜Â¬Ã™â€° Ã˜Â§Ã˜Â®Ã˜ÂªÃ™Å Ã˜Â§Ã˜Â± Ã™â€¦Ã˜Â³Ã˜ÂªÃ˜Â¹Ã™Å Ã˜Â±.</value>
+  </data>
+  <data name="Loan_BorrowerUnavailable">
+    <value>Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â³Ã˜ÂªÃ˜Â¹Ã™Å Ã˜Â± Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â­Ã˜Â¯Ã˜Â¯ Ã˜ÂºÃ™Å Ã˜Â± Ã™â€¦Ã˜ÂªÃ˜Â§Ã˜Â­.</value>
+  </data>
+  <data name="Loan_DueAt">
+    <value>Ã˜ÂªÃ˜Â§Ã˜Â±Ã™Å Ã˜Â® Ã˜Â§Ã™â€žÃ˜Â§Ã˜Â³Ã˜ÂªÃ˜Â­Ã™â€šÃ˜Â§Ã™â€š</value>
+  </data>
+  <data name="Loan_DurationInformation">
+    <value>Ã™â€¦Ã˜Â¯Ã˜Â© Ã˜Â§Ã™â€žÃ˜Â§Ã˜Â³Ã˜ÂªÃ˜Â¹Ã˜Â§Ã˜Â±Ã˜Â© 14 Ã™Å Ã™Ë†Ã™â€¦Ã˜Â§Ã™â€¹.</value>
+  </data>
+  <data name="Loan_Issue">
+    <value>Ã˜ÂªÃ˜Â³Ã˜Â¬Ã™Å Ã™â€ž Ã˜Â§Ã˜Â³Ã˜ÂªÃ˜Â¹Ã˜Â§Ã˜Â±Ã˜Â©</value>
+  </data>
+  <data name="Loan_NoAvailableBooks">
+    <value>Ã™â€žÃ˜Â§ Ã˜ÂªÃ™Ë†Ã˜Â¬Ã˜Â¯ Ã™Æ’Ã˜ÂªÃ˜Â¨ Ã™â€¦Ã˜ÂªÃ˜Â§Ã˜Â­Ã˜Â© Ã˜Â­Ã˜Â§Ã™â€žÃ™Å Ã˜Â§Ã™â€¹.</value>
+  </data>
+  <data name="Loan_NoBorrowers">
+    <value>Ã™â€žÃ˜Â§ Ã™Å Ã™Ë†Ã˜Â¬Ã˜Â¯ Ã™â€¦Ã˜Â³Ã˜ÂªÃ˜Â¹Ã™Å Ã˜Â±Ã™Ë†Ã™â€  Ã™â€ Ã˜Â´Ã˜Â·Ã™Ë†Ã™â€ .</value>
+  </data>
+  <data name="Loan_NoLoans">
+    <value>Ã™â€žÃ™â€¦ Ã™Å Ã˜ÂªÃ™â€¦ Ã˜ÂªÃ˜Â³Ã˜Â¬Ã™Å Ã™â€ž Ã˜Â£Ã™Å  Ã˜Â§Ã˜Â³Ã˜ÂªÃ˜Â¹Ã˜Â§Ã˜Â±Ã˜Â§Ã˜Âª Ã˜Â¨Ã˜Â¹Ã˜Â¯.</value>
+  </data>
+  <data name="Loan_Returned">
+    <value>Ã˜ÂªÃ™â€¦ Ã˜Â§Ã™â€žÃ˜Â¥Ã˜Â±Ã˜Â¬Ã˜Â§Ã˜Â¹</value>
+  </data>
+  <data name="Loan_SelectBook">
+    <value>Ã˜Â§Ã˜Â®Ã˜ÂªÃ˜Â± Ã™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨Ã˜Â§Ã™â€¹</value>
+  </data>
+  <data name="Loan_SelectBorrower">
+    <value>Ã˜Â§Ã˜Â®Ã˜ÂªÃ˜Â± Ã™â€¦Ã˜Â³Ã˜ÂªÃ˜Â¹Ã™Å Ã˜Â±Ã˜Â§Ã™â€¹</value>
+  </data>
+  <data name="Loan_Status">
+    <value>Ã˜Â§Ã™â€žÃ˜Â­Ã˜Â§Ã™â€žÃ˜Â©</value>
+  </data>
+  <data name="Loan_Title">
+    <value>Ã˜Â§Ã™â€žÃ˜Â§Ã˜Â³Ã˜ÂªÃ˜Â¹Ã˜Â§Ã˜Â±Ã˜Â§Ã˜Âª</value>
+  </data>
+  <data name="Loan_OverdueCount">
+    <value>Ã˜Â¹Ã˜Â¯Ã˜Â¯ Ã˜Â§Ã™â€žÃ™â€šÃ˜Â±Ã™Ë†Ã˜Â¶ Ã˜Â§Ã™â€žÃ™â€¦Ã˜ÂªÃ˜Â£Ã˜Â®Ã˜Â±Ã˜Â©</value>
+  </data>
+  <data name="Loan_Overdue">
+    <value>Ã™â€¦Ã˜ÂªÃ˜Â£Ã˜Â®Ã˜Â±</value>
+  </data>
+  <data name="Loan_OverdueTitle">
+    <value>Ã˜Â§Ã™â€žÃ™â€šÃ˜Â±Ã™Ë†Ã˜Â¶ Ã˜Â§Ã™â€žÃ™â€¦Ã˜ÂªÃ˜Â£Ã˜Â®Ã˜Â±Ã˜Â©</value>
+  </data>
+  <data name="Loan_NoOverdueLoans">
+    <value>Ã™â€žÃ˜Â§ Ã˜ÂªÃ™Ë†Ã˜Â¬Ã˜Â¯ Ã™â€šÃ˜Â±Ã™Ë†Ã˜Â¶ Ã™â€¦Ã˜ÂªÃ˜Â£Ã˜Â®Ã˜Â±Ã˜Â©.</value>
+  </data>
+  <data name="Common_Actions" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜Â¥Ã˜Â¬Ã˜Â±Ã˜Â§Ã˜Â¡Ã˜Â§Ã˜Âª</value>
+  </data>
+  <data name="Author_FullName" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜Â§Ã˜Â³Ã™â€¦ Ã˜Â§Ã™â€žÃ™Æ’Ã˜Â§Ã™â€¦Ã™â€ž</value>
+  </data>
+  <data name="Common_SaveChanges" xml:space="preserve">
+    <value>Ã˜Â­Ã™ÂÃ˜Â¸ Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂºÃ™Å Ã™Å Ã˜Â±Ã˜Â§Ã˜Âª</value>
+  </data>
+  <data name="Author_Create" xml:space="preserve">
+    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã™â€¦Ã˜Â¤Ã™â€žÃ™Â</value>
+  </data>
+  <data name="Author_Delete" xml:space="preserve">
+    <value>Ã˜Â­Ã˜Â°Ã™Â Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¤Ã™â€žÃ™Â</value>
+  </data>
+  <data name="Author_Edit" xml:space="preserve">
+    <value>Ã˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¤Ã™â€žÃ™Â</value>
+  </data>
+  <data name="Author_SaveChanges" xml:space="preserve">
+    <value>Ã˜Â­Ã™ÂÃ˜Â¸ Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂºÃ™Å Ã™Å Ã˜Â±Ã˜Â§Ã˜Âª</value>
+  </data>
+  <data name="Author_NoAuthors" xml:space="preserve">
+    <value>Ã™â€žÃ™â€¦ Ã™Å Ã˜ÂªÃ™â€¦ Ã˜Â§Ã™â€žÃ˜Â¹Ã˜Â«Ã™Ë†Ã˜Â± Ã˜Â¹Ã™â€žÃ™â€° Ã™â€¦Ã˜Â¤Ã™â€žÃ™ÂÃ™Å Ã™â€ .</value>
+  </data>
+  <data name="Category_Create" xml:space="preserve">
+    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™Â</value>
+  </data>
+  <data name="Category_ConfirmDelete" xml:space="preserve">
+    <value>Ã™â€¡Ã™â€ž Ã˜Â£Ã™â€ Ã˜Âª Ã™â€¦Ã˜ÂªÃ˜Â£Ã™Æ’Ã˜Â¯ Ã˜Â£Ã™â€ Ã™Æ’ Ã˜ÂªÃ˜Â±Ã™Å Ã˜Â¯ Ã˜Â­Ã˜Â°Ã™Â Ã™â€¡Ã˜Â°Ã˜Â§ Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™ÂÃ˜Å¸</value>
+  </data>
+  <data name="Category_Add" xml:space="preserve">
+    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™Â</value>
+  </data>
+  <data name="Author_ConfirmDeleteButton" xml:space="preserve">
+    <value>Ã˜ÂªÃ˜Â£Ã™Æ’Ã™Å Ã˜Â¯ Ã˜Â§Ã™â€žÃ˜Â­Ã˜Â°Ã™Â</value>
+  </data>
+  <data name="Category_NoCategories" xml:space="preserve">
+    <value>Ã™â€žÃ™â€¦ Ã™Å Ã˜ÂªÃ™â€¦ Ã˜Â§Ã™â€žÃ˜Â¹Ã˜Â«Ã™Ë†Ã˜Â± Ã˜Â¹Ã™â€žÃ™â€° Ã˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™ÂÃ˜Â§Ã˜Âª.</value>
+  </data>
+  <data name="Common_Delete" xml:space="preserve">
+    <value>Ã˜Â­Ã˜Â°Ã™Â</value>
+  </data>
+  <data name="Author_Saved" xml:space="preserve">
+    <value>Ã˜Â­Ã™ÂÃ˜Â¸</value>
+  </data>
+  <data name="Common_Edit" xml:space="preserve">
+    <value>Ã˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž</value>
+  </data>
+  <data name="Common_ConfirmDelete" xml:space="preserve">
+    <value>Ã˜ÂªÃ˜Â£Ã™Æ’Ã™Å Ã˜Â¯ Ã˜Â§Ã™â€žÃ˜Â­Ã˜Â°Ã™Â</value>
+  </data>
+  <data name="Category_Delete" xml:space="preserve">
+    <value>Ã˜Â­Ã˜Â°Ã™Â Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™Â</value>
+  </data>
+  <data name="Category_Edit" xml:space="preserve">
+    <value>Ã˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™Â</value>
+  </data>
+  <data name="Author_ConfirmDelete" xml:space="preserve">
+    <value>Ã™â€¡Ã™â€ž Ã˜Â£Ã™â€ Ã˜Âª Ã™â€¦Ã˜ÂªÃ˜Â£Ã™Æ’Ã˜Â¯ Ã˜Â£Ã™â€ Ã™Æ’ Ã˜ÂªÃ˜Â±Ã™Å Ã˜Â¯ Ã˜Â­Ã˜Â°Ã™Â Ã™â€¡Ã˜Â°Ã˜Â§ Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¤Ã™â€žÃ™ÂÃ˜Å¸</value>
+  </data>
+  <data name="Category_Title" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™ÂÃ˜Â§Ã˜Âª</value>
+  </data>
+  <data name="Common_ID" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¹Ã˜Â±Ã™â€˜Ã™Â</value>
+  </data>
+  <data name="Category_Name" xml:space="preserve">
+    <value>Ã˜Â§Ã˜Â³Ã™â€¦ Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™Â</value>
+  </data>
+  <data name="Author_Add" xml:space="preserve">
+    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã™â€¦Ã˜Â¤Ã™â€žÃ™Â</value>
+  </data>
+  <data name="Author_Title" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¤Ã™â€žÃ™ÂÃ™Ë†Ã™â€ </value>
+  </data>
+  <data name="Common_Save" xml:space="preserve">
+    <value>Ã˜Â­Ã™ÂÃ˜Â¸</value>
+  </data>
+  <data name="Book_ReasonPlaceholder" xml:space="preserve">
+    <value>Ã˜Â§Ã˜Â´Ã˜Â±Ã˜Â­ Ã˜Â³Ã˜Â¨Ã˜Â¨ Ã˜ÂªÃ˜ÂºÃ™Å Ã™Å Ã˜Â± Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â®Ã˜Â²Ã™Ë†Ã™â€ </value>
+  </data>
+  <data name="Book_Create" xml:space="preserve">
+    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+  </data>
+  <data name="Book_NoStockMovements" xml:space="preserve">
+    <value>Ã™â€žÃ™â€¦ Ã™Å Ã˜ÂªÃ™â€¦ Ã˜ÂªÃ˜Â³Ã˜Â¬Ã™Å Ã™â€ž Ã˜Â£Ã™Å  Ã˜Â­Ã˜Â±Ã™Æ’Ã˜Â§Ã˜Âª Ã™â€žÃ™â€žÃ™â€¦Ã˜Â®Ã˜Â²Ã™Ë†Ã™â€  Ã™â€žÃ™â€¡Ã˜Â°Ã˜Â§ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨ Ã˜Â¨Ã˜Â¹Ã˜Â¯.</value>
+  </data>
+  <data name="Book_Edit" xml:space="preserve">
+    <value>Ã˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+  </data>
+  <data name="Book_SelectCategory" xml:space="preserve">
+    <value>Ã˜Â§Ã˜Â®Ã˜ÂªÃ˜Â± Ã˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™ÂÃ˜Â§Ã™â€¹</value>
+  </data>
+  <data name="Book_OpeningStock" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â®Ã˜Â²Ã™Ë†Ã™â€  Ã˜Â§Ã™â€žÃ˜Â§Ã™ÂÃ˜ÂªÃ˜ÂªÃ˜Â§Ã˜Â­Ã™Å </value>
+  </data>
+  <data name="Book_Category" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™Â</value>
+  </data>
+  <data name="Book_Title" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â¨</value>
+  </data>
+  <data name="Book_DateTimeUtc" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜ÂªÃ˜Â§Ã˜Â±Ã™Å Ã˜Â® Ã™Ë†Ã˜Â§Ã™â€žÃ™Ë†Ã™â€šÃ˜Âª (UTC)</value>
+  </data>
+  <data name="Book_Add" xml:space="preserve">
+    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+  </data>
+  <data name="Book_Author" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¤Ã™â€žÃ™Â</value>
+  </data>
+  <data name="Book_Reason" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜Â³Ã˜Â¨Ã˜Â¨</value>
+  </data>
+  <data name="Common_Search" xml:space="preserve">
+    <value>Ã˜Â¨Ã˜Â­Ã˜Â«</value>
+  </data>
+  <data name="Book_AdjustStock" xml:space="preserve">
+    <value>Ã˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â®Ã˜Â²Ã™Ë†Ã™â€ </value>
+  </data>
+  <data name="Book_AllCategories" xml:space="preserve">
+    <value>Ã˜Â¬Ã™â€¦Ã™Å Ã˜Â¹ Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™ÂÃ˜Â§Ã˜Âª</value>
+  </data>
+  <data name="Book_ID" xml:space="preserve">
+    <value>Ã™â€¦Ã˜Â¹Ã˜Â±Ã™â€˜Ã™Â Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+  </data>
+  <data name="Book_ISBN" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜Â±Ã™â€šÃ™â€¦ Ã˜Â§Ã™â€žÃ˜Â¯Ã™Ë†Ã™â€žÃ™Å  Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¹Ã™Å Ã˜Â§Ã˜Â±Ã™Å  Ã™â€žÃ™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+  </data>
+  <data name="Book_StockHistory" xml:space="preserve">
+    <value>Ã˜Â³Ã˜Â¬Ã™â€ž Ã˜Â­Ã˜Â±Ã™Æ’Ã˜Â§Ã˜Âª Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â®Ã˜Â²Ã™Ë†Ã™â€ </value>
+  </data>
+  <data name="Book_AddCopies" xml:space="preserve">
+    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã™â€ Ã˜Â³Ã˜Â®</value>
+  </data>
+  <data name="Book_Name" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜Â¹Ã™â€ Ã™Ë†Ã˜Â§Ã™â€ </value>
+  </data>
+  <data name="Book_AdjustStockTitle" xml:space="preserve">
+    <value>Ã˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž Ã™â€¦Ã˜Â®Ã˜Â²Ã™Ë†Ã™â€  Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+  </data>
+  <data name="Book_Delete" xml:space="preserve">
+    <value>Ã˜Â­Ã˜Â°Ã™Â Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+  </data>
+  <data name="Book_SaveAdjustment" xml:space="preserve">
+    <value>Ã˜Â­Ã™ÂÃ˜Â¸ Ã˜Â§Ã™â€žÃ˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž</value>
+  </data>
+  <data name="Book_TotalCopies" xml:space="preserve">
+    <value>Ã˜Â¥Ã˜Â¬Ã™â€¦Ã˜Â§Ã™â€žÃ™Å  Ã˜Â§Ã™â€žÃ™â€ Ã˜Â³Ã˜Â®</value>
+  </data>
+  <data name="Book_AvailableCopies" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ™â€ Ã˜Â³Ã˜Â® Ã˜Â§Ã™â€žÃ™â€¦Ã˜ÂªÃ˜Â§Ã˜Â­Ã˜Â©</value>
+  </data>
+  <data name="Book_Operation" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜Â¹Ã™â€¦Ã™â€žÃ™Å Ã˜Â©</value>
+  </data>
+  <data name="Book_SelectAuthor" xml:space="preserve">
+    <value>Ã˜Â§Ã˜Â®Ã˜ÂªÃ˜Â± Ã™â€¦Ã˜Â¤Ã™â€žÃ™ÂÃ˜Â§Ã™â€¹</value>
+  </data>
+  <data name="Book_Catalogue" xml:space="preserve">
+    <value>Ã™ÂÃ™â€¡Ã˜Â±Ã˜Â³ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â¨</value>
+  </data>
+  <data name="Book_NoBooks" xml:space="preserve">
+    <value>Ã™â€žÃ™â€¦ Ã™Å Ã˜ÂªÃ™â€¦ Ã˜Â§Ã™â€žÃ˜Â¹Ã˜Â«Ã™Ë†Ã˜Â± Ã˜Â¹Ã™â€žÃ™â€° Ã™Æ’Ã˜ÂªÃ˜Â¨.</value>
+  </data>
+  <data name="Book_ConfirmDelete" xml:space="preserve">
+    <value>Ã™â€¡Ã™â€ž Ã˜Â£Ã™â€ Ã˜Âª Ã™â€¦Ã˜ÂªÃ˜Â£Ã™Æ’Ã˜Â¯ Ã˜Â£Ã™â€ Ã™Æ’ Ã˜ÂªÃ˜Â±Ã™Å Ã˜Â¯ Ã˜Â­Ã˜Â°Ã™Â Ã™â€¡Ã˜Â°Ã˜Â§ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨Ã˜Å¸</value>
+  </data>
+  <data name="Book_BackToCatalogue" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜Â¹Ã™Ë†Ã˜Â¯Ã˜Â© Ã˜Â¥Ã™â€žÃ™â€° Ã™ÂÃ™â€¡Ã˜Â±Ã˜Â³ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â¨</value>
+  </data>
+  <data name="Book_RemoveCopies" xml:space="preserve">
+    <value>Ã˜Â¥Ã˜Â²Ã˜Â§Ã™â€žÃ˜Â© Ã™â€ Ã˜Â³Ã˜Â®</value>
+  </data>
+  <data name="Common_Details" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜ÂªÃ™ÂÃ˜Â§Ã˜ÂµÃ™Å Ã™â€ž</value>
+  </data>
+  <data name="Book_PerformedBy" xml:space="preserve">
+    <value>Ã˜ÂªÃ™â€¦Ã˜Âª Ã˜Â§Ã™â€žÃ˜Â¹Ã™â€¦Ã™â€žÃ™Å Ã˜Â© Ã˜Â¨Ã™Ë†Ã˜Â§Ã˜Â³Ã˜Â·Ã˜Â©</value>
+  </data>
+  <data name="Common_ClearFilters" xml:space="preserve">
+    <value>Ã™â€¦Ã˜Â³Ã˜Â­ Ã˜Â¹Ã™Ë†Ã˜Â§Ã™â€¦Ã™â€ž Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™ÂÃ™Å Ã˜Â©</value>
+  </data>
+  <data name="Book_Quantity" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ™Æ’Ã™â€¦Ã™Å Ã˜Â©</value>
+  </data>
+  <data name="Book_Details" xml:space="preserve">
+    <value>Ã˜ÂªÃ™ÂÃ˜Â§Ã˜ÂµÃ™Å Ã™â€ž Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+  </data>
+  <data name="Book_SearchPlaceholder" xml:space="preserve">
+    <value>Ã˜Â§Ã™â€žÃ˜Â¹Ã™â€ Ã™Ë†Ã˜Â§Ã™â€  Ã˜Â£Ã™Ë† Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¤Ã™â€žÃ™Â Ã˜Â£Ã™Ë† Ã˜Â§Ã™â€žÃ˜Â±Ã™â€šÃ™â€¦ Ã˜Â§Ã™â€žÃ˜Â¯Ã™Ë†Ã™â€žÃ™Å </value>
+  </data>
+  <data name="Author_NameRequired">
+    <value>Ø§Ø³Ù… Ø§Ù„Ù…Ø¤Ù„Ù Ù…Ø·Ù„ÙˆØ¨.</value>
+  </data>
+  <data name="Validation_Range">
+    <value>ÙŠØ¬Ø¨ Ø£Ù† ØªÙƒÙˆÙ† Ù‚ÙŠÙ…Ø© {0} Ø¨ÙŠÙ† {1} Ùˆ{2}.</value>
+  </data>
+  <data name="Nav_ToggleNavigation">
+    <value>ØªØ¨Ø¯ÙŠÙ„ Ø§Ù„Ù‚Ø§Ø¦Ù…Ø©</value>
+  </data>
+  <data name="Category_NameRequired">
+    <value>Ø§Ø³Ù… Ø§Ù„ØªØµÙ†ÙŠÙ Ù…Ø·Ù„ÙˆØ¨.</value>
+  </data>
+  <data name="Validation_MinLength">
+    <value>ÙŠØ¬Ø¨ Ø£Ù„Ø§ ÙŠÙ‚Ù„ {0} Ø¹Ù† {2} Ø£Ø­Ø±Ù.</value>
+  </data>
+  <data name="Validation_MaxLength">
+    <value>ÙŠØ¬Ø¨ Ø£Ù„Ø§ ÙŠØªØ¬Ø§ÙˆØ² {0} Ø¹Ø¯Ø¯ {1} Ø­Ø±ÙØ§Ù‹.</value>
+  </data>
+  <data name="Validation_StringLength">
+    <value>يجب أن يكون طول {0} بين {2} و{1} حرفاً.</value>
+  </data>
+<data name="Error_LocalDebugging" xml:space="preserve"><value>لتصحيح الأخطاء محلياً، فعّل بيئة التطوير من خلال تعيين متغير البيئة ASPNETCORE_ENVIRONMENT إلى Development.</value></data><data name="Error_DevelopmentExplanation" xml:space="preserve"><value>سيؤدي التبديل إلى بيئة التطوير إلى عرض معلومات أكثر تفصيلاً حول الخطأ الذي حدث.</value></data><data name="Error_Title" xml:space="preserve"><value>خطأ</value></data><data name="Error_DevelopmentWarning" xml:space="preserve"><value>يجب عدم تفعيل بيئة التطوير في التطبيقات المنشورة.</value></data><data name="Error_DevelopmentMode" xml:space="preserve"><value>وضع التطوير</value></data><data name="Error_Message" xml:space="preserve"><value>حدث خطأ أثناء معالجة طلبك.</value></data><data name="Error_RequestId" xml:space="preserve"><value>معرّف الطلب:</value></data></root>
