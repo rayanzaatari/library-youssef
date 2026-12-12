@@ -1,5 +1,9 @@
-﻿using LibrarySystem.Infrastructure.Identity;
+﻿using LibrarySystem.Application.Interfaces.Repositories;
+using LibrarySystem.Application.Interfaces.Services;
+using LibrarySystem.Application.Services;
+using LibrarySystem.Infrastructure.Identity;
 using LibrarySystem.Infrastructure.Persistence;
+using LibrarySystem.Infrastructure.Persistence.Repositories;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
@@ -17,19 +21,24 @@ public static class DependencyInjection
             ?? throw new InvalidOperationException(
                 "Missing connection string 'LibraryDb'.");
 
-        // Register the database context and configure SQL Server.
         services.AddDbContext<LibraryDbContext>(
             options => options.UseSqlServer(connection));
 
-        // Register Identity using my custom ApplicationUser class.
-        // Identity will use LibraryDbContext to store users and roles.
-        services.AddIdentity<ApplicationUser, IdentityRole>(o =>
+        services.AddIdentity<ApplicationUser, IdentityRole>(options =>
         {
-            o.Password.RequiredLength = 8;
-            o.User.RequireUniqueEmail = true;
+            options.Password.RequiredLength = 8;
+            options.User.RequireUniqueEmail = true;
         })
         .AddEntityFrameworkStores<LibraryDbContext>()
         .AddDefaultTokenProviders();
+
+        services.AddScoped<IAuthorRepository, AuthorRepository>();
+        services.AddScoped<ICategoryRepository, CategoryRepository>();
+        services.AddScoped<IBookRepository, BookRepository>();
+
+        services.AddScoped<IAuthorService, AuthorService>();
+        services.AddScoped<ICategoryService, CategoryService>();
+        services.AddScoped<IBookService, BookService>();
 
         return services;
     }
