@@ -1,0 +1,136 @@
+using LibrarySystem.Application.Interfaces.Services;
+using LibrarySystem.Domain.Common;
+using LibrarySystem.Web.ViewModels;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+
+namespace LibrarySystem.Web.Controllers;
+
+[Authorize(Roles = "Admin,Head Librarian,Cataloguer")]
+public class AuthorsController : Controller
+{
+    private readonly IAuthorService _authorService;
+
+    public AuthorsController(IAuthorService authorService)
+    {
+        _authorService = authorService;
+    }
+
+    public async Task<IActionResult> Index(CancellationToken cancellationToken)
+    {
+        var authors = await _authorService.GetAllAsync(cancellationToken);
+
+        var model = authors.Select(author => new AuthorViewModel
+        {
+            Id = author.Id,
+            FullName = author.FullName
+        }).ToList();
+
+        return View(model);
+    }
+
+    public IActionResult Create()
+    {
+        return View(new AuthorViewModel());
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Create(
+        AuthorViewModel model,
+        CancellationToken cancellationToken)
+    {
+        if (!ModelState.IsValid)
+            return View(model);
+
+        try
+        {
+            await _authorService.CreateAsync(model.FullName, cancellationToken);
+            TempData["Success"] = "Author created successfully.";
+            return RedirectToAction(nameof(Index));
+        }
+        catch (DomainException ex)
+        {
+            ModelState.AddModelError(string.Empty, ex.Code);
+            return View(model);
+        }
+    }
+
+    public async Task<IActionResult> Edit(
+        int id,
+        CancellationToken cancellationToken)
+    {
+        var author = await _authorService.GetByIdAsync(id, cancellationToken);
+
+        if (author is null)
+            return NotFound();
+
+        return View(new AuthorViewModel
+        {
+            Id = author.Id,
+            FullName = author.FullName
+        });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Edit(
+        int id,
+        AuthorViewModel model,
+        CancellationToken cancellationToken)
+    {
+        if (id != model.Id)
+            return BadRequest();
+
+        if (!ModelState.IsValid)
+            return View(model);
+
+        try
+        {
+            await _authorService.UpdateAsync(id, model.FullName, cancellationToken);
+            TempData["Success"] = "Author updated successfully.";
+            return RedirectToAction(nameof(Index));
+        }
+        catch (DomainException ex)
+        {
+            ModelState.AddModelError(string.Empty, ex.Code);
+            return View(model);
+        }
+    }
+
+    [HttpGet]
+    [ActionName("Delete")]
+    public async Task<IActionResult> ConfirmDelete(
+        int id,
+        CancellationToken cancellationToken)
+    {
+        var author = await _authorService.GetByIdAsync(id, cancellationToken);
+
+        if (author is null)
+            return NotFound();
+
+        return View(new AuthorViewModel
+        {
+            Id = author.Id,
+            FullName = author.FullName
+        });
+    }
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Delete(
+        int id,
+        CancellationToken cancellationToken)
+    {
+        try
+        {
+            await _authorService.DeleteAsync(id, cancellationToken);
+            TempData["Success"] = "Author deleted successfully.";
+        }
+        catch (DomainException ex)
+        {
+            TempData["Error"] = ex.Code;
+        }
+
+        return RedirectToAction(nameof(Index));
+    }
+}

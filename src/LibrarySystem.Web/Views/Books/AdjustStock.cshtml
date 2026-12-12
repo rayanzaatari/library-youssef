@@ -1,0 +1,51 @@
+﻿@model LibrarySystem.Web.ViewModels.StockAdjustmentViewModel
+
+@{
+    ViewData["Title"] = "Adjust Stock";
+}
+
+<div class="container py-4">
+    <h2 class="mb-4">Adjust Book Stock</h2>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <h5 class="mb-3">@Model.BookTitle</h5>
+
+            <form asp-action="AdjustStock" method="post">
+                <input type="hidden" asp-for="BookId" />
+
+                <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+                <div class="mb-3">
+                    <label class="form-label">Operation</label>
+                    <select asp-for="IsAddition" class="form-select">
+                        <option value="true">Add copies</option>
+                        <option value="false">Remove copies</option>
+                    </select>
+                    <span asp-validation-for="IsAddition" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Quantity" class="form-label"></label>
+                    <input asp-for="Quantity" type="number" min="1" class="form-control" />
+                    <span asp-validation-for="Quantity" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Reason" class="form-label"></label>
+                    <textarea asp-for="Reason" class="form-control" rows="3"
+                              placeholder="Explain why the stock is being changed"></textarea>
+                    <span asp-validation-for="Reason" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Save Adjustment</button>
+                <a asp-action="Details" asp-route-id="@Model.BookId"
+                   class="btn btn-secondary">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
