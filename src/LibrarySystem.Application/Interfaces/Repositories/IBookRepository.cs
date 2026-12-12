@@ -1,5 +1,4 @@
-﻿
-using LibrarySystem.Domain.Entities;
+﻿using LibrarySystem.Domain.Entities;
 
 namespace LibrarySystem.Application.Interfaces.Repositories;
 
@@ -19,6 +18,11 @@ public interface IBookRepository
 
     Task AddAsync(
         Book book,
+        CancellationToken cancellationToken = default);
+
+    Task AddWithOpeningMovementAsync(
+        Book book,
+        StockMovement movement,
         CancellationToken cancellationToken = default);
 
     Task UpdateAsync(

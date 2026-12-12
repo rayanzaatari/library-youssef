@@ -1,5 +1,4 @@
-﻿
-using LibrarySystem.Domain.Entities;
+﻿using LibrarySystem.Domain.Entities;
 
 namespace LibrarySystem.Application.Interfaces.Services;
 
@@ -23,6 +22,7 @@ public interface IBookService
         int authorId,
         int categoryId,
         int openingStock,
+        string createdByUserId,
         CancellationToken cancellationToken = default);
 
     Task UpdateAsync(

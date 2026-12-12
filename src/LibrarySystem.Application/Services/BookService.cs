@@ -1,4 +1,4 @@
-using LibrarySystem.Application.Interfaces.Repositories;
+﻿using LibrarySystem.Application.Interfaces.Repositories;
 using LibrarySystem.Application.Interfaces.Services;
 using LibrarySystem.Domain.Common;
 using LibrarySystem.Domain.Entities;
@@ -49,10 +49,13 @@ public class BookService : IBookService
         int authorId,
         int categoryId,
         int openingStock,
+        string createdByUserId,
         CancellationToken cancellationToken = default)
     {
         if (openingStock <= 0)
             throw new DomainException("Stock_QuantityMustBePositive");
+
+        ArgumentException.ThrowIfNullOrWhiteSpace(createdByUserId);
 
         if (await _bookRepository.ExistsByIsbnAsync(
             isbn, cancellationToken: cancellationToken))
@@ -67,7 +70,15 @@ public class BookService : IBookService
         var book = new Book(isbn, title, authorId, categoryId);
         book.AddCopies(openingStock);
 
-        await _bookRepository.AddAsync(book, cancellationToken);
+        var openingMovement = new StockMovement(
+            book,
+            openingStock,
+            "Opening stock",
+            createdByUserId,
+            DateTime.UtcNow);
+
+        await _bookRepository.AddWithOpeningMovementAsync(
+            book, openingMovement, cancellationToken);
     }
 
     public async Task UpdateAsync(

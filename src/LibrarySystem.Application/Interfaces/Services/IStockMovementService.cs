@@ -1,4 +1,4 @@
-﻿using LibrarySystem.Domain.Entities;
+using LibrarySystem.Domain.Entities;
 
 
 namespace LibrarySystem.Application.Interfaces.Services;
@@ -19,4 +19,3 @@ public interface IStockMovementService
         string createdByUserId,
         CancellationToken cancellationToken = default);
 }
-

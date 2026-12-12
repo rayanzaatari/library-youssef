@@ -1,4 +1,4 @@
-﻿
+
 using LibrarySystem.Application.Interfaces.Repositories;
 using LibrarySystem.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
@@ -67,6 +67,16 @@ public class BookRepository : IBookRepository
             .FirstOrDefaultAsync(book => book.Id == id, cancellationToken);
     }
 
+    public async Task AddWithOpeningMovementAsync(
+        Book book,
+        StockMovement movement,
+        CancellationToken cancellationToken = default)
+    {
+        await _context.Books.AddAsync(book, cancellationToken);
+        await _context.StockMovements.AddAsync(movement, cancellationToken);
+
+        await _context.SaveChangesAsync(cancellationToken);
+    }
     public async Task AddAsync(
         Book book,
         CancellationToken cancellationToken = default)

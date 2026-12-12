@@ -9,4 +9,7 @@ public class BookListViewModel
     public string CategoryName { get; set; } = string.Empty;
     public int TotalCopies { get; set; }
     public int AvailableCopies { get; set; }
+
+    public IReadOnlyList<StockMovementViewModel> StockMovements { get; set; }
+        = [];
 }
