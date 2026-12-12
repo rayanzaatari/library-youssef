@@ -168,4 +168,19 @@
   <data name="Loan_Title">
     <value>Loans</value>
   </data>
+  <data name="Loan_NoCopies">
+    <value>No available copies of this book remain.</value>
+  </data>
+  <data name="Loan_MaxActiveLoans">
+    <value>The borrower already has the maximum of 3 active loans.</value>
+  </data>
+  <data name="Loan_DuplicateActive">
+    <value>The borrower already has an active loan for this book.</value>
+  </data>
+  <data name="Loan_BookNotFound">
+    <value>The requested book could not be found.</value>
+  </data>
+  <data name="Loan_NotFound">
+    <value>The requested loan could not be found.</value>
+  </data>
 </root>

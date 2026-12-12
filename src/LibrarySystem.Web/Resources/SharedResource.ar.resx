@@ -168,4 +168,19 @@
   <data name="Loan_Title">
     <value>الاستعارات</value>
   </data>
+  <data name="Loan_NoCopies">
+    <value>لا توجد نسخ متاحة من هذا الكتاب.</value>
+  </data>
+  <data name="Loan_MaxActiveLoans">
+    <value>لدى المستعير بالفعل الحد الأقصى وهو 3 استعارات نشطة.</value>
+  </data>
+  <data name="Loan_DuplicateActive">
+    <value>لدى المستعير بالفعل استعارة نشطة لهذا الكتاب.</value>
+  </data>
+  <data name="Loan_BookNotFound">
+    <value>تعذر العثور على الكتاب المطلوب.</value>
+  </data>
+  <data name="Loan_NotFound">
+    <value>تعذر العثور على عملية الاستعارة المطلوبة.</value>
+  </data>
 </root>

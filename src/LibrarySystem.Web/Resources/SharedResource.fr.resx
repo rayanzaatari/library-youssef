@@ -165,4 +165,19 @@
   <data name="Loan_Title">
     <value>Emprunts</value>
   </data>
+  <data name="Loan_NoCopies">
+    <value>Il ne reste aucun exemplaire disponible de ce livre.</value>
+  </data>
+  <data name="Loan_MaxActiveLoans">
+    <value>L'emprunteur a déjà atteint la limite de 3 emprunts actifs.</value>
+  </data>
+  <data name="Loan_DuplicateActive">
+    <value>L'emprunteur possède déjà un emprunt actif pour ce livre.</value>
+  </data>
+  <data name="Loan_BookNotFound">
+    <value>Le livre demandé est introuvable.</value>
+  </data>
+  <data name="Loan_NotFound">
+    <value>L'emprunt demandé est introuvable.</value>
+  </data>
 </root>
