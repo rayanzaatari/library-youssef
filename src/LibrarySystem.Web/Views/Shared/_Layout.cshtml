@@ -79,48 +79,57 @@ var direction = isRtl ? "rtl" : "ltr";
 							{
 							<li class="nav-item">
 								<a class="nav-link text-dark"
-								   asp-controller="AdminUsers"
-								   asp-action="Index">
+                                   asp-controller="AdminUsers"
+                                   asp-action="Index">
 									@L["AdminUsers_Title"]
 								</a>
 							</li>
 							}
-							else if (User.IsInRole(AppRoles.Librarian))
+
+							@if (User.IsInRole(AppRoles.Admin) ||
+							User.IsInRole(AppRoles.Librarian) ||
+							User.IsInRole(AppRoles.Borrower))
 							{
 							<li class="nav-item">
 								<a class="nav-link text-dark"
-								   asp-controller="Books"
-								   asp-action="Index">
+                                   asp-controller="Books"
+                                   asp-action="Index">
 									@L["Nav_Books"]
 								</a>
 							</li>
 							}
-							else if (User.IsInRole(AppRoles.Borrower))
+
+							@if (User.IsInRole(AppRoles.Borrower))
 							{
 							<li class="nav-item">
 								<a class="nav-link text-dark"
-								   asp-controller="Loans"
-								   asp-action="MyLoans">
+                                   asp-controller="MyLoans"
+                                   asp-action="Index">
 									@L["Nav_MyLoans"]
 								</a>
 							</li>
 							}
 
-                            <li class="nav-item">
-    <a class="nav-link text-dark"
-       asp-controller="Loans"
-       asp-action="Index">
-        @L["Loan_Title"]
-    </a>
-</li>
-
-<li class="nav-item">
-                                <a class="nav-link text-dark"
-                                   asp-controller="Authors"
+							@if (User.IsInRole(AppRoles.Admin) ||
+							User.IsInRole(AppRoles.Librarian))
+							{
+							<li class="nav-item">
+								<a class="nav-link text-dark"
+                                   asp-controller="Loans"
                                    asp-action="Index">
-                                    Authors
-                                </a>
-                            </li>
+									@L["Loan_Title"]
+								</a>
+							</li>
+							}
+
+							<li class="nav-item">
+								<a class="nav-link text-dark"
+								   asp-controller="Authors"
+								   asp-action="Index">
+									Authors
+								</a>
+							</li>
+
 						</ul>
 
 						<ul class="navbar-nav">
@@ -199,4 +208,3 @@ var direction = isRtl ? "rtl" : "ltr";
 
 	</body>
 </html>
-

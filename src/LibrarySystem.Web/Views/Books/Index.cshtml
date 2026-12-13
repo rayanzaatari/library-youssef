@@ -1,3 +1,4 @@
+
 @model IEnumerable<LibrarySystem.Web.ViewModels.BookListViewModel>
 
 @{
@@ -72,8 +73,13 @@
                             <th>Title</th>
                             <th>Author</th>
                             <th>Category</th>
-                            <th>Total Copies</th>
-                            <th>Available</th>
+
+                            @if (canManageBooks)
+                            {
+                                <th>Total Copies</th>
+                            }
+
+                            <th>Availability</th>
                             <th class="text-end">Actions</th>
                         </tr>
                     </thead>
@@ -86,8 +92,27 @@
                                 <td>@book.Title</td>
                                 <td>@book.AuthorName</td>
                                 <td>@book.CategoryName</td>
-                                <td>@book.TotalCopies</td>
-                                <td>@book.AvailableCopies</td>
+
+                                @if (canManageBooks)
+                                {
+                                    <td>@book.TotalCopies</td>
+                                }
+
+                                <td>
+                                    @if (book.AvailableCopies > 0)
+                                    {
+                                        <span class="badge bg-success">
+                                            Available (@book.AvailableCopies)
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-danger">
+                                            Unavailable
+                                        </span>
+                                    }
+                                </td>
+
                                 <td class="text-end">
                                     <a asp-action="Details"
                                        asp-route-id="@book.Id"
