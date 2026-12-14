@@ -1,4 +1,5 @@
-﻿using LibrarySystem.Application.Constants;
+
+using LibrarySystem.Application.Constants;
 using LibrarySystem.Application.Interfaces.Services;
 using LibrarySystem.Domain.Common;
 using LibrarySystem.Infrastructure.Identity;
@@ -13,26 +14,30 @@ using Microsoft.Extensions.Localization;
 
 namespace LibrarySystem.Web.Controllers;
 
-[Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
+[Authorize]
 public class LoansController : Controller
 {
     private readonly ILoanService _loanService;
     private readonly IBookService _bookService;
     private readonly UserManager<ApplicationUser> _userManager;
     private readonly IStringLocalizer<SharedResource> _localizer;
+    private readonly ILogger<LoansController> _logger;
 
     public LoansController(
         ILoanService loanService,
         IBookService bookService,
         UserManager<ApplicationUser> userManager,
-        IStringLocalizer<SharedResource> localizer)
+        IStringLocalizer<SharedResource> localizer,
+        ILogger<LoansController> logger)
     {
         _loanService = loanService;
         _bookService = bookService;
         _userManager = userManager;
         _localizer = localizer;
+        _logger = logger;
     }
 
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     public async Task<IActionResult> Index(
         CancellationToken cancellationToken)
     {
@@ -64,6 +69,35 @@ public class LoansController : Controller
         return View(model);
     }
 
+    [Authorize(Roles = AppRoles.Borrower)]
+    public async Task<IActionResult> MyLoans(
+        CancellationToken cancellationToken)
+    {
+        var borrowerId = _userManager.GetUserId(User);
+
+        if (string.IsNullOrWhiteSpace(borrowerId))
+        {
+            return Challenge();
+        }
+
+        var loans = await _loanService.GetByBorrowerIdAsync(
+            borrowerId,
+            cancellationToken);
+
+        var model = loans.Select(loan => new LoanListViewModel
+        {
+            Id = loan.Id,
+            BorrowerName = User.Identity?.Name ?? string.Empty,
+            BookTitle = loan.Book?.Title ?? string.Empty,
+            BorrowedAtUtc = loan.BorrowedAtUtc,
+            DueAtUtc = loan.DueAtUtc,
+            ReturnedAtUtc = loan.ReturnedAtUtc
+        }).ToList();
+
+        return View(model);
+    }
+
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     [HttpGet]
     public async Task<IActionResult> Create(
         CancellationToken cancellationToken)
@@ -73,6 +107,7 @@ public class LoansController : Controller
         return View(model);
     }
 
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Create(
@@ -119,6 +154,14 @@ public class LoansController : Controller
                     TempData["Success"] = "Loan_IssuedSuccessfully";
                     return RedirectToAction(nameof(Index));
                 }
+                catch (DbUpdateConcurrencyException ex)
+                {
+                    _logger.LogWarning(ex,
+                        "A concurrency conflict occurred while issuing a loan for book {BookId}.", model.BookId);
+                    ModelState.AddModelError(
+                        string.Empty,
+                        _localizer["Loan_ConcurrencyConflict"].Value);
+                }
                 catch (DomainException ex)
                 {
                     ModelState.AddModelError(
@@ -132,6 +175,7 @@ public class LoansController : Controller
         return View(model);
     }
 
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Return(
@@ -142,6 +186,12 @@ public class LoansController : Controller
         {
             await _loanService.ReturnAsync(id, cancellationToken);
             TempData["Success"] = "Loan_ReturnedSuccessfully";
+        }
+        catch (DbUpdateConcurrencyException ex)
+        {
+            _logger.LogWarning(ex,
+                "A concurrency conflict occurred while returning loan {LoanId}.", id);
+            TempData["Error"] = _localizer["Loan_ConcurrencyConflict"].Value;
         }
         catch (DomainException ex)
         {

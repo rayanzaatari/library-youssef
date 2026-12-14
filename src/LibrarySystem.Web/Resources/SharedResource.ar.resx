@@ -234,4 +234,25 @@
   <data name="Loan_NotFound">
     <value>تعذر العثور على عملية الاستعارة المطلوبة.</value>
   </data>
+  <data name="Loan_ConcurrencyConflict" xml:space="preserve">
+    <value>قام أمين مكتبة آخر باستعارة النسخة الأخيرة المتاحة للتو. يرجى تحديث الصفحة والمحاولة مرة أخرى.</value>
+  </data>
+  <data name="NotFound_Title" xml:space="preserve">
+    <value>الصفحة غير موجودة</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>حدث خطأ ما</value>
+  </data>
+  <data name="NotFound_Message" xml:space="preserve">
+    <value>الصفحة التي تبحث عنها غير موجودة أو ربما تم نقلها.</value>
+  </data>
+  <data name="NotFound_ReturnHome" xml:space="preserve">
+    <value>العودة إلى الصفحة الرئيسية</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>تعذر معالجة طلبك. يرجى المحاولة مرة أخرى لاحقاً.</value>
+  </data>
+  <data name="Error_ReturnHome" xml:space="preserve">
+    <value>العودة إلى الصفحة الرئيسية</value>
+  </data>
 </root>
