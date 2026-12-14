@@ -231,4 +231,25 @@
   <data name="Loan_NotFound">
     <value>L'emprunt demandé est introuvable.</value>
   </data>
+  <data name="Loan_ConcurrencyConflict" xml:space="preserve">
+    <value>Un autre bibliothécaire vient d'emprunter le dernier exemplaire disponible. Veuillez actualiser la page et réessayer.</value>
+  </data>
+  <data name="NotFound_Title" xml:space="preserve">
+    <value>Page introuvable</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Une erreur s'est produite</value>
+  </data>
+  <data name="NotFound_Message" xml:space="preserve">
+    <value>La page que vous recherchez n'existe pas ou a peut-être été déplacée.</value>
+  </data>
+  <data name="NotFound_ReturnHome" xml:space="preserve">
+    <value>Retour à l'accueil</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Nous n'avons pas pu traiter votre demande. Veuillez réessayer plus tard.</value>
+  </data>
+  <data name="Error_ReturnHome" xml:space="preserve">
+    <value>Retour à l'accueil</value>
+  </data>
 </root>
