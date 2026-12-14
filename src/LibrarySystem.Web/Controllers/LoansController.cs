@@ -1,4 +1,4 @@
-﻿using LibrarySystem.Application.Constants;
+using LibrarySystem.Application.Constants;
 using LibrarySystem.Application.Interfaces.Services;
 using LibrarySystem.Domain.Common;
 using LibrarySystem.Infrastructure.Identity;
@@ -20,17 +20,20 @@ public class LoansController : Controller
     private readonly IBookService _bookService;
     private readonly UserManager<ApplicationUser> _userManager;
     private readonly IStringLocalizer<SharedResource> _localizer;
+    private readonly ILogger<LoansController> _logger;
 
     public LoansController(
         ILoanService loanService,
         IBookService bookService,
         UserManager<ApplicationUser> userManager,
-        IStringLocalizer<SharedResource> localizer)
+        IStringLocalizer<SharedResource> localizer,
+        ILogger<LoansController> logger)
     {
         _loanService = loanService;
         _bookService = bookService;
         _userManager = userManager;
         _localizer = localizer;
+        _logger = logger;
     }
 
     public async Task<IActionResult> Index(
@@ -119,6 +122,14 @@ public class LoansController : Controller
                     TempData["Success"] = "Loan_IssuedSuccessfully";
                     return RedirectToAction(nameof(Index));
                 }
+                catch (DbUpdateConcurrencyException ex)
+                {
+                    _logger.LogWarning(ex,
+                        "A concurrency conflict occurred while issuing a loan for book {BookId}.", model.BookId);
+                    ModelState.AddModelError(
+                        string.Empty,
+                        _localizer["Loan_ConcurrencyConflict"].Value);
+                }
                 catch (DomainException ex)
                 {
                     ModelState.AddModelError(
@@ -142,6 +153,12 @@ public class LoansController : Controller
         {
             await _loanService.ReturnAsync(id, cancellationToken);
             TempData["Success"] = "Loan_ReturnedSuccessfully";
+        }
+        catch (DbUpdateConcurrencyException ex)
+        {
+            _logger.LogWarning(ex,
+                "A concurrency conflict occurred while returning loan {LoanId}.", id);
+            TempData["Error"] = _localizer["Loan_ConcurrencyConflict"].Value;
         }
         catch (DomainException ex)
         {

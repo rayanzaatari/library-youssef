@@ -234,4 +234,25 @@
   <data name="Loan_NotFound">
     <value>The requested loan could not be found.</value>
   </data>
+  <data name="Loan_ConcurrencyConflict" xml:space="preserve">
+    <value>Another librarian has just borrowed the last available copy. Please refresh the page and try again.</value>
+  </data>
+  <data name="NotFound_Title" xml:space="preserve">
+    <value>Page not found</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Something went wrong</value>
+  </data>
+  <data name="NotFound_Message" xml:space="preserve">
+    <value>The page you are looking for doesn't exist or may have been moved.</value>
+  </data>
+  <data name="NotFound_ReturnHome" xml:space="preserve">
+    <value>Return to Home</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>We couldn't process your request. Please try again later.</value>
+  </data>
+  <data name="Error_ReturnHome" xml:space="preserve">
+    <value>Return to Home</value>
+  </data>
 </root>
