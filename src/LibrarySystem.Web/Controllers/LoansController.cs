@@ -1,3 +1,4 @@
+
 using LibrarySystem.Application.Constants;
 using LibrarySystem.Application.Interfaces.Services;
 using LibrarySystem.Domain.Common;
@@ -13,7 +14,7 @@ using Microsoft.Extensions.Localization;
 
 namespace LibrarySystem.Web.Controllers;
 
-[Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
+[Authorize]
 public class LoansController : Controller
 {
     private readonly ILoanService _loanService;
@@ -36,6 +37,7 @@ public class LoansController : Controller
         _logger = logger;
     }
 
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     public async Task<IActionResult> Index(
         CancellationToken cancellationToken)
     {
@@ -67,6 +69,35 @@ public class LoansController : Controller
         return View(model);
     }
 
+    [Authorize(Roles = AppRoles.Borrower)]
+    public async Task<IActionResult> MyLoans(
+        CancellationToken cancellationToken)
+    {
+        var borrowerId = _userManager.GetUserId(User);
+
+        if (string.IsNullOrWhiteSpace(borrowerId))
+        {
+            return Challenge();
+        }
+
+        var loans = await _loanService.GetByBorrowerIdAsync(
+            borrowerId,
+            cancellationToken);
+
+        var model = loans.Select(loan => new LoanListViewModel
+        {
+            Id = loan.Id,
+            BorrowerName = User.Identity?.Name ?? string.Empty,
+            BookTitle = loan.Book?.Title ?? string.Empty,
+            BorrowedAtUtc = loan.BorrowedAtUtc,
+            DueAtUtc = loan.DueAtUtc,
+            ReturnedAtUtc = loan.ReturnedAtUtc
+        }).ToList();
+
+        return View(model);
+    }
+
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     [HttpGet]
     public async Task<IActionResult> Create(
         CancellationToken cancellationToken)
@@ -76,6 +107,7 @@ public class LoansController : Controller
         return View(model);
     }
 
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Create(
@@ -143,6 +175,7 @@ public class LoansController : Controller
         return View(model);
     }
 
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Return(
