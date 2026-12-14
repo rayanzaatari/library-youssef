@@ -1,4 +1,4 @@
-using LibrarySystem.Infrastructure;
+﻿using LibrarySystem.Infrastructure;
 using LibrarySystem.Infrastructure.Identity;
 using LibrarySystem.Web;
 
@@ -38,6 +38,8 @@ if (!app.Environment.IsDevelopment())
     app.UseExceptionHandler("/Home/Error");
     app.UseHsts();
 }
+
+app.UseStatusCodePagesWithReExecute("/Home/NotFound");
 
 // Supported languages: English, Arabic, French.
 string[] cultures = ["en-US", "ar-LB", "fr-FR"];
