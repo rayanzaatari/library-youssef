@@ -1,3 +1,4 @@
+@using LibrarySystem.Application.Constants
 @using System.Globalization
 
 @{
@@ -59,7 +60,6 @@
 
                         <li class="nav-item">
                             <a class="nav-link text-dark"
-                               asp-area=""
                                asp-controller="Home"
                                asp-action="Index">
                                 @L["Nav_Home"]
@@ -68,39 +68,50 @@
 
                         <li class="nav-item">
                             <a class="nav-link text-dark"
-                               asp-area=""
                                asp-controller="Home"
                                asp-action="Privacy">
                                 @L["Nav_Privacy"]
                             </a>
                         </li>
 
-                        @if (User.Identity?.IsAuthenticated == true)
+                        @if (User.IsInRole(AppRoles.Admin))
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-dark"
+                                   asp-controller="AdminUsers"
+                                   asp-action="Index">
+                                    @L["AdminUsers_Title"]
+                                </a>
+                            </li>
+                        }
+
+                        @if (User.IsInRole(AppRoles.Admin) || User.IsInRole(AppRoles.Librarian))
                         {
                             <li class="nav-item">
                                 <a class="nav-link text-dark"
                                    asp-controller="Books"
                                    asp-action="Index">
-                                    @L["Book_Title"]
+                                    @L["Nav_Books"]
                                 </a>
                             </li>
 
                             <li class="nav-item">
-    <a class="nav-link text-dark"
-       asp-controller="Loans"
-       asp-action="Index">
-        @L["Loan_Title"]
-    </a>
-</li>
+                                <a class="nav-link text-dark"
+                                   asp-controller="Loans"
+                                   asp-action="Index">
+                                    @L["Loan_Title"]
+                                </a>
+                            </li>
 
-<li class="nav-item">
+                            <li class="nav-item">
                                 <a class="nav-link text-dark"
                                    asp-controller="Loans"
                                    asp-action="Overdue">
                                     @L["Loan_OverdueTitle"]
                                 </a>
                             </li>
-<li class="nav-item">
+
+                            <li class="nav-item">
                                 <a class="nav-link text-dark"
                                    asp-controller="Authors"
                                    asp-action="Index">
@@ -113,6 +124,25 @@
                                    asp-controller="Categories"
                                    asp-action="Index">
                                     @L["Category_Title"]
+                                </a>
+                            </li>
+                        }
+
+                        @if (User.IsInRole(AppRoles.Borrower))
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-dark"
+                                   asp-controller="Books"
+                                   asp-action="Index">
+                                    @L["Nav_Books"]
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link text-dark"
+                                   asp-controller="Loans"
+                                   asp-action="MyLoans">
+                                    @L["Nav_MyLoans"]
                                 </a>
                             </li>
                         }

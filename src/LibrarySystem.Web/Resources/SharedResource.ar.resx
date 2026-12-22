@@ -7,390 +7,477 @@
     <value>2.0</value>
   </resheader>
   <data name="Nav_Home" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜Â±Ã˜Â¦Ã™Å Ã˜Â³Ã™Å Ã˜Â©</value>
+    <value>الرئيسية</value>
   </data>
   <data name="Nav_Privacy" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜Â®Ã˜ÂµÃ™Ë†Ã˜ÂµÃ™Å Ã˜Â©</value>
+    <value>الخصوصية</value>
   </data>
   <data name="Nav_Language" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ™â€žÃ˜ÂºÃ˜Â©</value>
+    <value>اللغة</value>
   </data>
   <data name="Account_Login" xml:space="preserve">
-    <value>Ã˜ÂªÃ˜Â³Ã˜Â¬Ã™Å Ã™â€ž Ã˜Â§Ã™â€žÃ˜Â¯Ã˜Â®Ã™Ë†Ã™â€ž</value>
+    <value>تسجيل الدخول</value>
   </data>
   <data name="Account_Register" xml:space="preserve">
-    <value>Ã˜Â¥Ã™â€ Ã˜Â´Ã˜Â§Ã˜Â¡ Ã˜Â­Ã˜Â³Ã˜Â§Ã˜Â¨</value>
+    <value>إنشاء حساب</value>
   </data>
   <data name="Account_Logout" xml:space="preserve">
-    <value>Ã˜ÂªÃ˜Â³Ã˜Â¬Ã™Å Ã™â€ž Ã˜Â§Ã™â€žÃ˜Â®Ã˜Â±Ã™Ë†Ã˜Â¬</value>
+    <value>تسجيل الخروج</value>
   </data>
   <data name="Home_Title" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜ÂµÃ™ÂÃ˜Â­Ã˜Â© Ã˜Â§Ã™â€žÃ˜Â±Ã˜Â¦Ã™Å Ã˜Â³Ã™Å Ã˜Â©</value>
+    <value>الصفحة الرئيسية</value>
   </data>
   <data name="Home_Welcome" xml:space="preserve">
-    <value>Ã˜Â£Ã™â€¡Ã™â€žÃ˜Â§Ã™â€¹ Ã™Ë†Ã˜Â³Ã™â€¡Ã™â€žÃ˜Â§Ã™â€¹</value>
+    <value>أهلاً وسهلاً</value>
   </data>
   <data name="Home_LearnAbout" xml:space="preserve">
-    <value>Ã˜ÂªÃ˜Â¹Ã˜Â±Ã™â€˜Ã™Â Ã˜Â¹Ã™â€žÃ™â€°</value>
+    <value>تعرّف على</value>
   </data>
   <data name="Home_AspNetCoreLink" xml:space="preserve">
-    <value>Ã˜Â¥Ã™â€ Ã˜Â´Ã˜Â§Ã˜Â¡ Ã˜ÂªÃ˜Â·Ã˜Â¨Ã™Å Ã™â€šÃ˜Â§Ã˜Âª Ã˜Â§Ã™â€žÃ™Ë†Ã™Å Ã˜Â¨ Ã˜Â¨Ã˜Â§Ã˜Â³Ã˜ÂªÃ˜Â®Ã˜Â¯Ã˜Â§Ã™â€¦ ASP.NET Core</value>
+    <value>إنشاء تطبيقات الويب باستخدام ASP.NET Core</value>
   </data>
   <data name="Privacy_Title" xml:space="preserve">
-    <value>Ã˜Â³Ã™Å Ã˜Â§Ã˜Â³Ã˜Â© Ã˜Â§Ã™â€žÃ˜Â®Ã˜ÂµÃ™Ë†Ã˜ÂµÃ™Å Ã˜Â©</value>
+    <value>سياسة الخصوصية</value>
   </data>
   <data name="Privacy_Heading" xml:space="preserve">
-    <value>Ã˜Â³Ã™Å Ã˜Â§Ã˜Â³Ã˜Â© Ã˜Â§Ã™â€žÃ˜Â®Ã˜ÂµÃ™Ë†Ã˜ÂµÃ™Å Ã˜Â©</value>
+    <value>سياسة الخصوصية</value>
   </data>
   <data name="Privacy_Description" xml:space="preserve">
-    <value>Ã˜Â§Ã˜Â³Ã˜ÂªÃ˜Â®Ã˜Â¯Ã™â€¦ Ã™â€¡Ã˜Â°Ã™â€¡ Ã˜Â§Ã™â€žÃ˜ÂµÃ™ÂÃ˜Â­Ã˜Â© Ã™â€žÃ˜ÂªÃ™Ë†Ã˜Â¶Ã™Å Ã˜Â­ Ã˜Â³Ã™Å Ã˜Â§Ã˜Â³Ã˜Â© Ã˜Â§Ã™â€žÃ˜Â®Ã˜ÂµÃ™Ë†Ã˜ÂµÃ™Å Ã˜Â© Ã˜Â§Ã™â€žÃ˜Â®Ã˜Â§Ã˜ÂµÃ˜Â© Ã˜Â¨Ã™â€¦Ã™Ë†Ã™â€šÃ˜Â¹Ã™Æ’.</value>
+    <value>استخدم هذه الصفحة لتوضيح سياسة الخصوصية الخاصة بموقعك.</value>
   </data>
   <data name="Account_Email" xml:space="preserve">
-  <value>Ã˜Â§Ã™â€žÃ˜Â¨Ã˜Â±Ã™Å Ã˜Â¯ Ã˜Â§Ã™â€žÃ˜Â¥Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â±Ã™Ë†Ã™â€ Ã™Å </value>
+  <value>البريد الإلكتروني</value>
 </data>
   <data name="Account_Password" xml:space="preserve">
-  <value>Ã™Æ’Ã™â€žÃ™â€¦Ã˜Â© Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â±Ã™Ë†Ã˜Â±</value>
+  <value>كلمة المرور</value>
 </data>
   <data name="Account_RememberMe" xml:space="preserve">
-  <value>Ã˜ÂªÃ˜Â°Ã™Æ’Ã˜Â±Ã™â€ Ã™Å </value>
+  <value>تذكرني</value>
 </data>
   <data name="Validation_Required" xml:space="preserve">
-  <value>Ã˜Â­Ã™â€šÃ™â€ž {0} Ã™â€¦Ã˜Â·Ã™â€žÃ™Ë†Ã˜Â¨.</value>
+  <value>حقل {0} مطلوب.</value>
 </data>
   <data name="Validation_Email" xml:space="preserve">
-  <value>Ã™Å Ã˜Â±Ã˜Â¬Ã™â€° Ã˜Â¥Ã˜Â¯Ã˜Â®Ã˜Â§Ã™â€ž Ã˜Â¹Ã™â€ Ã™Ë†Ã˜Â§Ã™â€  Ã˜Â¨Ã˜Â±Ã™Å Ã˜Â¯ Ã˜Â¥Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â±Ã™Ë†Ã™â€ Ã™Å  Ã˜ÂµÃ˜Â§Ã™â€žÃ˜Â­.</value>
+  <value>يرجى إدخال عنوان بريد إلكتروني صالح.</value>
 </data>
   <data name="Account_FullName" xml:space="preserve">
-  <value>Ã˜Â§Ã™â€žÃ˜Â§Ã˜Â³Ã™â€¦ Ã˜Â§Ã™â€žÃ™Æ’Ã˜Â§Ã™â€¦Ã™â€ž</value>
+  <value>الاسم الكامل</value>
 </data>
   <data name="Account_ConfirmPassword" xml:space="preserve">
-  <value>Ã˜ÂªÃ˜Â£Ã™Æ’Ã™Å Ã˜Â¯ Ã™Æ’Ã™â€žÃ™â€¦Ã˜Â© Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â±Ã™Ë†Ã˜Â±</value>
+  <value>تأكيد كلمة المرور</value>
 </data>
   <data name="Account_AccessDenied" xml:space="preserve">
-  <value>Ã˜ÂªÃ™â€¦ Ã˜Â±Ã™ÂÃ˜Â¶ Ã˜Â§Ã™â€žÃ™Ë†Ã˜ÂµÃ™Ë†Ã™â€ž</value>
+  <value>تم رفض الوصول</value>
 </data>
   <data name="Account_AccessDeniedMessage" xml:space="preserve">
-  <value>Ã™â€žÃ™Å Ã˜Â³ Ã™â€žÃ˜Â¯Ã™Å Ã™Æ’ Ã˜ÂµÃ™â€žÃ˜Â§Ã˜Â­Ã™Å Ã˜Â© Ã™â€žÃ™â€žÃ™Ë†Ã˜ÂµÃ™Ë†Ã™â€ž Ã˜Â¥Ã™â€žÃ™â€° Ã™â€¡Ã˜Â°Ã™â€¡ Ã˜Â§Ã™â€žÃ˜ÂµÃ™ÂÃ˜Â­Ã˜Â©.</value>
+  <value>ليس لديك صلاحية للوصول إلى هذه الصفحة.</value>
 </data>
   <data name="Validation_PasswordsDoNotMatch" xml:space="preserve">
-  <value>Ã™Æ’Ã™â€žÃ™â€¦Ã˜Â© Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â±Ã™Ë†Ã˜Â± Ã™Ë†Ã˜ÂªÃ˜Â£Ã™Æ’Ã™Å Ã˜Â¯ Ã™Æ’Ã™â€žÃ™â€¦Ã˜Â© Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â±Ã™Ë†Ã˜Â± Ã˜ÂºÃ™Å Ã˜Â± Ã™â€¦Ã˜ÂªÃ˜Â·Ã˜Â§Ã˜Â¨Ã™â€šÃ˜ÂªÃ™Å Ã™â€ .</value>
+  <value>كلمة المرور وتأكيد كلمة المرور غير متطابقتين.</value>
 </data>
   <data name="Account_InvalidCredentials" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜Â¨Ã˜Â±Ã™Å Ã˜Â¯ Ã˜Â§Ã™â€žÃ˜Â¥Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â±Ã™Ë†Ã™â€ Ã™Å  Ã˜Â£Ã™Ë† Ã™Æ’Ã™â€žÃ™â€¦Ã˜Â© Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â±Ã™Ë†Ã˜Â± Ã˜ÂºÃ™Å Ã˜Â± Ã˜ÂµÃ˜Â­Ã™Å Ã˜Â­Ã˜Â©.</value>
+    <value>البريد الإلكتروني أو كلمة المرور غير صحيحة.</value>
   </data>
   <data name="Role_Admin" xml:space="preserve">
-    <value>Ã™â€¦Ã˜Â¯Ã™Å Ã˜Â± Ã˜Â§Ã™â€žÃ™â€ Ã˜Â¸Ã˜Â§Ã™â€¦</value>
+    <value>مدير النظام</value>
   </data>
   <data name="Role_Librarian" xml:space="preserve">
-    <value>Ã˜Â£Ã™â€¦Ã™Å Ã™â€  Ã˜Â§Ã™â€žÃ™â€¦Ã™Æ’Ã˜ÂªÃ˜Â¨Ã˜Â©</value>
+    <value>أمين المكتبة</value>
   </data>
   <data name="Role_Borrower" xml:space="preserve">
-    <value>Ã™â€¦Ã˜Â³Ã˜ÂªÃ˜Â¹Ã™Å Ã˜Â±</value>
+    <value>مستعير</value>
   </data>
   <data name="Brand_Name" xml:space="preserve">
-    <value>Ã™â€ Ã˜Â¸Ã˜Â§Ã™â€¦ Ã˜Â§Ã™â€žÃ™â€¦Ã™Æ’Ã˜ÂªÃ˜Â¨Ã˜Â©</value>
+    <value>نظام المكتبة</value>
   </data>
   <data name="Footer_Copyright" xml:space="preserve">
-    <value>Ã‚Â© 2026</value>
+    <value>© 2026</value>
   </data>
   <data name="Loan_Actions">
-    <value>Ã˜Â§Ã™â€žÃ˜Â¥Ã˜Â¬Ã˜Â±Ã˜Â§Ã˜Â¡Ã˜Â§Ã˜Âª</value>
+    <value>الإجراءات</value>
   </data>
   <data name="Loan_Return">
-    <value>Ã˜Â¥Ã˜Â±Ã˜Â¬Ã˜Â§Ã˜Â¹ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+    <value>إرجاع الكتاب</value>
   </data>
   <data name="Loan_ReturnedSuccessfully">
-    <value>Ã˜ÂªÃ™â€¦ Ã˜Â¥Ã˜Â±Ã˜Â¬Ã˜Â§Ã˜Â¹ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨ Ã˜Â¨Ã™â€ Ã˜Â¬Ã˜Â§Ã˜Â­.</value>
+    <value>تم إرجاع الكتاب بنجاح.</value>
   </data>
   <data name="Loan_ConfirmReturn">
-    <value>Ã™â€¡Ã™â€ž Ã˜Â£Ã™â€ Ã˜Âª Ã™â€¦Ã˜ÂªÃ˜Â£Ã™Æ’Ã˜Â¯ Ã™â€¦Ã™â€  Ã˜ÂªÃ˜Â³Ã˜Â¬Ã™Å Ã™â€ž Ã˜Â¥Ã˜Â±Ã˜Â¬Ã˜Â§Ã˜Â¹ Ã™â€¡Ã˜Â°Ã˜Â§ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨Ã˜Å¸</value>
+    <value>هل أنت متأكد من تسجيل إرجاع هذا الكتاب؟</value>
   </data>
   <data name="Loan_AlreadyReturned">
-    <value>Ã˜ÂªÃ™â€¦ Ã˜Â¥Ã˜Â±Ã˜Â¬Ã˜Â§Ã˜Â¹ Ã™â€¡Ã˜Â°Ã˜Â§ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨ Ã™â€¦Ã˜Â³Ã˜Â¨Ã™â€šÃ˜Â§Ã™â€¹.</value>
+    <value>تم إرجاع هذا الكتاب مسبقاً.</value>
   </data>
   <data name="Loan_NothingToReturn">
-    <value>Ã™â€žÃ˜Â§ Ã˜ÂªÃ™Ë†Ã˜Â¬Ã˜Â¯ Ã™â€ Ã˜Â³Ã˜Â® Ã™â€¦Ã˜Â¹Ã™â€žÃ™â€šÃ˜Â© Ã™â€žÃ™â€žÃ˜Â¥Ã˜Â±Ã˜Â¬Ã˜Â§Ã˜Â¹.</value>
+    <value>لا توجد نسخ معلقة للإرجاع.</value>
   </data>
   <data name="Common_Cancel">
-    <value>Ã˜Â¥Ã™â€žÃ˜ÂºÃ˜Â§Ã˜Â¡</value>
+    <value>إلغاء</value>
   </data>
   <data name="Loan_Active">
-    <value>Ã™â€ Ã˜Â´Ã˜Â·</value>
+    <value>نشط</value>
   </data>
   <data name="Loan_Book">
-    <value>Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+    <value>الكتاب</value>
   </data>
   <data name="Loan_BookRequired">
-    <value>Ã™Å Ã˜Â±Ã˜Â¬Ã™â€° Ã˜Â§Ã˜Â®Ã˜ÂªÃ™Å Ã˜Â§Ã˜Â± Ã™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨.</value>
+    <value>يرجى اختيار كتاب.</value>
   </data>
   <data name="Loan_BorrowedAt">
-    <value>Ã˜ÂªÃ˜Â§Ã˜Â±Ã™Å Ã˜Â® Ã˜Â§Ã™â€žÃ˜Â§Ã˜Â³Ã˜ÂªÃ˜Â¹Ã˜Â§Ã˜Â±Ã˜Â©</value>
+    <value>تاريخ الاستعارة</value>
   </data>
   <data name="Loan_Borrower">
-    <value>Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â³Ã˜ÂªÃ˜Â¹Ã™Å Ã˜Â±</value>
+    <value>المستعير</value>
   </data>
   <data name="Loan_BorrowerRequired">
-    <value>Ã™Å Ã˜Â±Ã˜Â¬Ã™â€° Ã˜Â§Ã˜Â®Ã˜ÂªÃ™Å Ã˜Â§Ã˜Â± Ã™â€¦Ã˜Â³Ã˜ÂªÃ˜Â¹Ã™Å Ã˜Â±.</value>
+    <value>يرجى اختيار مستعير.</value>
   </data>
   <data name="Loan_BorrowerUnavailable">
-    <value>Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â³Ã˜ÂªÃ˜Â¹Ã™Å Ã˜Â± Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â­Ã˜Â¯Ã˜Â¯ Ã˜ÂºÃ™Å Ã˜Â± Ã™â€¦Ã˜ÂªÃ˜Â§Ã˜Â­.</value>
+    <value>المستعير المحدد غير متاح.</value>
   </data>
   <data name="Loan_DueAt">
-    <value>Ã˜ÂªÃ˜Â§Ã˜Â±Ã™Å Ã˜Â® Ã˜Â§Ã™â€žÃ˜Â§Ã˜Â³Ã˜ÂªÃ˜Â­Ã™â€šÃ˜Â§Ã™â€š</value>
+    <value>تاريخ الاستحقاق</value>
   </data>
   <data name="Loan_DurationInformation">
-    <value>Ã™â€¦Ã˜Â¯Ã˜Â© Ã˜Â§Ã™â€žÃ˜Â§Ã˜Â³Ã˜ÂªÃ˜Â¹Ã˜Â§Ã˜Â±Ã˜Â© 14 Ã™Å Ã™Ë†Ã™â€¦Ã˜Â§Ã™â€¹.</value>
+    <value>مدة الاستعارة 14 يوماً.</value>
   </data>
   <data name="Loan_Issue">
-    <value>Ã˜ÂªÃ˜Â³Ã˜Â¬Ã™Å Ã™â€ž Ã˜Â§Ã˜Â³Ã˜ÂªÃ˜Â¹Ã˜Â§Ã˜Â±Ã˜Â©</value>
+    <value>تسجيل استعارة</value>
   </data>
   <data name="Loan_NoAvailableBooks">
-    <value>Ã™â€žÃ˜Â§ Ã˜ÂªÃ™Ë†Ã˜Â¬Ã˜Â¯ Ã™Æ’Ã˜ÂªÃ˜Â¨ Ã™â€¦Ã˜ÂªÃ˜Â§Ã˜Â­Ã˜Â© Ã˜Â­Ã˜Â§Ã™â€žÃ™Å Ã˜Â§Ã™â€¹.</value>
+    <value>لا توجد كتب متاحة حالياً.</value>
   </data>
   <data name="Loan_NoBorrowers">
-    <value>Ã™â€žÃ˜Â§ Ã™Å Ã™Ë†Ã˜Â¬Ã˜Â¯ Ã™â€¦Ã˜Â³Ã˜ÂªÃ˜Â¹Ã™Å Ã˜Â±Ã™Ë†Ã™â€  Ã™â€ Ã˜Â´Ã˜Â·Ã™Ë†Ã™â€ .</value>
+    <value>لا يوجد مستعيرون نشطون.</value>
   </data>
   <data name="Loan_NoLoans">
-    <value>Ã™â€žÃ™â€¦ Ã™Å Ã˜ÂªÃ™â€¦ Ã˜ÂªÃ˜Â³Ã˜Â¬Ã™Å Ã™â€ž Ã˜Â£Ã™Å  Ã˜Â§Ã˜Â³Ã˜ÂªÃ˜Â¹Ã˜Â§Ã˜Â±Ã˜Â§Ã˜Âª Ã˜Â¨Ã˜Â¹Ã˜Â¯.</value>
+    <value>لم يتم تسجيل أي استعارات بعد.</value>
   </data>
   <data name="Loan_Returned">
-    <value>Ã˜ÂªÃ™â€¦ Ã˜Â§Ã™â€žÃ˜Â¥Ã˜Â±Ã˜Â¬Ã˜Â§Ã˜Â¹</value>
+    <value>تم الإرجاع</value>
   </data>
   <data name="Loan_SelectBook">
-    <value>Ã˜Â§Ã˜Â®Ã˜ÂªÃ˜Â± Ã™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨Ã˜Â§Ã™â€¹</value>
+    <value>اختر كتاباً</value>
   </data>
   <data name="Loan_SelectBorrower">
-    <value>Ã˜Â§Ã˜Â®Ã˜ÂªÃ˜Â± Ã™â€¦Ã˜Â³Ã˜ÂªÃ˜Â¹Ã™Å Ã˜Â±Ã˜Â§Ã™â€¹</value>
+    <value>اختر مستعيراً</value>
   </data>
   <data name="Loan_Status">
-    <value>Ã˜Â§Ã™â€žÃ˜Â­Ã˜Â§Ã™â€žÃ˜Â©</value>
+    <value>الحالة</value>
   </data>
   <data name="Loan_Title">
-    <value>Ã˜Â§Ã™â€žÃ˜Â§Ã˜Â³Ã˜ÂªÃ˜Â¹Ã˜Â§Ã˜Â±Ã˜Â§Ã˜Âª</value>
+    <value>الاستعارات</value>
   </data>
   <data name="Loan_OverdueCount">
-    <value>Ã˜Â¹Ã˜Â¯Ã˜Â¯ Ã˜Â§Ã™â€žÃ™â€šÃ˜Â±Ã™Ë†Ã˜Â¶ Ã˜Â§Ã™â€žÃ™â€¦Ã˜ÂªÃ˜Â£Ã˜Â®Ã˜Â±Ã˜Â©</value>
+    <value>عدد القروض المتأخرة</value>
   </data>
   <data name="Loan_Overdue">
-    <value>Ã™â€¦Ã˜ÂªÃ˜Â£Ã˜Â®Ã˜Â±</value>
+    <value>متأخر</value>
   </data>
   <data name="Loan_OverdueTitle">
-    <value>Ã˜Â§Ã™â€žÃ™â€šÃ˜Â±Ã™Ë†Ã˜Â¶ Ã˜Â§Ã™â€žÃ™â€¦Ã˜ÂªÃ˜Â£Ã˜Â®Ã˜Â±Ã˜Â©</value>
+    <value>القروض المتأخرة</value>
   </data>
   <data name="Loan_NoOverdueLoans">
-    <value>Ã™â€žÃ˜Â§ Ã˜ÂªÃ™Ë†Ã˜Â¬Ã˜Â¯ Ã™â€šÃ˜Â±Ã™Ë†Ã˜Â¶ Ã™â€¦Ã˜ÂªÃ˜Â£Ã˜Â®Ã˜Â±Ã˜Â©.</value>
+    <value>لا توجد قروض متأخرة.</value>
   </data>
   <data name="Common_Actions" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜Â¥Ã˜Â¬Ã˜Â±Ã˜Â§Ã˜Â¡Ã˜Â§Ã˜Âª</value>
+    <value>الإجراءات</value>
   </data>
   <data name="Author_FullName" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜Â§Ã˜Â³Ã™â€¦ Ã˜Â§Ã™â€žÃ™Æ’Ã˜Â§Ã™â€¦Ã™â€ž</value>
+    <value>الاسم الكامل</value>
   </data>
   <data name="Common_SaveChanges" xml:space="preserve">
-    <value>Ã˜Â­Ã™ÂÃ˜Â¸ Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂºÃ™Å Ã™Å Ã˜Â±Ã˜Â§Ã˜Âª</value>
+    <value>حفظ التغييرات</value>
   </data>
   <data name="Author_Create" xml:space="preserve">
-    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã™â€¦Ã˜Â¤Ã™â€žÃ™Â</value>
+    <value>إضافة مؤلف</value>
   </data>
   <data name="Author_Delete" xml:space="preserve">
-    <value>Ã˜Â­Ã˜Â°Ã™Â Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¤Ã™â€žÃ™Â</value>
+    <value>حذف المؤلف</value>
   </data>
   <data name="Author_Edit" xml:space="preserve">
-    <value>Ã˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¤Ã™â€žÃ™Â</value>
+    <value>تعديل المؤلف</value>
   </data>
   <data name="Author_SaveChanges" xml:space="preserve">
-    <value>Ã˜Â­Ã™ÂÃ˜Â¸ Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂºÃ™Å Ã™Å Ã˜Â±Ã˜Â§Ã˜Âª</value>
+    <value>حفظ التغييرات</value>
   </data>
   <data name="Author_NoAuthors" xml:space="preserve">
-    <value>Ã™â€žÃ™â€¦ Ã™Å Ã˜ÂªÃ™â€¦ Ã˜Â§Ã™â€žÃ˜Â¹Ã˜Â«Ã™Ë†Ã˜Â± Ã˜Â¹Ã™â€žÃ™â€° Ã™â€¦Ã˜Â¤Ã™â€žÃ™ÂÃ™Å Ã™â€ .</value>
+    <value>لم يتم العثور على مؤلفين.</value>
   </data>
   <data name="Category_Create" xml:space="preserve">
-    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™Â</value>
+    <value>إضافة تصنيف</value>
   </data>
   <data name="Category_ConfirmDelete" xml:space="preserve">
-    <value>Ã™â€¡Ã™â€ž Ã˜Â£Ã™â€ Ã˜Âª Ã™â€¦Ã˜ÂªÃ˜Â£Ã™Æ’Ã˜Â¯ Ã˜Â£Ã™â€ Ã™Æ’ Ã˜ÂªÃ˜Â±Ã™Å Ã˜Â¯ Ã˜Â­Ã˜Â°Ã™Â Ã™â€¡Ã˜Â°Ã˜Â§ Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™ÂÃ˜Å¸</value>
+    <value>هل أنت متأكد أنك تريد حذف هذا التصنيف؟</value>
   </data>
   <data name="Category_Add" xml:space="preserve">
-    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™Â</value>
+    <value>إضافة تصنيف</value>
   </data>
   <data name="Author_ConfirmDeleteButton" xml:space="preserve">
-    <value>Ã˜ÂªÃ˜Â£Ã™Æ’Ã™Å Ã˜Â¯ Ã˜Â§Ã™â€žÃ˜Â­Ã˜Â°Ã™Â</value>
+    <value>تأكيد الحذف</value>
   </data>
   <data name="Category_NoCategories" xml:space="preserve">
-    <value>Ã™â€žÃ™â€¦ Ã™Å Ã˜ÂªÃ™â€¦ Ã˜Â§Ã™â€žÃ˜Â¹Ã˜Â«Ã™Ë†Ã˜Â± Ã˜Â¹Ã™â€žÃ™â€° Ã˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™ÂÃ˜Â§Ã˜Âª.</value>
+    <value>لم يتم العثور على تصنيفات.</value>
   </data>
   <data name="Common_Delete" xml:space="preserve">
-    <value>Ã˜Â­Ã˜Â°Ã™Â</value>
+    <value>حذف</value>
   </data>
   <data name="Author_Saved" xml:space="preserve">
-    <value>Ã˜Â­Ã™ÂÃ˜Â¸</value>
+    <value>حفظ</value>
   </data>
   <data name="Common_Edit" xml:space="preserve">
-    <value>Ã˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž</value>
+    <value>تعديل</value>
   </data>
   <data name="Common_ConfirmDelete" xml:space="preserve">
-    <value>Ã˜ÂªÃ˜Â£Ã™Æ’Ã™Å Ã˜Â¯ Ã˜Â§Ã™â€žÃ˜Â­Ã˜Â°Ã™Â</value>
+    <value>تأكيد الحذف</value>
   </data>
   <data name="Category_Delete" xml:space="preserve">
-    <value>Ã˜Â­Ã˜Â°Ã™Â Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™Â</value>
+    <value>حذف التصنيف</value>
   </data>
   <data name="Category_Edit" xml:space="preserve">
-    <value>Ã˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™Â</value>
+    <value>تعديل التصنيف</value>
   </data>
   <data name="Author_ConfirmDelete" xml:space="preserve">
-    <value>Ã™â€¡Ã™â€ž Ã˜Â£Ã™â€ Ã˜Âª Ã™â€¦Ã˜ÂªÃ˜Â£Ã™Æ’Ã˜Â¯ Ã˜Â£Ã™â€ Ã™Æ’ Ã˜ÂªÃ˜Â±Ã™Å Ã˜Â¯ Ã˜Â­Ã˜Â°Ã™Â Ã™â€¡Ã˜Â°Ã˜Â§ Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¤Ã™â€žÃ™ÂÃ˜Å¸</value>
+    <value>هل أنت متأكد أنك تريد حذف هذا المؤلف؟</value>
   </data>
   <data name="Category_Title" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™ÂÃ˜Â§Ã˜Âª</value>
+    <value>التصنيفات</value>
   </data>
   <data name="Common_ID" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¹Ã˜Â±Ã™â€˜Ã™Â</value>
+    <value>المعرّف</value>
   </data>
   <data name="Category_Name" xml:space="preserve">
-    <value>Ã˜Â§Ã˜Â³Ã™â€¦ Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™Â</value>
+    <value>اسم التصنيف</value>
   </data>
   <data name="Author_Add" xml:space="preserve">
-    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã™â€¦Ã˜Â¤Ã™â€žÃ™Â</value>
+    <value>إضافة مؤلف</value>
   </data>
   <data name="Author_Title" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¤Ã™â€žÃ™ÂÃ™Ë†Ã™â€ </value>
+    <value>المؤلفون</value>
   </data>
   <data name="Common_Save" xml:space="preserve">
-    <value>Ã˜Â­Ã™ÂÃ˜Â¸</value>
+    <value>حفظ</value>
   </data>
   <data name="Book_ReasonPlaceholder" xml:space="preserve">
-    <value>Ã˜Â§Ã˜Â´Ã˜Â±Ã˜Â­ Ã˜Â³Ã˜Â¨Ã˜Â¨ Ã˜ÂªÃ˜ÂºÃ™Å Ã™Å Ã˜Â± Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â®Ã˜Â²Ã™Ë†Ã™â€ </value>
+    <value>اشرح سبب تغيير المخزون</value>
   </data>
   <data name="Book_Create" xml:space="preserve">
-    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+    <value>إضافة كتاب</value>
   </data>
   <data name="Book_NoStockMovements" xml:space="preserve">
-    <value>Ã™â€žÃ™â€¦ Ã™Å Ã˜ÂªÃ™â€¦ Ã˜ÂªÃ˜Â³Ã˜Â¬Ã™Å Ã™â€ž Ã˜Â£Ã™Å  Ã˜Â­Ã˜Â±Ã™Æ’Ã˜Â§Ã˜Âª Ã™â€žÃ™â€žÃ™â€¦Ã˜Â®Ã˜Â²Ã™Ë†Ã™â€  Ã™â€žÃ™â€¡Ã˜Â°Ã˜Â§ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨ Ã˜Â¨Ã˜Â¹Ã˜Â¯.</value>
+    <value>لم يتم تسجيل أي حركات للمخزون لهذا الكتاب بعد.</value>
   </data>
   <data name="Book_Edit" xml:space="preserve">
-    <value>Ã˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+    <value>تعديل الكتاب</value>
   </data>
   <data name="Book_SelectCategory" xml:space="preserve">
-    <value>Ã˜Â§Ã˜Â®Ã˜ÂªÃ˜Â± Ã˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™ÂÃ˜Â§Ã™â€¹</value>
+    <value>اختر تصنيفاً</value>
   </data>
   <data name="Book_OpeningStock" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â®Ã˜Â²Ã™Ë†Ã™â€  Ã˜Â§Ã™â€žÃ˜Â§Ã™ÂÃ˜ÂªÃ˜ÂªÃ˜Â§Ã˜Â­Ã™Å </value>
+    <value>المخزون الافتتاحي</value>
   </data>
   <data name="Book_Category" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™Â</value>
+    <value>التصنيف</value>
   </data>
   <data name="Book_Title" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â¨</value>
+    <value>الكتب</value>
   </data>
   <data name="Book_DateTimeUtc" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜ÂªÃ˜Â§Ã˜Â±Ã™Å Ã˜Â® Ã™Ë†Ã˜Â§Ã™â€žÃ™Ë†Ã™â€šÃ˜Âª (UTC)</value>
+    <value>التاريخ والوقت (UTC)</value>
   </data>
   <data name="Book_Add" xml:space="preserve">
-    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+    <value>إضافة كتاب</value>
   </data>
   <data name="Book_Author" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¤Ã™â€žÃ™Â</value>
+    <value>المؤلف</value>
   </data>
   <data name="Book_Reason" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜Â³Ã˜Â¨Ã˜Â¨</value>
+    <value>السبب</value>
   </data>
   <data name="Common_Search" xml:space="preserve">
-    <value>Ã˜Â¨Ã˜Â­Ã˜Â«</value>
+    <value>بحث</value>
   </data>
   <data name="Book_AdjustStock" xml:space="preserve">
-    <value>Ã˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â®Ã˜Â²Ã™Ë†Ã™â€ </value>
+    <value>تعديل المخزون</value>
   </data>
   <data name="Book_AllCategories" xml:space="preserve">
-    <value>Ã˜Â¬Ã™â€¦Ã™Å Ã˜Â¹ Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™â€ Ã™Å Ã™ÂÃ˜Â§Ã˜Âª</value>
+    <value>جميع التصنيفات</value>
   </data>
   <data name="Book_ID" xml:space="preserve">
-    <value>Ã™â€¦Ã˜Â¹Ã˜Â±Ã™â€˜Ã™Â Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+    <value>معرّف الكتاب</value>
   </data>
   <data name="Book_ISBN" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜Â±Ã™â€šÃ™â€¦ Ã˜Â§Ã™â€žÃ˜Â¯Ã™Ë†Ã™â€žÃ™Å  Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¹Ã™Å Ã˜Â§Ã˜Â±Ã™Å  Ã™â€žÃ™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+    <value>الرقم الدولي المعياري للكتاب</value>
   </data>
   <data name="Book_StockHistory" xml:space="preserve">
-    <value>Ã˜Â³Ã˜Â¬Ã™â€ž Ã˜Â­Ã˜Â±Ã™Æ’Ã˜Â§Ã˜Âª Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â®Ã˜Â²Ã™Ë†Ã™â€ </value>
+    <value>سجل حركات المخزون</value>
   </data>
   <data name="Book_AddCopies" xml:space="preserve">
-    <value>Ã˜Â¥Ã˜Â¶Ã˜Â§Ã™ÂÃ˜Â© Ã™â€ Ã˜Â³Ã˜Â®</value>
+    <value>إضافة نسخ</value>
   </data>
   <data name="Book_Name" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜Â¹Ã™â€ Ã™Ë†Ã˜Â§Ã™â€ </value>
+    <value>العنوان</value>
   </data>
   <data name="Book_AdjustStockTitle" xml:space="preserve">
-    <value>Ã˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž Ã™â€¦Ã˜Â®Ã˜Â²Ã™Ë†Ã™â€  Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+    <value>تعديل مخزون الكتاب</value>
   </data>
   <data name="Book_Delete" xml:space="preserve">
-    <value>Ã˜Â­Ã˜Â°Ã™Â Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+    <value>حذف الكتاب</value>
   </data>
   <data name="Book_SaveAdjustment" xml:space="preserve">
-    <value>Ã˜Â­Ã™ÂÃ˜Â¸ Ã˜Â§Ã™â€žÃ˜ÂªÃ˜Â¹Ã˜Â¯Ã™Å Ã™â€ž</value>
+    <value>حفظ التعديل</value>
   </data>
   <data name="Book_TotalCopies" xml:space="preserve">
-    <value>Ã˜Â¥Ã˜Â¬Ã™â€¦Ã˜Â§Ã™â€žÃ™Å  Ã˜Â§Ã™â€žÃ™â€ Ã˜Â³Ã˜Â®</value>
+    <value>إجمالي النسخ</value>
   </data>
   <data name="Book_AvailableCopies" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ™â€ Ã˜Â³Ã˜Â® Ã˜Â§Ã™â€žÃ™â€¦Ã˜ÂªÃ˜Â§Ã˜Â­Ã˜Â©</value>
+    <value>النسخ المتاحة</value>
   </data>
   <data name="Book_Operation" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜Â¹Ã™â€¦Ã™â€žÃ™Å Ã˜Â©</value>
+    <value>العملية</value>
   </data>
   <data name="Book_SelectAuthor" xml:space="preserve">
-    <value>Ã˜Â§Ã˜Â®Ã˜ÂªÃ˜Â± Ã™â€¦Ã˜Â¤Ã™â€žÃ™ÂÃ˜Â§Ã™â€¹</value>
+    <value>اختر مؤلفاً</value>
   </data>
   <data name="Book_Catalogue" xml:space="preserve">
-    <value>Ã™ÂÃ™â€¡Ã˜Â±Ã˜Â³ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â¨</value>
+    <value>فهرس الكتب</value>
   </data>
   <data name="Book_NoBooks" xml:space="preserve">
-    <value>Ã™â€žÃ™â€¦ Ã™Å Ã˜ÂªÃ™â€¦ Ã˜Â§Ã™â€žÃ˜Â¹Ã˜Â«Ã™Ë†Ã˜Â± Ã˜Â¹Ã™â€žÃ™â€° Ã™Æ’Ã˜ÂªÃ˜Â¨.</value>
+    <value>لم يتم العثور على كتب.</value>
   </data>
   <data name="Book_ConfirmDelete" xml:space="preserve">
-    <value>Ã™â€¡Ã™â€ž Ã˜Â£Ã™â€ Ã˜Âª Ã™â€¦Ã˜ÂªÃ˜Â£Ã™Æ’Ã˜Â¯ Ã˜Â£Ã™â€ Ã™Æ’ Ã˜ÂªÃ˜Â±Ã™Å Ã˜Â¯ Ã˜Â­Ã˜Â°Ã™Â Ã™â€¡Ã˜Â°Ã˜Â§ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨Ã˜Å¸</value>
+    <value>هل أنت متأكد أنك تريد حذف هذا الكتاب؟</value>
   </data>
   <data name="Book_BackToCatalogue" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜Â¹Ã™Ë†Ã˜Â¯Ã˜Â© Ã˜Â¥Ã™â€žÃ™â€° Ã™ÂÃ™â€¡Ã˜Â±Ã˜Â³ Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â¨</value>
+    <value>العودة إلى فهرس الكتب</value>
   </data>
   <data name="Book_RemoveCopies" xml:space="preserve">
-    <value>Ã˜Â¥Ã˜Â²Ã˜Â§Ã™â€žÃ˜Â© Ã™â€ Ã˜Â³Ã˜Â®</value>
+    <value>إزالة نسخ</value>
   </data>
   <data name="Common_Details" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜ÂªÃ™ÂÃ˜Â§Ã˜ÂµÃ™Å Ã™â€ž</value>
+    <value>التفاصيل</value>
   </data>
   <data name="Book_PerformedBy" xml:space="preserve">
-    <value>Ã˜ÂªÃ™â€¦Ã˜Âª Ã˜Â§Ã™â€žÃ˜Â¹Ã™â€¦Ã™â€žÃ™Å Ã˜Â© Ã˜Â¨Ã™Ë†Ã˜Â§Ã˜Â³Ã˜Â·Ã˜Â©</value>
+    <value>تمت العملية بواسطة</value>
   </data>
   <data name="Common_ClearFilters" xml:space="preserve">
-    <value>Ã™â€¦Ã˜Â³Ã˜Â­ Ã˜Â¹Ã™Ë†Ã˜Â§Ã™â€¦Ã™â€ž Ã˜Â§Ã™â€žÃ˜ÂªÃ˜ÂµÃ™ÂÃ™Å Ã˜Â©</value>
+    <value>مسح عوامل التصفية</value>
   </data>
   <data name="Book_Quantity" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ™Æ’Ã™â€¦Ã™Å Ã˜Â©</value>
+    <value>الكمية</value>
   </data>
   <data name="Book_Details" xml:space="preserve">
-    <value>Ã˜ÂªÃ™ÂÃ˜Â§Ã˜ÂµÃ™Å Ã™â€ž Ã˜Â§Ã™â€žÃ™Æ’Ã˜ÂªÃ˜Â§Ã˜Â¨</value>
+    <value>تفاصيل الكتاب</value>
   </data>
   <data name="Book_SearchPlaceholder" xml:space="preserve">
-    <value>Ã˜Â§Ã™â€žÃ˜Â¹Ã™â€ Ã™Ë†Ã˜Â§Ã™â€  Ã˜Â£Ã™Ë† Ã˜Â§Ã™â€žÃ™â€¦Ã˜Â¤Ã™â€žÃ™Â Ã˜Â£Ã™Ë† Ã˜Â§Ã™â€žÃ˜Â±Ã™â€šÃ™â€¦ Ã˜Â§Ã™â€žÃ˜Â¯Ã™Ë†Ã™â€žÃ™Å </value>
+    <value>العنوان أو المؤلف أو الرقم الدولي</value>
   </data>
   <data name="Author_NameRequired">
-    <value>Ø§Ø³Ù… Ø§Ù„Ù…Ø¤Ù„Ù Ù…Ø·Ù„ÙˆØ¨.</value>
+    <value>اسم المؤلف مطلوب.</value>
   </data>
   <data name="Validation_Range">
-    <value>ÙŠØ¬Ø¨ Ø£Ù† ØªÙƒÙˆÙ† Ù‚ÙŠÙ…Ø© {0} Ø¨ÙŠÙ† {1} Ùˆ{2}.</value>
+    <value>يجب أن تكون قيمة {0} بين {1} و{2}.</value>
   </data>
   <data name="Nav_ToggleNavigation">
-    <value>ØªØ¨Ø¯ÙŠÙ„ Ø§Ù„Ù‚Ø§Ø¦Ù…Ø©</value>
+    <value>تبديل القائمة</value>
   </data>
   <data name="Category_NameRequired">
-    <value>Ø§Ø³Ù… Ø§Ù„ØªØµÙ†ÙŠÙ Ù…Ø·Ù„ÙˆØ¨.</value>
+    <value>اسم التصنيف مطلوب.</value>
   </data>
   <data name="Validation_MinLength">
-    <value>ÙŠØ¬Ø¨ Ø£Ù„Ø§ ÙŠÙ‚Ù„ {0} Ø¹Ù† {2} Ø£Ø­Ø±Ù.</value>
+    <value>يجب ألا يقل {0} عن {2} أحرف.</value>
   </data>
   <data name="Validation_MaxLength">
-    <value>ÙŠØ¬Ø¨ Ø£Ù„Ø§ ÙŠØªØ¬Ø§ÙˆØ² {0} Ø¹Ø¯Ø¯ {1} Ø­Ø±ÙØ§Ù‹.</value>
+    <value>يجب ألا يتجاوز {0} عدد {1} حرفاً.</value>
   </data>
   <data name="Validation_StringLength">
     <value>يجب أن يكون طول {0} بين {2} و{1} حرفاً.</value>
   </data>
-<data name="Error_LocalDebugging" xml:space="preserve"><value>لتصحيح الأخطاء محلياً، فعّل بيئة التطوير من خلال تعيين متغير البيئة ASPNETCORE_ENVIRONMENT إلى Development.</value></data><data name="Error_DevelopmentExplanation" xml:space="preserve"><value>سيؤدي التبديل إلى بيئة التطوير إلى عرض معلومات أكثر تفصيلاً حول الخطأ الذي حدث.</value></data><data name="Error_Title" xml:space="preserve"><value>خطأ</value></data><data name="Error_DevelopmentWarning" xml:space="preserve"><value>يجب عدم تفعيل بيئة التطوير في التطبيقات المنشورة.</value></data><data name="Error_DevelopmentMode" xml:space="preserve"><value>وضع التطوير</value></data><data name="Error_Message" xml:space="preserve"><value>حدث خطأ أثناء معالجة طلبك.</value></data><data name="Error_RequestId" xml:space="preserve"><value>معرّف الطلب:</value></data></root>
+  <data name="Error_LocalDebugging" xml:space="preserve">
+    <value>لتصحيح الأخطاء محلياً، فعّل بيئة التطوير من خلال تعيين متغير البيئة ASPNETCORE_ENVIRONMENT إلى Development.</value>
+  </data>
+  <data name="Error_DevelopmentExplanation" xml:space="preserve">
+    <value>سيؤدي التبديل إلى بيئة التطوير إلى عرض معلومات أكثر تفصيلاً حول الخطأ الذي حدث.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>خطأ</value>
+  </data>
+  <data name="Error_DevelopmentWarning" xml:space="preserve">
+    <value>يجب عدم تفعيل بيئة التطوير في التطبيقات المنشورة.</value>
+  </data>
+  <data name="Error_DevelopmentMode" xml:space="preserve">
+    <value>وضع التطوير</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>حدث خطأ أثناء معالجة طلبك.</value>
+  </data>
+  <data name="Error_RequestId" xml:space="preserve">
+    <value>معرّف الطلب:</value>
+  </data>
+  <data name="Nav_Users" xml:space="preserve">
+    <value>المستخدمون</value>
+  </data>
+  <data name="Nav_Books" xml:space="preserve">
+    <value>الكتب</value>
+  </data>
+  <data name="Nav_MyLoans" xml:space="preserve">
+    <value>إعاراتي</value>
+  </data>
+  <data name="AdminUsers_Cancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="AdminUsers_ConfirmDeactivate" xml:space="preserve">
+    <value>هل أنت متأكد من رغبتك في تعطيل هذا المستخدم؟</value>
+  </data>
+  <data name="AdminUsers_You" xml:space="preserve">
+    <value>أنت</value>
+  </data>
+  <data name="AdminUsers_Deactivate" xml:space="preserve">
+    <value>تعطيل الحساب</value>
+  </data>
+  <data name="AdminUsers_Active" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="AdminUsers_Deactivated" xml:space="preserve">
+    <value>غير نشط</value>
+  </data>
+  <data name="AdminUsers_CreateDescription" xml:space="preserve">
+    <value>إنشاء حساب جديد بصلاحية أمين مكتبة.</value>
+  </data>
+  <data name="AdminUsers_Role" xml:space="preserve">
+    <value>الدور</value>
+  </data>
+  <data name="AdminUsers_ChangeRole" xml:space="preserve">
+    <value>تغيير الدور</value>
+  </data>
+  <data name="AdminUsers_CreateLibrarian" xml:space="preserve">
+    <value>إنشاء حساب أمين مكتبة</value>
+  </data>
+  <data name="AdminUsers_Status" xml:space="preserve">
+    <value>الحالة</value>
+  </data>
+  <data name="AdminUsers_ProtectedAccount" xml:space="preserve">
+    <value>حساب محمي</value>
+  </data>
+  <data name="AdminUsers_Title" xml:space="preserve">
+    <value>إدارة المستخدمين</value>
+  </data>
+  <data name="AdminUsers_Actions" xml:space="preserve">
+    <value>الإجراءات</value>
+  </data>
+  <data name="Loan_NoCopies">
+    <value>لا توجد نسخ متاحة من هذا الكتاب.</value>
+  </data>
+  <data name="Loan_MaxActiveLoans">
+    <value>لدى المستعير بالفعل الحد الأقصى وهو 3 استعارات نشطة.</value>
+  </data>
+  <data name="Loan_DuplicateActive">
+    <value>لدى المستعير بالفعل استعارة نشطة لهذا الكتاب.</value>
+  </data>
+  <data name="Loan_BookNotFound">
+    <value>تعذر العثور على الكتاب المطلوب.</value>
+  </data>
+  <data name="Loan_NotFound">
+    <value>تعذر العثور على عملية الاستعارة المطلوبة.</value>
+  </data>
+</root>

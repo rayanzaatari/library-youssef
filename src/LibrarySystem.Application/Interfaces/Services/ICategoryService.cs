@@ -1,4 +1,4 @@
-﻿using LibrarySystem.Domain.Entities;
+using LibrarySystem.Domain.Entities;
 
 
 namespace LibrarySystem.Application.Interfaces.Services;
@@ -25,4 +25,3 @@ public interface ICategoryService
         int id,
         CancellationToken cancellationToken = default);
 }
-
