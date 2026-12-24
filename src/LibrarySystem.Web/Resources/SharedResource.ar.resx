@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -93,57 +93,6 @@
   <data name="Footer_Copyright" xml:space="preserve">
     <value>© 2026</value>
   </data>
-  <data name="Nav_Users" xml:space="preserve">
-    <value>المستخدمون</value>
-  </data>
-  <data name="Nav_Books" xml:space="preserve">
-    <value>الكتب</value>
-  </data>
-  <data name="Nav_MyLoans" xml:space="preserve">
-    <value>إعاراتي</value>
-  </data>
-  <data name="AdminUsers_Cancel" xml:space="preserve">
-    <value>إلغاء</value>
-  </data>
-  <data name="AdminUsers_ConfirmDeactivate" xml:space="preserve">
-    <value>هل أنت متأكد من رغبتك في تعطيل هذا المستخدم؟</value>
-  </data>
-  <data name="AdminUsers_You" xml:space="preserve">
-    <value>أنت</value>
-  </data>
-  <data name="AdminUsers_Deactivate" xml:space="preserve">
-    <value>تعطيل الحساب</value>
-  </data>
-  <data name="AdminUsers_Active" xml:space="preserve">
-    <value>نشط</value>
-  </data>
-  <data name="AdminUsers_Deactivated" xml:space="preserve">
-    <value>غير نشط</value>
-  </data>
-  <data name="AdminUsers_CreateDescription" xml:space="preserve">
-    <value>إنشاء حساب جديد بصلاحية أمين مكتبة.</value>
-  </data>
-  <data name="AdminUsers_Role" xml:space="preserve">
-    <value>الدور</value>
-  </data>
-  <data name="AdminUsers_ChangeRole" xml:space="preserve">
-    <value>تغيير الدور</value>
-  </data>
-  <data name="AdminUsers_CreateLibrarian" xml:space="preserve">
-    <value>إنشاء حساب أمين مكتبة</value>
-  </data>
-  <data name="AdminUsers_Status" xml:space="preserve">
-    <value>الحالة</value>
-  </data>
-  <data name="AdminUsers_ProtectedAccount" xml:space="preserve">
-    <value>حساب محمي</value>
-  </data>
-  <data name="AdminUsers_Title" xml:space="preserve">
-    <value>إدارة المستخدمين</value>
-  </data>
-  <data name="AdminUsers_Actions" xml:space="preserve">
-    <value>الإجراءات</value>
-  </data>
   <data name="Loan_Actions">
     <value>الإجراءات</value>
   </data>
@@ -218,6 +167,303 @@
   </data>
   <data name="Loan_Title">
     <value>الاستعارات</value>
+  </data>
+  <data name="Loan_OverdueCount">
+    <value>عدد القروض المتأخرة</value>
+  </data>
+  <data name="Loan_Overdue">
+    <value>متأخر</value>
+  </data>
+  <data name="Loan_OverdueTitle">
+    <value>القروض المتأخرة</value>
+  </data>
+  <data name="Loan_NoOverdueLoans">
+    <value>لا توجد قروض متأخرة.</value>
+  </data>
+  <data name="Common_Actions" xml:space="preserve">
+    <value>الإجراءات</value>
+  </data>
+  <data name="Author_FullName" xml:space="preserve">
+    <value>الاسم الكامل</value>
+  </data>
+  <data name="Common_SaveChanges" xml:space="preserve">
+    <value>حفظ التغييرات</value>
+  </data>
+  <data name="Author_Create" xml:space="preserve">
+    <value>إضافة مؤلف</value>
+  </data>
+  <data name="Author_Delete" xml:space="preserve">
+    <value>حذف المؤلف</value>
+  </data>
+  <data name="Author_Edit" xml:space="preserve">
+    <value>تعديل المؤلف</value>
+  </data>
+  <data name="Author_SaveChanges" xml:space="preserve">
+    <value>حفظ التغييرات</value>
+  </data>
+  <data name="Author_NoAuthors" xml:space="preserve">
+    <value>لم يتم العثور على مؤلفين.</value>
+  </data>
+  <data name="Category_Create" xml:space="preserve">
+    <value>إضافة تصنيف</value>
+  </data>
+  <data name="Category_ConfirmDelete" xml:space="preserve">
+    <value>هل أنت متأكد أنك تريد حذف هذا التصنيف؟</value>
+  </data>
+  <data name="Category_Add" xml:space="preserve">
+    <value>إضافة تصنيف</value>
+  </data>
+  <data name="Author_ConfirmDeleteButton" xml:space="preserve">
+    <value>تأكيد الحذف</value>
+  </data>
+  <data name="Category_NoCategories" xml:space="preserve">
+    <value>لم يتم العثور على تصنيفات.</value>
+  </data>
+  <data name="Common_Delete" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="Author_Saved" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="Common_Edit" xml:space="preserve">
+    <value>تعديل</value>
+  </data>
+  <data name="Common_ConfirmDelete" xml:space="preserve">
+    <value>تأكيد الحذف</value>
+  </data>
+  <data name="Category_Delete" xml:space="preserve">
+    <value>حذف التصنيف</value>
+  </data>
+  <data name="Category_Edit" xml:space="preserve">
+    <value>تعديل التصنيف</value>
+  </data>
+  <data name="Author_ConfirmDelete" xml:space="preserve">
+    <value>هل أنت متأكد أنك تريد حذف هذا المؤلف؟</value>
+  </data>
+  <data name="Category_Title" xml:space="preserve">
+    <value>التصنيفات</value>
+  </data>
+  <data name="Common_ID" xml:space="preserve">
+    <value>المعرّف</value>
+  </data>
+  <data name="Category_Name" xml:space="preserve">
+    <value>اسم التصنيف</value>
+  </data>
+  <data name="Author_Add" xml:space="preserve">
+    <value>إضافة مؤلف</value>
+  </data>
+  <data name="Author_Title" xml:space="preserve">
+    <value>المؤلفون</value>
+  </data>
+  <data name="Common_Save" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="Book_ReasonPlaceholder" xml:space="preserve">
+    <value>اشرح سبب تغيير المخزون</value>
+  </data>
+  <data name="Book_Create" xml:space="preserve">
+    <value>إضافة كتاب</value>
+  </data>
+  <data name="Book_NoStockMovements" xml:space="preserve">
+    <value>لم يتم تسجيل أي حركات للمخزون لهذا الكتاب بعد.</value>
+  </data>
+  <data name="Book_Edit" xml:space="preserve">
+    <value>تعديل الكتاب</value>
+  </data>
+  <data name="Book_SelectCategory" xml:space="preserve">
+    <value>اختر تصنيفاً</value>
+  </data>
+  <data name="Book_OpeningStock" xml:space="preserve">
+    <value>المخزون الافتتاحي</value>
+  </data>
+  <data name="Book_Category" xml:space="preserve">
+    <value>التصنيف</value>
+  </data>
+  <data name="Book_Title" xml:space="preserve">
+    <value>الكتب</value>
+  </data>
+  <data name="Book_DateTimeUtc" xml:space="preserve">
+    <value>التاريخ والوقت (UTC)</value>
+  </data>
+  <data name="Book_Add" xml:space="preserve">
+    <value>إضافة كتاب</value>
+  </data>
+  <data name="Book_Author" xml:space="preserve">
+    <value>المؤلف</value>
+  </data>
+  <data name="Book_Reason" xml:space="preserve">
+    <value>السبب</value>
+  </data>
+  <data name="Common_Search" xml:space="preserve">
+    <value>بحث</value>
+  </data>
+  <data name="Book_AdjustStock" xml:space="preserve">
+    <value>تعديل المخزون</value>
+  </data>
+  <data name="Book_AllCategories" xml:space="preserve">
+    <value>جميع التصنيفات</value>
+  </data>
+  <data name="Book_ID" xml:space="preserve">
+    <value>معرّف الكتاب</value>
+  </data>
+  <data name="Book_ISBN" xml:space="preserve">
+    <value>الرقم الدولي المعياري للكتاب</value>
+  </data>
+  <data name="Book_StockHistory" xml:space="preserve">
+    <value>سجل حركات المخزون</value>
+  </data>
+  <data name="Book_AddCopies" xml:space="preserve">
+    <value>إضافة نسخ</value>
+  </data>
+  <data name="Book_Name" xml:space="preserve">
+    <value>العنوان</value>
+  </data>
+  <data name="Book_AdjustStockTitle" xml:space="preserve">
+    <value>تعديل مخزون الكتاب</value>
+  </data>
+  <data name="Book_Delete" xml:space="preserve">
+    <value>حذف الكتاب</value>
+  </data>
+  <data name="Book_SaveAdjustment" xml:space="preserve">
+    <value>حفظ التعديل</value>
+  </data>
+  <data name="Book_TotalCopies" xml:space="preserve">
+    <value>إجمالي النسخ</value>
+  </data>
+  <data name="Book_AvailableCopies" xml:space="preserve">
+    <value>النسخ المتاحة</value>
+  </data>
+  <data name="Book_Operation" xml:space="preserve">
+    <value>العملية</value>
+  </data>
+  <data name="Book_SelectAuthor" xml:space="preserve">
+    <value>اختر مؤلفاً</value>
+  </data>
+  <data name="Book_Catalogue" xml:space="preserve">
+    <value>فهرس الكتب</value>
+  </data>
+  <data name="Book_NoBooks" xml:space="preserve">
+    <value>لم يتم العثور على كتب.</value>
+  </data>
+  <data name="Book_ConfirmDelete" xml:space="preserve">
+    <value>هل أنت متأكد أنك تريد حذف هذا الكتاب؟</value>
+  </data>
+  <data name="Book_BackToCatalogue" xml:space="preserve">
+    <value>العودة إلى فهرس الكتب</value>
+  </data>
+  <data name="Book_RemoveCopies" xml:space="preserve">
+    <value>إزالة نسخ</value>
+  </data>
+  <data name="Common_Details" xml:space="preserve">
+    <value>التفاصيل</value>
+  </data>
+  <data name="Book_PerformedBy" xml:space="preserve">
+    <value>تمت العملية بواسطة</value>
+  </data>
+  <data name="Common_ClearFilters" xml:space="preserve">
+    <value>مسح عوامل التصفية</value>
+  </data>
+  <data name="Book_Quantity" xml:space="preserve">
+    <value>الكمية</value>
+  </data>
+  <data name="Book_Details" xml:space="preserve">
+    <value>تفاصيل الكتاب</value>
+  </data>
+  <data name="Book_SearchPlaceholder" xml:space="preserve">
+    <value>العنوان أو المؤلف أو الرقم الدولي</value>
+  </data>
+  <data name="Author_NameRequired">
+    <value>اسم المؤلف مطلوب.</value>
+  </data>
+  <data name="Validation_Range">
+    <value>يجب أن تكون قيمة {0} بين {1} و{2}.</value>
+  </data>
+  <data name="Nav_ToggleNavigation">
+    <value>تبديل القائمة</value>
+  </data>
+  <data name="Category_NameRequired">
+    <value>اسم التصنيف مطلوب.</value>
+  </data>
+  <data name="Validation_MinLength">
+    <value>يجب ألا يقل {0} عن {2} أحرف.</value>
+  </data>
+  <data name="Validation_MaxLength">
+    <value>يجب ألا يتجاوز {0} عدد {1} حرفاً.</value>
+  </data>
+  <data name="Validation_StringLength">
+    <value>يجب أن يكون طول {0} بين {2} و{1} حرفاً.</value>
+  </data>
+  <data name="Error_LocalDebugging" xml:space="preserve">
+    <value>لتصحيح الأخطاء محلياً، فعّل بيئة التطوير من خلال تعيين متغير البيئة ASPNETCORE_ENVIRONMENT إلى Development.</value>
+  </data>
+  <data name="Error_DevelopmentExplanation" xml:space="preserve">
+    <value>سيؤدي التبديل إلى بيئة التطوير إلى عرض معلومات أكثر تفصيلاً حول الخطأ الذي حدث.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>خطأ</value>
+  </data>
+  <data name="Error_DevelopmentWarning" xml:space="preserve">
+    <value>يجب عدم تفعيل بيئة التطوير في التطبيقات المنشورة.</value>
+  </data>
+  <data name="Error_DevelopmentMode" xml:space="preserve">
+    <value>وضع التطوير</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>حدث خطأ أثناء معالجة طلبك.</value>
+  </data>
+  <data name="Error_RequestId" xml:space="preserve">
+    <value>معرّف الطلب:</value>
+  </data>
+  <data name="Nav_Users" xml:space="preserve">
+    <value>المستخدمون</value>
+  </data>
+  <data name="Nav_Books" xml:space="preserve">
+    <value>الكتب</value>
+  </data>
+  <data name="Nav_MyLoans" xml:space="preserve">
+    <value>إعاراتي</value>
+  </data>
+  <data name="AdminUsers_Cancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="AdminUsers_ConfirmDeactivate" xml:space="preserve">
+    <value>هل أنت متأكد من رغبتك في تعطيل هذا المستخدم؟</value>
+  </data>
+  <data name="AdminUsers_You" xml:space="preserve">
+    <value>أنت</value>
+  </data>
+  <data name="AdminUsers_Deactivate" xml:space="preserve">
+    <value>تعطيل الحساب</value>
+  </data>
+  <data name="AdminUsers_Active" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="AdminUsers_Deactivated" xml:space="preserve">
+    <value>غير نشط</value>
+  </data>
+  <data name="AdminUsers_CreateDescription" xml:space="preserve">
+    <value>إنشاء حساب جديد بصلاحية أمين مكتبة.</value>
+  </data>
+  <data name="AdminUsers_Role" xml:space="preserve">
+    <value>الدور</value>
+  </data>
+  <data name="AdminUsers_ChangeRole" xml:space="preserve">
+    <value>تغيير الدور</value>
+  </data>
+  <data name="AdminUsers_CreateLibrarian" xml:space="preserve">
+    <value>إنشاء حساب أمين مكتبة</value>
+  </data>
+  <data name="AdminUsers_Status" xml:space="preserve">
+    <value>الحالة</value>
+  </data>
+  <data name="AdminUsers_ProtectedAccount" xml:space="preserve">
+    <value>حساب محمي</value>
+  </data>
+  <data name="AdminUsers_Title" xml:space="preserve">
+    <value>إدارة المستخدمين</value>
+  </data>
+  <data name="AdminUsers_Actions" xml:space="preserve">
+    <value>الإجراءات</value>
   </data>
   <data name="Loan_NoCopies">
     <value>لا توجد نسخ متاحة من هذا الكتاب.</value>

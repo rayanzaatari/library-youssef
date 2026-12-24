@@ -63,4 +63,21 @@ public class LoanRepository : ILoanRepository
             .OrderByDescending(loan => loan.BorrowedAtUtc)
             .ToListAsync(cancellationToken);
     }
+
+    public async Task<IReadOnlyList<Loan>> GetOverdueAsync(
+        DateTime nowUtc,
+        CancellationToken cancellationToken = default)
+    {
+        return await _context.Loans
+            .AsNoTracking()
+            .Include(loan => loan.Book)
+                .ThenInclude(book => book!.Author)
+            .Include(loan => loan.Book)
+                .ThenInclude(book => book!.Category)
+            .Where(loan =>
+                loan.ReturnedAtUtc == null &&
+                loan.DueAtUtc < nowUtc)
+            .OrderBy(loan => loan.DueAtUtc)
+            .ToListAsync(cancellationToken);
+    }
 }

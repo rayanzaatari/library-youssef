@@ -1,4 +1,4 @@
-﻿using LibrarySystem.Domain.Entities;
+using LibrarySystem.Domain.Entities;
 
 namespace LibrarySystem.Application.Interfaces.Repositories;
 
@@ -21,5 +21,9 @@ public interface ILoanRepository
 
     Task<IReadOnlyList<Loan>> GetByBorrowerIdAsync(
         string borrowerId,
+        CancellationToken cancellationToken = default);
+
+    Task<IReadOnlyList<Loan>> GetOverdueAsync(
+        DateTime nowUtc,
         CancellationToken cancellationToken = default);
 }

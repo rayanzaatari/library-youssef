@@ -65,6 +65,30 @@ public class LoansController : Controller
     }
 
     [HttpGet]
+    public async Task<IActionResult> Overdue(CancellationToken cancellationToken)
+    {
+        var loans = await _loanService.GetOverdueAsync(cancellationToken);
+
+        var borrowerIds = loans.Select(loan => loan.BorrowerId).Distinct().ToList();
+
+        var borrowerNames = await _userManager.Users
+            .Where(user => borrowerIds.Contains(user.Id))
+            .ToDictionaryAsync(user => user.Id, user => user.FullName, cancellationToken);
+
+        var model = loans.Select(loan => new LoanListViewModel
+        {
+            Id = loan.Id,
+            BorrowerName = borrowerNames.GetValueOrDefault(loan.BorrowerId, loan.BorrowerId),
+            BookTitle = loan.Book?.Title ?? string.Empty,
+            BorrowedAtUtc = loan.BorrowedAtUtc,
+            DueAtUtc = loan.DueAtUtc,
+            ReturnedAtUtc = loan.ReturnedAtUtc,
+            IsOverdue = true
+        }).ToList();
+
+        return View(model);
+    }
+    [HttpGet]
     public async Task<IActionResult> Create(
         CancellationToken cancellationToken)
     {
@@ -186,3 +210,6 @@ public class LoansController : Controller
             .ToList();
     }
 }
+
+
+

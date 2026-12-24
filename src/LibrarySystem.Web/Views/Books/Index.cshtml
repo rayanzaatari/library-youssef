@@ -1,17 +1,19 @@
-@model IEnumerable<LibrarySystem.Web.ViewModels.BookListViewModel>
+﻿@model IEnumerable<LibrarySystem.Web.ViewModels.BookListViewModel>
 
 @{
-    ViewData["Title"] = "Books";
+    ViewData["Title"] = L["Book_Catalogue"];
     var canManageBooks = User.IsInRole("Admin") || User.IsInRole("Librarian");
 }
 
 <div class="container py-4">
     <div class="d-flex justify-content-between align-items-center mb-4">
-        <h2>Book Catalogue</h2>
+        <h2>@L["Book_Catalogue"]</h2>
 
         @if (canManageBooks)
         {
-            <a asp-action="Create" class="btn btn-primary">Add Book</a>
+            <a asp-action="Create" class="btn btn-primary">
+                @L["Book_Add"]
+            </a>
         }
     </div>
 
@@ -30,32 +32,40 @@
             <form asp-action="Index" method="get">
                 <div class="row g-3 align-items-end">
                     <div class="col-md-6">
-                        <label for="searchTerm" class="form-label">Search books</label>
+                        <label for="searchTerm" class="form-label">
+                            @L["Common_Search"]
+                        </label>
                         <input type="text"
                                id="searchTerm"
                                name="searchTerm"
                                value="@ViewBag.SearchTerm"
                                class="form-control"
-                               placeholder="Title, author, or ISBN" />
+                               placeholder="@L["Book_SearchPlaceholder"]" />
                     </div>
 
                     <div class="col-md-4">
-                        <label for="categoryId" class="form-label">Category</label>
+                        <label for="categoryId" class="form-label">
+                            @L["Book_Category"]
+                        </label>
                         <select id="categoryId"
                                 name="categoryId"
                                 asp-items="ViewBag.Categories"
                                 class="form-select">
-                            <option value="">All categories</option>
+                            <option value="">@L["Book_AllCategories"]</option>
                         </select>
                     </div>
 
                     <div class="col-md-2">
-                        <button type="submit" class="btn btn-primary w-100">Search</button>
+                        <button type="submit" class="btn btn-primary w-100">
+                            @L["Common_Search"]
+                        </button>
                     </div>
                 </div>
 
                 <div class="mt-2">
-                    <a asp-action="Index" class="btn btn-sm btn-outline-secondary">Clear filters</a>
+                    <a asp-action="Index" class="btn btn-sm btn-outline-secondary">
+                        @L["Common_ClearFilters"]
+                    </a>
                 </div>
             </form>
         </div>
@@ -67,14 +77,14 @@
                 <table class="table table-hover align-middle">
                     <thead>
                         <tr>
-                            <th>ID</th>
-                            <th>ISBN</th>
-                            <th>Title</th>
-                            <th>Author</th>
-                            <th>Category</th>
-                            <th>Total Copies</th>
-                            <th>Available</th>
-                            <th class="text-end">Actions</th>
+                            <th>@L["Common_ID"]</th>
+                            <th>@L["Book_ISBN"]</th>
+                            <th>@L["Book_Name"]</th>
+                            <th>@L["Book_Author"]</th>
+                            <th>@L["Book_Category"]</th>
+                            <th>@L["Book_TotalCopies"]</th>
+                            <th>@L["Book_AvailableCopies"]</th>
+                            <th class="text-end">@L["Common_Actions"]</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -92,7 +102,7 @@
                                     <a asp-action="Details"
                                        asp-route-id="@book.Id"
                                        class="btn btn-sm btn-outline-info">
-                                        Details
+                                        @L["Common_Details"]
                                     </a>
 
                                     @if (canManageBooks)
@@ -100,13 +110,13 @@
                                         <a asp-action="Edit"
                                            asp-route-id="@book.Id"
                                            class="btn btn-sm btn-outline-primary">
-                                            Edit
+                                            @L["Common_Edit"]
                                         </a>
 
                                         <a asp-action="Delete"
                                            asp-route-id="@book.Id"
                                            class="btn btn-sm btn-outline-danger">
-                                            Delete
+                                            @L["Common_Delete"]
                                         </a>
                                     }
                                 </td>
@@ -118,7 +128,9 @@
 
             @if (!Model.Any())
             {
-                <p class="text-muted text-center mb-0">No books found.</p>
+                <p class="text-muted text-center mb-0">
+                    @L["Book_NoBooks"]
+                </p>
             }
         </div>
     </div>
