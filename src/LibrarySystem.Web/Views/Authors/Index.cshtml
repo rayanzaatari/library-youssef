@@ -1,0 +1,67 @@
+@model IEnumerable<LibrarySystem.Web.ViewModels.AuthorViewModel>
+
+@{
+    ViewData["Title"] = L["Author_Title"];
+}
+
+<div class="container py-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>@L["Author_Title"]</h2>
+        <a asp-action="Create" class="btn btn-primary">
+            @L["Author_Add"]
+        </a>
+    </div>
+
+    @if (TempData["Success"] is not null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @if (TempData["Error"] is not null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <table class="table table-hover align-middle">
+                <thead>
+                    <tr>
+                        <th>@L["Common_ID"]</th>
+                        <th>@L["Author_FullName"]</th>
+                        <th class="text-end">@L["Common_Actions"]</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var author in Model)
+                    {
+                        <tr>
+                            <td>@author.Id</td>
+                            <td>@author.FullName</td>
+                            <td class="text-end">
+                                <a asp-action="Edit"
+                                   asp-route-id="@author.Id"
+                                   class="btn btn-sm btn-outline-primary">
+                                    @L["Common_Edit"]
+                                </a>
+
+                                <a asp-action="Delete"
+                                   asp-route-id="@author.Id"
+                                   class="btn btn-danger btn-sm">
+                                    @L["Common_Delete"]
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+
+            @if (!Model.Any())
+            {
+                <p class="text-muted text-center mb-0">
+                    @L["Author_NoAuthors"]
+                </p>
+            }
+        </div>
+    </div>
+</div>

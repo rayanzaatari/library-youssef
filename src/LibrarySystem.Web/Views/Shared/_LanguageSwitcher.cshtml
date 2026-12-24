@@ -1,0 +1,24 @@
+﻿@using System.Globalization
+@using Microsoft.AspNetCore.Mvc.Rendering
+
+@{
+    var current = CultureInfo.CurrentUICulture.Name;
+
+    var languages = new List<SelectListItem>
+    {
+        new("English", "en-US", current == "en-US"),
+        new("العربية", "ar-LB", current == "ar-LB"),
+        new("Français", "fr-FR", current == "fr-FR")
+    };
+}
+
+<form asp-controller="Culture" asp-action="Set" method="post">
+    <input type="hidden" name="returnUrl"
+           value="@($"{Context.Request.Path}{Context.Request.QueryString}")" />
+
+    <select name="culture"
+            class="form-select form-select-sm js-auto-submit"
+            aria-label="@L["Nav_Language"]"
+            asp-items="languages">
+    </select>
+</form>

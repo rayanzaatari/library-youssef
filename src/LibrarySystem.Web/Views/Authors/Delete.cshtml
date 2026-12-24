@@ -1,0 +1,28 @@
+﻿@model LibrarySystem.Web.ViewModels.AuthorViewModel
+
+@{
+    ViewData["Title"] = L["Author_Delete"];
+}
+
+<h1>@L["Author_Delete"]</h1>
+
+<h4>@L["Author_ConfirmDelete"]</h4>
+
+<div class="card p-3 mt-3">
+    <dl class="row">
+        <dt class="col-sm-3">@L["Author_FullName"]</dt>
+        <dd class="col-sm-9">@Model.FullName</dd>
+    </dl>
+
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+
+        <button type="submit" class="btn btn-danger">
+            @L["Common_ConfirmDelete"]
+        </button>
+
+        <a asp-action="Index" class="btn btn-secondary">
+            @L["Common_Cancel"]
+        </a>
+    </form>
+</div>

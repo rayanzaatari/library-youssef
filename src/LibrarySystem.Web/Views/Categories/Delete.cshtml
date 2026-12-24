@@ -1,0 +1,28 @@
+﻿@model LibrarySystem.Web.ViewModels.CategoryViewModel
+
+@{
+    ViewData["Title"] = L["Category_Delete"];
+}
+
+<h1>@L["Category_Delete"]</h1>
+
+<h4>@L["Category_ConfirmDelete"]</h4>
+
+<div class="card p-3 mt-3">
+    <dl class="row">
+        <dt class="col-sm-3">@L["Category_Name"]</dt>
+        <dd class="col-sm-9">@Model.Name</dd>
+    </dl>
+
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+
+        <button type="submit" class="btn btn-danger">
+            @L["Common_ConfirmDelete"]
+        </button>
+
+        <a asp-action="Index" class="btn btn-secondary">
+            @L["Common_Cancel"]
+        </a>
+    </form>
+</div>

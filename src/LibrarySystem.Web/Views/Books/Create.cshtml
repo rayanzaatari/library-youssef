@@ -1,0 +1,75 @@
+﻿@model LibrarySystem.Web.ViewModels.BookViewModel
+
+@{
+    ViewData["Title"] = L["Book_Create"];
+}
+
+<div class="container py-4">
+    <h2 class="mb-4">@L["Book_Create"]</h2>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <form asp-action="Create" method="post">
+                <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+                <div class="mb-3">
+                    <label asp-for="Isbn" class="form-label">
+                        @L["Book_ISBN"]
+                    </label>
+                    <input asp-for="Isbn" class="form-control" />
+                    <span asp-validation-for="Isbn" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Title" class="form-label">
+                        @L["Book_Name"]
+                    </label>
+                    <input asp-for="Title" class="form-control" />
+                    <span asp-validation-for="Title" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="AuthorId" class="form-label">
+                        @L["Book_Author"]
+                    </label>
+                    <select asp-for="AuthorId" class="form-select"
+                            asp-items="ViewBag.Authors">
+                        <option value="">@L["Book_SelectAuthor"]</option>
+                    </select>
+                    <span asp-validation-for="AuthorId" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="CategoryId" class="form-label">
+                        @L["Book_Category"]
+                    </label>
+                    <select asp-for="CategoryId" class="form-select"
+                            asp-items="ViewBag.Categories">
+                        <option value="">@L["Book_SelectCategory"]</option>
+                    </select>
+                    <span asp-validation-for="CategoryId" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="OpeningStock" class="form-label">
+                        @L["Book_OpeningStock"]
+                    </label>
+                    <input asp-for="OpeningStock" class="form-control" />
+                    <span asp-validation-for="OpeningStock" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    @L["Common_Save"]
+                </button>
+
+                <a asp-action="Index" class="btn btn-secondary">
+                    @L["Common_Cancel"]
+                </a>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
