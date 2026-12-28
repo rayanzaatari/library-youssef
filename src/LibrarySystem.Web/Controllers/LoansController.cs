@@ -204,7 +204,7 @@ public class LoansController : Controller
             {
                 Value = book.Id.ToString(),
                 Text = book.Title + " (" +
-                    book.AvailableCopies + " available)",
+    _localizer["Loan_AvailableCopies", book.AvailableCopies] + ")",
                 Selected = book.Id == model.BookId
             })
             .ToList();

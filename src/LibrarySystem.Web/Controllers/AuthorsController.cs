@@ -1,9 +1,11 @@
+
 using LibrarySystem.Application.Constants;
 using LibrarySystem.Application.Interfaces.Services;
 using LibrarySystem.Domain.Common;
 using LibrarySystem.Web.ViewModels;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Localization;
 
 namespace LibrarySystem.Web.Controllers;
 
@@ -11,10 +13,14 @@ namespace LibrarySystem.Web.Controllers;
 public class AuthorsController : Controller
 {
     private readonly IAuthorService _authorService;
+    private readonly IStringLocalizer<SharedResource> _localizer;
 
-    public AuthorsController(IAuthorService authorService)
+    public AuthorsController(
+        IAuthorService authorService,
+        IStringLocalizer<SharedResource> localizer)
     {
         _authorService = authorService;
+        _localizer = localizer;
     }
 
     public async Task<IActionResult> Index(CancellationToken cancellationToken)
@@ -47,12 +53,12 @@ public class AuthorsController : Controller
         try
         {
             await _authorService.CreateAsync(model.FullName, cancellationToken);
-            TempData["Success"] = "Author created successfully.";
+            TempData["Success"] = _localizer["Author_CreatedSuccessfully"].Value;
             return RedirectToAction(nameof(Index));
         }
         catch (DomainException ex)
         {
-            ModelState.AddModelError(string.Empty, ex.Code);
+            ModelState.AddModelError(string.Empty, _localizer[ex.Code].Value);
             return View(model);
         }
     }
@@ -89,12 +95,12 @@ public class AuthorsController : Controller
         try
         {
             await _authorService.UpdateAsync(id, model.FullName, cancellationToken);
-            TempData["Success"] = "Author updated successfully.";
+            TempData["Success"] = _localizer["Author_UpdatedSuccessfully"].Value;
             return RedirectToAction(nameof(Index));
         }
         catch (DomainException ex)
         {
-            ModelState.AddModelError(string.Empty, ex.Code);
+            ModelState.AddModelError(string.Empty, _localizer[ex.Code].Value);
             return View(model);
         }
     }
@@ -116,6 +122,7 @@ public class AuthorsController : Controller
             FullName = author.FullName
         });
     }
+
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Delete(
@@ -125,11 +132,11 @@ public class AuthorsController : Controller
         try
         {
             await _authorService.DeleteAsync(id, cancellationToken);
-            TempData["Success"] = "Author deleted successfully.";
+            TempData["Success"] = _localizer["Author_DeletedSuccessfully"].Value;
         }
         catch (DomainException ex)
         {
-            TempData["Error"] = ex.Code;
+            TempData["Error"] = _localizer[ex.Code].Value;
         }
 
         return RedirectToAction(nameof(Index));

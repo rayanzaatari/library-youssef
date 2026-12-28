@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -140,6 +140,9 @@
   </data>
   <data name="Loan_Issue">
     <value>Enregistrer un emprunt</value>
+  </data>
+  <data name="Loan_IssuedSuccessfully">
+    <value>Le prêt a été enregistré avec succès.</value>
   </data>
   <data name="Loan_NoAvailableBooks">
     <value>Aucun livre n'est actuellement disponible.</value>
@@ -479,5 +482,113 @@
   </data>
   <data name="Loan_NotFound">
     <value>L'emprunt demandé est introuvable.</value>
+  </data>
+  <data name="Book_NotFound" xml:space="preserve">
+    <value>Livre introuvable.</value>
+  </data>
+  <data name="Author_CannotDeleteWithBooks" xml:space="preserve">
+    <value>Cet auteur ne peut pas être supprimé car des livres lui sont associés.</value>
+  </data>
+  <data name="Category_CannotDeleteWithBooks" xml:space="preserve">
+    <value>Cette catégorie ne peut pas être supprimée car des livres y sont associés.</value>
+  </data>
+  <data name="Stock_ConcurrencyConflict" xml:space="preserve">
+    <value>Le stock a été modifié par une autre opération. Veuillez actualiser la page et réessayer.</value>
+  </data>
+  <data name="Author_NotFound" xml:space="preserve">
+    <value>Auteur introuvable.</value>
+  </data>
+  <data name="StockMovement_InvalidQuantity" xml:space="preserve">
+    <value>La quantité du mouvement de stock est invalide.</value>
+  </data>
+  <data name="Category_NotFound" xml:space="preserve">
+    <value>Catégorie introuvable.</value>
+  </data>
+  <data name="Book_IsbnAlreadyExists" xml:space="preserve">
+    <value>Un livre portant cet ISBN existe déjà.</value>
+  </data>
+  <data name="Stock_QuantityMustBePositive" xml:space="preserve">
+    <value>La quantité doit être supérieure à zéro.</value>
+  </data>
+  <data name="Stock_NotEnoughAvailable" xml:space="preserve">
+    <value>Le nombre d&apos;exemplaires disponibles est insuffisant.</value>
+  </data>
+
+  <data name="Category_UpdatedSuccessfully" xml:space="preserve">
+    <value>La catégorie a été mise à jour avec succès.</value>
+  </data>
+  <data name="Author_DeletedSuccessfully" xml:space="preserve">
+    <value>L&apos;auteur a été supprimé avec succès.</value>
+  </data>
+  <data name="Book_UpdatedSuccessfully" xml:space="preserve">
+    <value>Le livre a été mis à jour avec succès.</value>
+  </data>
+  <data name="Category_CreatedSuccessfully" xml:space="preserve">
+    <value>La catégorie a été ajoutée avec succès.</value>
+  </data>
+  <data name="Book_CreatedSuccessfully" xml:space="preserve">
+    <value>Le livre a été ajouté avec succès.</value>
+  </data>
+  <data name="Author_UpdatedSuccessfully" xml:space="preserve">
+    <value>Les informations de l&apos;auteur ont été mises à jour avec succès.</value>
+  </data>
+  <data name="Book_DeletedSuccessfully" xml:space="preserve">
+    <value>Le livre a été supprimé avec succès.</value>
+  </data>
+  <data name="Stock_AdjustedSuccessfully" xml:space="preserve">
+    <value>Le stock a été ajusté avec succès.</value>
+  </data>
+  <data name="Category_DeletedSuccessfully" xml:space="preserve">
+    <value>La catégorie a été supprimée avec succès.</value>
+  </data>
+  <data name="Author_CreatedSuccessfully" xml:space="preserve">
+    <value>L&apos;auteur a été ajouté avec succès.</value>
+  </data>
+  <data name="Loan_AvailableCopies" xml:space="preserve">
+    <value>{0} disponible(s)</value>
+  </data>
+
+  <data name="Account_InvalidEmail" xml:space="preserve">
+    <value>Veuillez saisir une adresse e-mail valide.</value>
+  </data>
+
+  <data name="Account_PasswordRequiresUpper" xml:space="preserve">
+    <value>Le mot de passe doit contenir au moins une lettre majuscule.</value>
+  </data>
+
+  <data name="Account_PasswordRequiresDigit" xml:space="preserve">
+    <value>Le mot de passe doit contenir au moins un chiffre.</value>
+  </data>
+
+  <data name="Account_PasswordRequiresUniqueChars" xml:space="preserve">
+    <value>Le mot de passe doit contenir davantage de caractères différents.</value>
+  </data>
+
+  <data name="Account_DuplicateEmail" xml:space="preserve">
+    <value>Cette adresse e-mail est déjà enregistrée.</value>
+  </data>
+
+  <data name="Account_RegistrationFailed" xml:space="preserve">
+    <value>L&apos;inscription n&apos;a pas pu être effectuée. Veuillez réessayer.</value>
+  </data>
+
+  <data name="Account_PasswordRequiresNonAlphanumeric" xml:space="preserve">
+    <value>Le mot de passe doit contenir au moins un caractère spécial.</value>
+  </data>
+
+  <data name="Account_PasswordTooShort" xml:space="preserve">
+    <value>Le mot de passe est trop court.</value>
+  </data>
+
+  <data name="Account_InvalidUserName" xml:space="preserve">
+    <value>Le nom d&apos;utilisateur est invalide.</value>
+  </data>
+
+  <data name="Account_DuplicateUserName" xml:space="preserve">
+    <value>Ce nom d&apos;utilisateur est déjà utilisé.</value>
+  </data>
+
+  <data name="Account_PasswordRequiresLower" xml:space="preserve">
+    <value>Le mot de passe doit contenir au moins une lettre minuscule.</value>
   </data>
 </root>
