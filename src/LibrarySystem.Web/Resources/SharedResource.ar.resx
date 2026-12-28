@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -143,6 +143,9 @@
   </data>
   <data name="Loan_Issue">
     <value>تسجيل استعارة</value>
+  </data>
+  <data name="Loan_IssuedSuccessfully">
+    <value>تمت إعارة الكتاب بنجاح.</value>
   </data>
   <data name="Loan_NoAvailableBooks">
     <value>لا توجد كتب متاحة حالياً.</value>
@@ -480,4 +483,118 @@
   <data name="Loan_NotFound">
     <value>تعذر العثور على عملية الاستعارة المطلوبة.</value>
   </data>
-</root>
+  <data name="Book_NotFound" xml:space="preserve">
+    <value>الكتاب غير موجود.</value>
+  </data>
+  <data name="Author_CannotDeleteWithBooks" xml:space="preserve">
+    <value>لا يمكن حذف هذا المؤلف لوجود كتب مرتبطة به.</value>
+  </data>
+  <data name="Category_CannotDeleteWithBooks" xml:space="preserve">
+    <value>لا يمكن حذف هذا التصنيف لوجود كتب مرتبطة به.</value>
+  </data>
+  <data name="Stock_ConcurrencyConflict" xml:space="preserve">
+    <value>تم تعديل المخزون بواسطة عملية أخرى. يرجى تحديث الصفحة والمحاولة مجدداً.</value>
+  </data>
+  <data name="Author_NotFound" xml:space="preserve">
+    <value>المؤلف غير موجود.</value>
+  </data>
+  <data name="StockMovement_InvalidQuantity" xml:space="preserve">
+    <value>كمية حركة المخزون غير صالحة.</value>
+  </data>
+  <data name="Category_NotFound" xml:space="preserve">
+    <value>التصنيف غير موجود.</value>
+  </data>
+  <data name="Book_IsbnAlreadyExists" xml:space="preserve">
+    <value>يوجد كتاب آخر يحمل رقم ISBN هذا بالفعل.</value>
+  </data>
+  <data name="Stock_QuantityMustBePositive" xml:space="preserve">
+    <value>يجب أن تكون الكمية أكبر من صفر.</value>
+  </data>
+  <data name="Stock_NotEnoughAvailable" xml:space="preserve">
+    <value>لا توجد نسخ متاحة بالكمية المطلوبة.</value>
+  </data>
+
+  <data name="Category_UpdatedSuccessfully" xml:space="preserve">
+    <value>تم تحديث التصنيف بنجاح.</value>
+  </data>
+  <data name="Author_DeletedSuccessfully" xml:space="preserve">
+    <value>تم حذف المؤلف بنجاح.</value>
+  </data>
+  <data name="Book_UpdatedSuccessfully" xml:space="preserve">
+    <value>تم تحديث الكتاب بنجاح.</value>
+  </data>
+  <data name="Category_CreatedSuccessfully" xml:space="preserve">
+    <value>تمت إضافة التصنيف بنجاح.</value>
+  </data>
+  <data name="Book_CreatedSuccessfully" xml:space="preserve">
+    <value>تمت إضافة الكتاب بنجاح.</value>
+  </data>
+  <data name="Author_UpdatedSuccessfully" xml:space="preserve">
+    <value>تم تحديث بيانات المؤلف بنجاح.</value>
+  </data>
+  <data name="Book_DeletedSuccessfully" xml:space="preserve">
+    <value>تم حذف الكتاب بنجاح.</value>
+  </data>
+  <data name="Stock_AdjustedSuccessfully" xml:space="preserve">
+    <value>تم تعديل المخزون بنجاح.</value>
+  </data>
+  <data name="Category_DeletedSuccessfully" xml:space="preserve">
+    <value>تم حذف التصنيف بنجاح.</value>
+  </data>
+  <data name="Author_CreatedSuccessfully" xml:space="preserve">
+    <value>تمت إضافة المؤلف بنجاح.</value>
+  </data>
+  <data name="Loan_AvailableCopies" xml:space="preserve">
+    <value>{0} نسخة متاحة</value>
+  </data>
+
+  <data name="Account_InvalidEmail" xml:space="preserve">
+    <value>يرجى إدخال بريد إلكتروني صالح.</value>
+  </data>
+
+  <data name="Account_PasswordRequiresUpper" xml:space="preserve">
+    <value>يجب أن تحتوي كلمة المرور على حرف كبير واحد على الأقل.</value>
+  </data>
+
+  <data name="Account_PasswordRequiresDigit" xml:space="preserve">
+    <value>يجب أن تحتوي كلمة المرور على رقم واحد على الأقل.</value>
+  </data>
+
+  <data name="Account_PasswordRequiresUniqueChars" xml:space="preserve">
+    <value>يجب أن تحتوي كلمة المرور على عدد أكبر من الأحرف المختلفة.</value>
+  </data>
+
+  <data name="Account_DuplicateEmail" xml:space="preserve">
+    <value>هذا البريد الإلكتروني مسجل بالفعل.</value>
+  </data>
+
+  <data name="Account_RegistrationFailed" xml:space="preserve">
+    <value>تعذر إكمال التسجيل. يرجى المحاولة مرة أخرى.</value>
+  </data>
+
+  <data name="Account_PasswordRequiresNonAlphanumeric" xml:space="preserve">
+    <value>يجب أن تحتوي كلمة المرور على رمز خاص واحد على الأقل.</value>
+  </data>
+
+  <data name="Account_PasswordTooShort" xml:space="preserve">
+    <value>كلمة المرور قصيرة جدًا.</value>
+  </data>
+
+  <data name="Account_InvalidUserName" xml:space="preserve">
+    <value>اسم المستخدم غير صالح.</value>
+  </data>
+
+  <data name="Account_DuplicateUserName" xml:space="preserve">
+    <value>اسم المستخدم مستخدم بالفعل.</value>
+  </data>
+
+  <data name="Account_PasswordRequiresLower" xml:space="preserve">
+    <value>يجب أن تحتوي كلمة المرور على حرف صغير واحد على الأقل.</value>
+  </data>
+<data name="AdminUsers_LibrarianCreated" xml:space="preserve"><value>تم إنشاء حساب أمين المكتبة بنجاح.</value></data>
+  <data name="AdminUsers_CannotRemoveOwnAdmin" xml:space="preserve"><value>لا يمكنك إزالة دور المدير من حسابك.</value></data>
+  <data name="AdminUsers_RoleUpdateFailed" xml:space="preserve"><value>تعذر تحديث دور المستخدم.</value></data>
+  <data name="AdminUsers_RoleUpdated" xml:space="preserve"><value>تم تحديث دور المستخدم بنجاح.</value></data>
+  <data name="AdminUsers_CannotDeactivateSelf" xml:space="preserve"><value>لا يمكنك تعطيل حسابك.</value></data>
+  <data name="AdminUsers_DeactivateFailed" xml:space="preserve"><value>تعذر تعطيل المستخدم.</value></data>
+<data name="AdminUsers_DeactivateSuccess" xml:space="preserve"><value>تم تعطيل المستخدم بنجاح.</value></data><data name="Identity_PasswordTooShort" xml:space="preserve"><value>كلمة المرور قصيرة جدًا.</value></data><data name="Identity_PasswordRequiresNonAlphanumeric" xml:space="preserve"><value>يجب أن تحتوي كلمة المرور على رمز.</value></data><data name="Identity_PasswordRequiresDigit" xml:space="preserve"><value>يجب أن تحتوي كلمة المرور على رقم.</value></data><data name="Identity_PasswordRequiresLower" xml:space="preserve"><value>يجب أن تحتوي كلمة المرور على حرف لاتيني صغير.</value></data><data name="Identity_PasswordRequiresUpper" xml:space="preserve"><value>يجب أن تحتوي كلمة المرور على حرف لاتيني كبير.</value></data><data name="Identity_PasswordRequiresUniqueChars" xml:space="preserve"><value>يجب أن تحتوي كلمة المرور على أحرف مختلفة أكثر.</value></data><data name="Identity_DuplicateUserName" xml:space="preserve"><value>هذا الحساب موجود مسبقًا.</value></data><data name="Identity_DuplicateEmail" xml:space="preserve"><value>هذا البريد الإلكتروني مستخدم مسبقًا.</value></data><data name="Identity_InvalidEmail" xml:space="preserve"><value>البريد الإلكتروني غير صالح.</value></data><data name="Identity_InvalidUserName" xml:space="preserve"><value>اسم المستخدم غير صالح.</value></data></root>

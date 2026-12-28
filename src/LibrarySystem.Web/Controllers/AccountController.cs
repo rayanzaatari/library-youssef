@@ -1,4 +1,4 @@
-using LibrarySystem.Application.Constants;
+﻿using LibrarySystem.Application.Constants;
 using LibrarySystem.Infrastructure.Identity;
 using LibrarySystem.Web.ViewModels;
 using Microsoft.AspNetCore.Identity;
@@ -51,7 +51,7 @@ public class AccountController : Controller
         {
             foreach (var error in createResult.Errors)
             {
-                ModelState.AddModelError(string.Empty, error.Description);
+                ModelState.AddModelError(string.Empty, _localizer["Identity_" + error.Code].ResourceNotFound ? error.Description : _localizer["Identity_" + error.Code].Value);
             }
 
             return View(model);
@@ -66,7 +66,7 @@ public class AccountController : Controller
 
             foreach (var error in roleResult.Errors)
             {
-                ModelState.AddModelError(string.Empty, error.Description);
+                ModelState.AddModelError(string.Empty, _localizer["Identity_" + error.Code].ResourceNotFound ? error.Description : _localizer["Identity_" + error.Code].Value);
             }
 
             return View(model);

@@ -1,3 +1,4 @@
+
 using System.Security.Claims;
 using LibrarySystem.Application.Constants;
 using LibrarySystem.Application.Interfaces.Services;
@@ -6,6 +7,7 @@ using LibrarySystem.Web.ViewModels;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
+using Microsoft.Extensions.Localization;
 
 namespace LibrarySystem.Web.Controllers;
 
@@ -16,17 +18,20 @@ public class BooksController : Controller
     private readonly IAuthorService _authorService;
     private readonly ICategoryService _categoryService;
     private readonly IStockMovementService _stockMovementService;
+    private readonly IStringLocalizer<SharedResource> _localizer;
 
     public BooksController(
         IBookService bookService,
         IAuthorService authorService,
         ICategoryService categoryService,
-        IStockMovementService stockMovementService)
+        IStockMovementService stockMovementService,
+        IStringLocalizer<SharedResource> localizer)
     {
         _bookService = bookService;
         _authorService = authorService;
         _categoryService = categoryService;
         _stockMovementService = stockMovementService;
+        _localizer = localizer;
     }
 
     public async Task<IActionResult> Index(
@@ -96,12 +101,12 @@ public class BooksController : Controller
                 userId,
                 cancellationToken);
 
-            TempData["Success"] = "Book created successfully.";
+            TempData["Success"] = _localizer["Book_CreatedSuccessfully"].Value;
             return RedirectToAction(nameof(Index));
         }
         catch (DomainException ex)
         {
-            ModelState.AddModelError(string.Empty, ex.Code);
+            ModelState.AddModelError(string.Empty, _localizer[ex.Code].Value);
             await LoadDropdownsAsync(model, cancellationToken);
             return View(model);
         }
@@ -159,12 +164,12 @@ public class BooksController : Controller
                 model.CategoryId,
                 cancellationToken);
 
-            TempData["Success"] = "Book updated successfully.";
+            TempData["Success"] = _localizer["Book_UpdatedSuccessfully"].Value;
             return RedirectToAction(nameof(Index));
         }
         catch (DomainException ex)
         {
-            ModelState.AddModelError(string.Empty, ex.Code);
+            ModelState.AddModelError(string.Empty, _localizer[ex.Code].Value);
             await LoadDropdownsAsync(model, cancellationToken);
             return View(model);
         }
@@ -237,11 +242,11 @@ public class BooksController : Controller
         try
         {
             await _bookService.DeleteAsync(id, cancellationToken);
-            TempData["Success"] = "Book deleted successfully.";
+            TempData["Success"] = _localizer["Book_DeletedSuccessfully"].Value;
         }
         catch (DomainException ex)
         {
-            TempData["Error"] = ex.Code;
+            TempData["Error"] = _localizer[ex.Code].Value;
         }
 
         return RedirectToAction(nameof(Index));
@@ -302,17 +307,18 @@ public class BooksController : Controller
                 userId,
                 cancellationToken);
 
-            TempData["Success"] = "Stock adjusted successfully.";
+            TempData["Success"] = _localizer["Stock_AdjustedSuccessfully"].Value;
 
             return RedirectToAction(
                 nameof(Details), new { id = model.BookId });
         }
         catch (DomainException ex)
         {
-            ModelState.AddModelError(string.Empty, ex.Code);
+            ModelState.AddModelError(string.Empty, _localizer[ex.Code].Value);
             return View(model);
         }
     }
+
     private async Task LoadDropdownsAsync(
         BookViewModel model,
         CancellationToken cancellationToken)

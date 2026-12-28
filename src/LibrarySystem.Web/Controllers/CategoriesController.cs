@@ -1,9 +1,11 @@
+
 using LibrarySystem.Application.Constants;
 using LibrarySystem.Application.Interfaces.Services;
 using LibrarySystem.Domain.Common;
 using LibrarySystem.Web.ViewModels;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Localization;
 
 namespace LibrarySystem.Web.Controllers;
 
@@ -11,10 +13,14 @@ namespace LibrarySystem.Web.Controllers;
 public class CategoriesController : Controller
 {
     private readonly ICategoryService _categoryService;
+    private readonly IStringLocalizer<SharedResource> _localizer;
 
-    public CategoriesController(ICategoryService categoryService)
+    public CategoriesController(
+        ICategoryService categoryService,
+        IStringLocalizer<SharedResource> localizer)
     {
         _categoryService = categoryService;
+        _localizer = localizer;
     }
 
     public async Task<IActionResult> Index(CancellationToken cancellationToken)
@@ -47,12 +53,12 @@ public class CategoriesController : Controller
         try
         {
             await _categoryService.CreateAsync(model.Name, cancellationToken);
-            TempData["Success"] = "Category created successfully.";
+            TempData["Success"] = _localizer["Category_CreatedSuccessfully"].Value;
             return RedirectToAction(nameof(Index));
         }
         catch (DomainException ex)
         {
-            ModelState.AddModelError(string.Empty, ex.Code);
+            ModelState.AddModelError(string.Empty, _localizer[ex.Code].Value);
             return View(model);
         }
     }
@@ -89,12 +95,12 @@ public class CategoriesController : Controller
         try
         {
             await _categoryService.UpdateAsync(id, model.Name, cancellationToken);
-            TempData["Success"] = "Category updated successfully.";
+            TempData["Success"] = _localizer["Category_UpdatedSuccessfully"].Value;
             return RedirectToAction(nameof(Index));
         }
         catch (DomainException ex)
         {
-            ModelState.AddModelError(string.Empty, ex.Code);
+            ModelState.AddModelError(string.Empty, _localizer[ex.Code].Value);
             return View(model);
         }
     }
@@ -116,6 +122,7 @@ public class CategoriesController : Controller
             Name = category.Name
         });
     }
+
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Delete(
@@ -125,11 +132,11 @@ public class CategoriesController : Controller
         try
         {
             await _categoryService.DeleteAsync(id, cancellationToken);
-            TempData["Success"] = "Category deleted successfully.";
+            TempData["Success"] = _localizer["Category_DeletedSuccessfully"].Value;
         }
         catch (DomainException ex)
         {
-            TempData["Error"] = ex.Code;
+            TempData["Error"] = _localizer[ex.Code].Value;
         }
 
         return RedirectToAction(nameof(Index));
