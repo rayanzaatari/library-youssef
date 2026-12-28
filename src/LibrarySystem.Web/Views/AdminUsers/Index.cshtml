@@ -1,4 +1,4 @@
-@model IEnumerable<AdminUserListItemViewModel>
+﻿@model IEnumerable<AdminUserListItemViewModel>
 
 @{
     ViewData["Title"] = L["AdminUsers_Title"];
@@ -50,7 +50,7 @@
                         }
                     </td>
                     <td>@user.Email</td>
-                    <td>@user.Role</td>
+                    <td>@string.Join(", ", user.Role.Split(", ", StringSplitOptions.RemoveEmptyEntries).Select(r => L["Role_" + r].Value))</td>
                     <td>
                         @if (user.IsActive)
                         {
@@ -83,8 +83,8 @@
                             </form>
 
                             <form asp-action="Deactivate" asp-route-id="@user.Id"
-                                  method="post" class="d-inline"
-                                  onsubmit="return confirm('@L["AdminUsers_ConfirmDeactivate"]');">
+                                  method="post" class="d-inline js-confirm"
+                                  data-confirm-message="@L["AdminUsers_ConfirmDeactivate"]">
                                 <button type="submit" class="btn btn-sm btn-outline-danger">
                                     @L["AdminUsers_Deactivate"]
                                 </button>
@@ -106,3 +106,6 @@
         </tbody>
     </table>
 </div>
+@section Scripts {
+    <script src="~/js/shared/confirm.js" asp-append-version="true"></script>
+}

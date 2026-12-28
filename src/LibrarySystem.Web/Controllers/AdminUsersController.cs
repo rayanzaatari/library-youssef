@@ -77,7 +77,7 @@ public class AdminUsersController : Controller
         {
             foreach (var error in createResult.Errors)
             {
-                ModelState.AddModelError(string.Empty, error.Description);
+                ModelState.AddModelError(string.Empty, _localizer["Identity_" + error.Code].ResourceNotFound ? error.Description : _localizer["Identity_" + error.Code].Value);
             }
 
             return View(model);
@@ -91,7 +91,7 @@ public class AdminUsersController : Controller
 
             foreach (var error in roleResult.Errors)
             {
-                ModelState.AddModelError(string.Empty, error.Description);
+                ModelState.AddModelError(string.Empty, _localizer["Identity_" + error.Code].ResourceNotFound ? error.Description : _localizer["Identity_" + error.Code].Value);
             }
 
             return View(model);
@@ -175,7 +175,7 @@ public class AdminUsersController : Controller
 
         TempData[result.Succeeded ? "AdminUsersMessage" : "AdminUsersError"] =
             result.Succeeded
-                ? _localizer["AdminUsers_Deactivated"].Value
+                ? _localizer["AdminUsers_DeactivateSuccess"].Value
                 : _localizer["AdminUsers_DeactivateFailed"].Value;
 
         return RedirectToAction(nameof(Index));
