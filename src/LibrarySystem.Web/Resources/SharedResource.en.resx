@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -591,4 +591,10 @@
   <data name="Account_PasswordRequiresLower" xml:space="preserve">
     <value>The password must contain at least one lowercase letter.</value>
   </data>
+<data name="AdminUsers_LibrarianCreated" xml:space="preserve"><value>Librarian created successfully.</value></data>
+  <data name="AdminUsers_CannotRemoveOwnAdmin" xml:space="preserve"><value>You cannot remove your own Admin role.</value></data>
+  <data name="AdminUsers_RoleUpdateFailed" xml:space="preserve"><value>Unable to update the user's role.</value></data>
+  <data name="AdminUsers_RoleUpdated" xml:space="preserve"><value>User role updated successfully.</value></data>
+  <data name="AdminUsers_CannotDeactivateSelf" xml:space="preserve"><value>You cannot deactivate your own account.</value></data>
+  <data name="AdminUsers_DeactivateFailed" xml:space="preserve"><value>Unable to deactivate the user.</value></data>
 </root>

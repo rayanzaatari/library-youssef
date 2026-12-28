@@ -1,10 +1,11 @@
-using LibrarySystem.Application.Constants;
+﻿using LibrarySystem.Application.Constants;
 using LibrarySystem.Infrastructure.Identity;
 using LibrarySystem.Web.ViewModels;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Localization;
 
 namespace LibrarySystem.Web.Controllers;
 
@@ -12,10 +13,14 @@ namespace LibrarySystem.Web.Controllers;
 public class AdminUsersController : Controller
 {
     private readonly UserManager<ApplicationUser> _userManager;
+    private readonly IStringLocalizer<SharedResource> _localizer;
 
-    public AdminUsersController(UserManager<ApplicationUser> userManager)
+    public AdminUsersController(
+        UserManager<ApplicationUser> userManager,
+        IStringLocalizer<SharedResource> localizer)
     {
         _userManager = userManager;
+        _localizer = localizer;
     }
 
     public async Task<IActionResult> Index()
@@ -92,7 +97,7 @@ public class AdminUsersController : Controller
             return View(model);
         }
 
-        TempData["AdminUsersMessage"] = "Librarian created successfully.";
+        TempData["AdminUsersMessage"] = _localizer["AdminUsers_LibrarianCreated"].Value;
         return RedirectToAction(nameof(Index));
     }
 
@@ -120,7 +125,7 @@ public class AdminUsersController : Controller
         if (user.Id == currentUserId &&
             !string.Equals(model.Role, AppRoles.Admin, StringComparison.Ordinal))
         {
-            TempData["AdminUsersError"] = "You cannot remove your own Admin role.";
+            TempData["AdminUsersError"] = _localizer["AdminUsers_CannotRemoveOwnAdmin"].Value;
             return RedirectToAction(nameof(Index));
         }
 
@@ -128,7 +133,7 @@ public class AdminUsersController : Controller
 
         if (!removeResult.Succeeded)
         {
-            TempData["AdminUsersError"] = "Unable to update the user's role.";
+            TempData["AdminUsersError"] = _localizer["AdminUsers_RoleUpdateFailed"].Value;
             return RedirectToAction(nameof(Index));
         }
 
@@ -137,11 +142,11 @@ public class AdminUsersController : Controller
         if (!addResult.Succeeded)
         {
             await _userManager.AddToRolesAsync(user, existingRoles);
-            TempData["AdminUsersError"] = "Unable to update the user's role.";
+            TempData["AdminUsersError"] = _localizer["AdminUsers_RoleUpdateFailed"].Value;
             return RedirectToAction(nameof(Index));
         }
 
-        TempData["AdminUsersMessage"] = "User role updated successfully.";
+        TempData["AdminUsersMessage"] = _localizer["AdminUsers_RoleUpdated"].Value;
         return RedirectToAction(nameof(Index));
     }
 
@@ -160,7 +165,7 @@ public class AdminUsersController : Controller
 
         if (user.Id == currentUserId)
         {
-            TempData["AdminUsersError"] = "You cannot deactivate your own account.";
+            TempData["AdminUsersError"] = _localizer["AdminUsers_CannotDeactivateSelf"].Value;
             return RedirectToAction(nameof(Index));
         }
 
@@ -170,8 +175,8 @@ public class AdminUsersController : Controller
 
         TempData[result.Succeeded ? "AdminUsersMessage" : "AdminUsersError"] =
             result.Succeeded
-                ? "User deactivated successfully."
-                : "Unable to deactivate the user.";
+                ? _localizer["AdminUsers_Deactivated"].Value
+                : _localizer["AdminUsers_DeactivateFailed"].Value;
 
         return RedirectToAction(nameof(Index));
     }

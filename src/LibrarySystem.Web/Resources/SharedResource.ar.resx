@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -591,4 +591,10 @@
   <data name="Account_PasswordRequiresLower" xml:space="preserve">
     <value>يجب أن تحتوي كلمة المرور على حرف صغير واحد على الأقل.</value>
   </data>
+<data name="AdminUsers_LibrarianCreated" xml:space="preserve"><value>تم إنشاء حساب أمين المكتبة بنجاح.</value></data>
+  <data name="AdminUsers_CannotRemoveOwnAdmin" xml:space="preserve"><value>لا يمكنك إزالة دور المدير من حسابك.</value></data>
+  <data name="AdminUsers_RoleUpdateFailed" xml:space="preserve"><value>تعذر تحديث دور المستخدم.</value></data>
+  <data name="AdminUsers_RoleUpdated" xml:space="preserve"><value>تم تحديث دور المستخدم بنجاح.</value></data>
+  <data name="AdminUsers_CannotDeactivateSelf" xml:space="preserve"><value>لا يمكنك تعطيل حسابك.</value></data>
+  <data name="AdminUsers_DeactivateFailed" xml:space="preserve"><value>تعذر تعطيل المستخدم.</value></data>
 </root>

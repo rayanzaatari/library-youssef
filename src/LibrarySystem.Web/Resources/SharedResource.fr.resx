@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -511,14 +511,14 @@
     <value>La quantité doit être supérieure à zéro.</value>
   </data>
   <data name="Stock_NotEnoughAvailable" xml:space="preserve">
-    <value>Le nombre d&apos;exemplaires disponibles est insuffisant.</value>
+    <value>Le nombre d'exemplaires disponibles est insuffisant.</value>
   </data>
 
   <data name="Category_UpdatedSuccessfully" xml:space="preserve">
     <value>La catégorie a été mise à jour avec succès.</value>
   </data>
   <data name="Author_DeletedSuccessfully" xml:space="preserve">
-    <value>L&apos;auteur a été supprimé avec succès.</value>
+    <value>L'auteur a été supprimé avec succès.</value>
   </data>
   <data name="Book_UpdatedSuccessfully" xml:space="preserve">
     <value>Le livre a été mis à jour avec succès.</value>
@@ -530,7 +530,7 @@
     <value>Le livre a été ajouté avec succès.</value>
   </data>
   <data name="Author_UpdatedSuccessfully" xml:space="preserve">
-    <value>Les informations de l&apos;auteur ont été mises à jour avec succès.</value>
+    <value>Les informations de l'auteur ont été mises à jour avec succès.</value>
   </data>
   <data name="Book_DeletedSuccessfully" xml:space="preserve">
     <value>Le livre a été supprimé avec succès.</value>
@@ -542,7 +542,7 @@
     <value>La catégorie a été supprimée avec succès.</value>
   </data>
   <data name="Author_CreatedSuccessfully" xml:space="preserve">
-    <value>L&apos;auteur a été ajouté avec succès.</value>
+    <value>L'auteur a été ajouté avec succès.</value>
   </data>
   <data name="Loan_AvailableCopies" xml:space="preserve">
     <value>{0} disponible(s)</value>
@@ -569,7 +569,7 @@
   </data>
 
   <data name="Account_RegistrationFailed" xml:space="preserve">
-    <value>L&apos;inscription n&apos;a pas pu être effectuée. Veuillez réessayer.</value>
+    <value>L'inscription n'a pas pu être effectuée. Veuillez réessayer.</value>
   </data>
 
   <data name="Account_PasswordRequiresNonAlphanumeric" xml:space="preserve">
@@ -581,14 +581,20 @@
   </data>
 
   <data name="Account_InvalidUserName" xml:space="preserve">
-    <value>Le nom d&apos;utilisateur est invalide.</value>
+    <value>Le nom d'utilisateur est invalide.</value>
   </data>
 
   <data name="Account_DuplicateUserName" xml:space="preserve">
-    <value>Ce nom d&apos;utilisateur est déjà utilisé.</value>
+    <value>Ce nom d'utilisateur est déjà utilisé.</value>
   </data>
 
   <data name="Account_PasswordRequiresLower" xml:space="preserve">
     <value>Le mot de passe doit contenir au moins une lettre minuscule.</value>
   </data>
+<data name="AdminUsers_LibrarianCreated" xml:space="preserve"><value>Bibliothécaire créé avec succès.</value></data>
+  <data name="AdminUsers_CannotRemoveOwnAdmin" xml:space="preserve"><value>Vous ne pouvez pas retirer votre propre rôle d’administrateur.</value></data>
+  <data name="AdminUsers_RoleUpdateFailed" xml:space="preserve"><value>Impossible de modifier le rôle de l’utilisateur.</value></data>
+  <data name="AdminUsers_RoleUpdated" xml:space="preserve"><value>Rôle de l’utilisateur mis à jour.</value></data>
+  <data name="AdminUsers_CannotDeactivateSelf" xml:space="preserve"><value>Vous ne pouvez pas désactiver votre propre compte.</value></data>
+  <data name="AdminUsers_DeactivateFailed" xml:space="preserve"><value>Impossible de désactiver l’utilisateur.</value></data>
 </root>
