@@ -82,7 +82,10 @@
                             <th>@L["Book_Name"]</th>
                             <th>@L["Book_Author"]</th>
                             <th>@L["Book_Category"]</th>
-                            <th>@L["Book_TotalCopies"]</th>
+                            @if (canManageBooks)
+                            {
+                                <th>@L["Book_TotalCopies"]</th>
+                            }
                             <th>@L["Book_AvailableCopies"]</th>
                             <th class="text-end">@L["Common_Actions"]</th>
                         </tr>
@@ -96,8 +99,27 @@
                                 <td>@book.Title</td>
                                 <td>@book.AuthorName</td>
                                 <td>@book.CategoryName</td>
-                                <td>@book.TotalCopies</td>
-                                <td>@book.AvailableCopies</td>
+
+                                @if (canManageBooks)
+                                {
+                                    <td>@book.TotalCopies</td>
+                                }
+
+                                <td>
+                                    @if (book.AvailableCopies > 0)
+                                    {
+                                        <span class="badge bg-success">
+                                            Available (@book.AvailableCopies)
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-danger">
+                                            Unavailable
+                                        </span>
+                                    }
+                                </td>
+
                                 <td class="text-end">
                                     <a asp-action="Details"
                                        asp-route-id="@book.Id"
