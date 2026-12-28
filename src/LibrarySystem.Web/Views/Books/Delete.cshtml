@@ -1,37 +1,33 @@
-﻿@model LibrarySystem.Web.ViewModels.BookListViewModel
+﻿@model LibrarySystem.Web.ViewModels.BookViewModel
 
 @{
-    ViewData["Title"] = "Delete Book";
+    ViewData["Title"] = L["Book_Delete"];
 }
 
-<h1>Delete Book</h1>
+<div class="container py-4">
+    <h2>@L["Book_Delete"]</h2>
 
-<h4>Are you sure you want to delete this book?</h4>
+    <h4>@L["Book_ConfirmDelete"]</h4>
 
-<div class="card p-3 mt-3">
-    <dl class="row">
-        <dt class="col-sm-3">ISBN</dt>
-        <dd class="col-sm-9">@Model.Isbn</dd>
+    <div class="card p-3 mt-3">
+        <dl class="row">
+            <dt class="col-sm-3">@L["Book_ISBN"]</dt>
+            <dd class="col-sm-9">@Model.Isbn</dd>
 
-        <dt class="col-sm-3">Title</dt>
-        <dd class="col-sm-9">@Model.Title</dd>
+            <dt class="col-sm-3">@L["Book_Name"]</dt>
+            <dd class="col-sm-9">@Model.Title</dd>
+        </dl>
 
-        <dt class="col-sm-3">Author</dt>
-        <dd class="col-sm-9">@Model.AuthorName</dd>
+        <form asp-action="Delete" method="post">
+            <input type="hidden" asp-for="Id" />
 
-        <dt class="col-sm-3">Category</dt>
-        <dd class="col-sm-9">@Model.CategoryName</dd>
-    </dl>
+            <button type="submit" class="btn btn-danger">
+                @L["Common_ConfirmDelete"]
+            </button>
 
-    <form asp-action="Delete" method="post">
-        <input type="hidden" asp-for="Id" />
-
-        <button type="submit" class="btn btn-danger">
-            Confirm Delete
-        </button>
-
-        <a asp-action="Index" class="btn btn-secondary">
-            Cancel
-        </a>
-    </form>
+            <a asp-action="Index" class="btn btn-secondary">
+                @L["Common_Cancel"]
+            </a>
+        </form>
+    </div>
 </div>

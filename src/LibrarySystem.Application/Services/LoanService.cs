@@ -1,4 +1,4 @@
-﻿using LibrarySystem.Application.Interfaces.Repositories;
+using LibrarySystem.Application.Interfaces.Repositories;
 using LibrarySystem.Application.Interfaces.Services;
 using LibrarySystem.Domain.Common;
 using LibrarySystem.Domain.Entities;
@@ -12,13 +12,16 @@ public class LoanService : ILoanService
 
     private readonly ILoanRepository _loanRepository;
     private readonly IBookRepository _bookRepository;
+    private readonly TimeProvider _timeProvider;
 
     public LoanService(
         ILoanRepository loanRepository,
-        IBookRepository bookRepository)
+        IBookRepository bookRepository,
+        TimeProvider timeProvider)
     {
         _loanRepository = loanRepository;
         _bookRepository = bookRepository;
+        _timeProvider = timeProvider;
     }
 
     public Task<IReadOnlyList<Loan>> GetAllAsync(
@@ -40,6 +43,16 @@ public class LoanService : ILoanService
     {
         return _loanRepository.GetByBorrowerIdAsync(
             borrowerId,
+            cancellationToken);
+    }
+
+    public Task<IReadOnlyList<Loan>> GetOverdueAsync(
+        CancellationToken cancellationToken = default)
+    {
+        var nowUtc = _timeProvider.GetUtcNow().UtcDateTime;
+
+        return _loanRepository.GetOverdueAsync(
+            nowUtc,
             cancellationToken);
     }
 
@@ -80,7 +93,7 @@ public class LoanService : ILoanService
         var loan = new Loan(
             bookId,
             borrowerId,
-            DateTime.UtcNow,
+            _timeProvider.GetUtcNow().UtcDateTime,
             LoanDurationDays);
 
         await _loanRepository.AddAsync(loan, cancellationToken);
@@ -99,7 +112,7 @@ public class LoanService : ILoanService
             throw new DomainException("Loan_NotFound");
         }
 
-        loan.Return(DateTime.UtcNow);
+        loan.Return(_timeProvider.GetUtcNow().UtcDateTime);
 
         if (loan.Book is null)
         {
@@ -111,4 +124,3 @@ public class LoanService : ILoanService
         await _loanRepository.UpdateAsync(loan, cancellationToken);
     }
 }
-
