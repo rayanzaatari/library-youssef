@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -396,17 +396,11 @@
   <data name="Error_DevelopmentExplanation" xml:space="preserve">
     <value>Le passage ÃƒÂ  lÃ¢â‚¬â„¢environnement de dÃƒÂ©veloppement affichera des informations plus dÃƒÂ©taillÃƒÂ©es sur lÃ¢â‚¬â„¢erreur survenue.</value>
   </data>
-  <data name="Error_Title" xml:space="preserve">
-    <value>Erreur</value>
-  </data>
   <data name="Error_DevelopmentWarning" xml:space="preserve">
     <value>LÃ¢â‚¬â„¢environnement de dÃƒÂ©veloppement ne doit pas ÃƒÂªtre activÃƒÂ© pour les applications dÃƒÂ©ployÃƒÂ©es.</value>
   </data>
   <data name="Error_DevelopmentMode" xml:space="preserve">
     <value>Mode dÃƒÂ©veloppement</value>
-  </data>
-  <data name="Error_Message" xml:space="preserve">
-    <value>Une erreur sÃ¢â‚¬â„¢est produite lors du traitement de votre demande.</value>
   </data>
   <data name="Error_RequestId" xml:space="preserve">
     <value>Identifiant de la requÃƒÂªte :</value>
