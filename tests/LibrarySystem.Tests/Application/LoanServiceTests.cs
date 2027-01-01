@@ -27,7 +27,7 @@ public class LoanServiceTests
     {
         var books = new FakeBookRepository();
         var loans = new FakeLoanRepository();
-        var service = new LoanService(loans, books);
+        var service = new LoanService(loans, books, TimeProvider.System);
 
         return (service, books, loans);
     }

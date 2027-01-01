@@ -1,4 +1,3 @@
-
 @model IReadOnlyList<LoanListViewModel>
 
 @{
@@ -7,9 +6,7 @@
 
 <div class="mb-4">
     <h1>@L["Nav_MyLoans"]</h1>
-    <p class="text-muted">
-        View your borrowing history and current loans.
-    </p>
+    <p class="text-muted">View your current and previous loans.</p>
 </div>
 
 @if (Model.Count == 0)
@@ -28,24 +25,15 @@ else
                     <th>@L["Loan_BorrowedAt"]</th>
                     <th>@L["Loan_DueAt"]</th>
                     <th>@L["Loan_Status"]</th>
-                    <th>@L["Loan_Returned"]</th>
                 </tr>
             </thead>
-
             <tbody>
                 @foreach (var loan in Model)
                 {
                     <tr>
                         <td>@loan.BookTitle</td>
-
-                        <td>
-                            @loan.BorrowedAtUtc.ToLocalTime().ToString("g")
-                        </td>
-
-                        <td>
-                            @loan.DueAtUtc.ToLocalTime().ToString("g")
-                        </td>
-
+                        <td>@loan.BorrowedAtUtc.ToLocalTime().ToString("g")</td>
+                        <td>@loan.DueAtUtc.ToLocalTime().ToString("g")</td>
                         <td>
                             @if (loan.ReturnedAtUtc.HasValue)
                             {
@@ -58,17 +46,6 @@ else
                                 <span class="badge bg-warning text-dark">
                                     @L["Loan_Active"]
                                 </span>
-                            }
-                        </td>
-
-                        <td>
-                            @if (loan.ReturnedAtUtc.HasValue)
-                            {
-                                @loan.ReturnedAtUtc.Value.ToLocalTime().ToString("g")
-                            }
-                            else
-                            {
-                                <span class="text-muted">—</span>
                             }
                         </td>
                     </tr>

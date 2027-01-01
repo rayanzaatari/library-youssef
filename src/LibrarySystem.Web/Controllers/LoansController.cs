@@ -69,34 +69,6 @@ public class LoansController : Controller
         return View(model);
     }
 
-    [Authorize(Roles = AppRoles.Borrower)]
-    public async Task<IActionResult> MyLoans(
-        CancellationToken cancellationToken)
-    {
-        var borrowerId = _userManager.GetUserId(User);
-
-        if (string.IsNullOrWhiteSpace(borrowerId))
-        {
-            return Challenge();
-        }
-
-        var loans = await _loanService.GetByBorrowerIdAsync(
-            borrowerId,
-            cancellationToken);
-
-        var model = loans.Select(loan => new LoanListViewModel
-        {
-            Id = loan.Id,
-            BorrowerName = User.Identity?.Name ?? string.Empty,
-            BookTitle = loan.Book?.Title ?? string.Empty,
-            BorrowedAtUtc = loan.BorrowedAtUtc,
-            DueAtUtc = loan.DueAtUtc,
-            ReturnedAtUtc = loan.ReturnedAtUtc
-        }).ToList();
-
-        return View(model);
-    }
-
     [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     [HttpGet]
     public async Task<IActionResult> Overdue(CancellationToken cancellationToken)
@@ -122,6 +94,7 @@ public class LoansController : Controller
 
         return View(model);
     }
+    [Authorize(Roles = AppRoles.Admin + "," + AppRoles.Librarian)]
     [HttpGet]
     public async Task<IActionResult> Create(
         CancellationToken cancellationToken)

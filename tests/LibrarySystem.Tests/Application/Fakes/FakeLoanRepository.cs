@@ -35,4 +35,15 @@ public class FakeLoanRepository : ILoanRepository
     public Task<IReadOnlyList<Loan>> GetByBorrowerIdAsync(string borrowerId, CancellationToken cancellationToken = default)
         => Task.FromResult<IReadOnlyList<Loan>>(
             _loans.Where(loan => loan.BorrowerId == borrowerId).ToList());
+
+    public Task<IReadOnlyList<Loan>> GetOverdueAsync(
+        DateTime nowUtc,
+        CancellationToken cancellationToken = default)
+        => Task.FromResult<IReadOnlyList<Loan>>(
+            _loans
+                .Where(loan =>
+                    loan.ReturnedAtUtc == null &&
+                    loan.DueAtUtc < nowUtc)
+                .OrderBy(loan => loan.DueAtUtc)
+                .ToList());
 }
