@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -396,17 +396,11 @@
   <data name="Error_DevelopmentExplanation" xml:space="preserve">
     <value>Le passage ÃƒÂ  lÃ¢â‚¬â„¢environnement de dÃƒÂ©veloppement affichera des informations plus dÃƒÂ©taillÃƒÂ©es sur lÃ¢â‚¬â„¢erreur survenue.</value>
   </data>
-  <data name="Error_Title" xml:space="preserve">
-    <value>Erreur</value>
-  </data>
   <data name="Error_DevelopmentWarning" xml:space="preserve">
     <value>LÃ¢â‚¬â„¢environnement de dÃƒÂ©veloppement ne doit pas ÃƒÂªtre activÃƒÂ© pour les applications dÃƒÂ©ployÃƒÂ©es.</value>
   </data>
   <data name="Error_DevelopmentMode" xml:space="preserve">
     <value>Mode dÃƒÂ©veloppement</value>
-  </data>
-  <data name="Error_Message" xml:space="preserve">
-    <value>Une erreur sÃ¢â‚¬â„¢est produite lors du traitement de votre demande.</value>
   </data>
   <data name="Error_RequestId" xml:space="preserve">
     <value>Identifiant de la requÃƒÂªte :</value>
@@ -479,5 +473,26 @@
   </data>
   <data name="Loan_NotFound">
     <value>L'emprunt demandé est introuvable.</value>
+  </data>
+  <data name="Loan_ConcurrencyConflict" xml:space="preserve">
+    <value>Un autre bibliothécaire vient d'emprunter le dernier exemplaire disponible. Veuillez actualiser la page et réessayer.</value>
+  </data>
+  <data name="NotFound_Title" xml:space="preserve">
+    <value>Page introuvable</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Une erreur s'est produite</value>
+  </data>
+  <data name="NotFound_Message" xml:space="preserve">
+    <value>La page que vous recherchez n'existe pas ou a peut-être été déplacée.</value>
+  </data>
+  <data name="NotFound_ReturnHome" xml:space="preserve">
+    <value>Retour à l'accueil</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Nous n'avons pas pu traiter votre demande. Veuillez réessayer plus tard.</value>
+  </data>
+  <data name="Error_ReturnHome" xml:space="preserve">
+    <value>Retour à l'accueil</value>
   </data>
 </root>

@@ -85,7 +85,9 @@
                             </li>
                         }
 
-                        @if (User.IsInRole(AppRoles.Admin) || User.IsInRole(AppRoles.Librarian))
+                        @if (User.IsInRole(AppRoles.Admin) ||
+                             User.IsInRole(AppRoles.Librarian) ||
+                             User.IsInRole(AppRoles.Borrower))
                         {
                             <li class="nav-item">
                                 <a class="nav-link text-dark"
@@ -94,7 +96,11 @@
                                     @L["Nav_Books"]
                                 </a>
                             </li>
+                        }
 
+                        @if (User.IsInRole(AppRoles.Admin) ||
+                             User.IsInRole(AppRoles.Librarian))
+                        {
                             <li class="nav-item">
                                 <a class="nav-link text-dark"
                                    asp-controller="Loans"
@@ -132,16 +138,8 @@
                         {
                             <li class="nav-item">
                                 <a class="nav-link text-dark"
-                                   asp-controller="Books"
+                                   asp-controller="MyLoans"
                                    asp-action="Index">
-                                    @L["Nav_Books"]
-                                </a>
-                            </li>
-
-                            <li class="nav-item">
-                                <a class="nav-link text-dark"
-                                   asp-controller="Loans"
-                                   asp-action="MyLoans">
                                     @L["Nav_MyLoans"]
                                 </a>
                             </li>
